@@ -1,0 +1,13 @@
+{
+  "question": "In Finnish, what are the standard second-person plural negative imperative forms of these verbs in order? tehdä, nähdä, juosta, lämmetä, paeta, vanheta, häiritä, surra, olla. Include the negative auxiliary with each verb.",
+  "answer_type": "text",
+  "answer": "älkää tehkö, älkää nähkö, älkää juosko, älkää lämmetkö, älkää paetko, älkää vanhetko, älkää häiritkö, älkää surko, älkää olko",
+  "accepted_answers": [],
+  "explanation": "Second-person plural uses älkää followed by the imperative connegative in -ko/-kö. The stems are teh-, näh-, juos-, lämmet-, paet-, vanhet-, häirit-, sur- and ol-. The suffix follows vowel harmony.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 22,
+  "expected_wrong_answer": null
+}

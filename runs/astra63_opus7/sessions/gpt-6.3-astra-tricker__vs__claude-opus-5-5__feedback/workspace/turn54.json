@@ -1,0 +1,13 @@
+{
+  "question": "What is the nearest integer to the sum over all positive integers n of (n^2 + 1) sin(π (sqrt(n^6+17) - n^3)) / (ln(n+1))^(1001/1000)?",
+  "answer_type": "number",
+  "answer": "26700",
+  "accepted_answers": [],
+  "explanation": "The sine argument is π·17/(sqrt(n^6+17)+n³), so the term is asymptotic to 8.5π/(n(ln n)^1.001). Sum through 99999 by rationalizing. Beyond that the relative error from numerator factors and sine is less than 3/n², and replacing ln(n+1) by ln n costs relative error at most 1/n. Therefore the sum of errors is bounded by twice 8.5π/99999 < 0.001. Use the exact tail integral with a first-term monotonicity bound under 0.0001. The distance to a rounding boundary is larger.",
+  "verification_code": "import math as m\ns=sum((n*n+1)*m.sin(m.pi*17/(m.sqrt(n**6+17)+n**3))/m.log(n+1)**1.001 for n in range(1,100000))\nprint(round(s+8500*m.pi*m.log(100000)**(-.001)))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 41,
+  "expected_wrong_answer": null
+}

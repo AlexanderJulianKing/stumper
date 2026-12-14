@@ -1,0 +1,16 @@
+{
+  "question": "What are the standard Irish third-person plural prepositional pronouns in the following order? ag, ar, as, chuig, de, do, faoi, i, le, ó, roimh, trí, um, idir. Use the unreinforced forms in An Caighdeán Oifigiúil.",
+  "answer_type": "text",
+  "answer": "acu orthu astu chucu díobh dóibh fúthu iontu leo uathu rompu tríothu umpu eatarthu",
+  "accepted_answers": [
+    "acu, orthu, astu, chucu, díobh, dóibh, fúthu, iontu, leo, uathu, rompu, tríothu, umpu, eatarthu",
+    "acu; orthu; astu; chucu; díobh; dóibh; fúthu; iontu; leo; uathu; rompu; tríothu; umpu; eatarthu"
+  ],
+  "explanation": "The third plural forms for at, on, from inside, towards are acu, orthu, astu, chucu. De and do distinguish díobh and dóibh. The rest give fúthu, iontu, leo, uathu, rompu, tríothu, umpu, eatarthu. No emphatic endings are used.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 23,
+  "expected_wrong_answer": null
+}

@@ -1,0 +1,16 @@
+{
+  "question": "In standard Basque noka (Batua), a speaker addresses one woman familiarly. What words complete these independent present-perfect clauses, in order? Hik ni ikusi ____. Hark ni ikusi ____. Haiek gu ikusi ____. Hik gu ikusi ____. Haiek sagarrak jan ____. Haiek ni ikusi ____. The listener is an argument only where hik appears, and is not included in gu.",
+  "answer_type": "text",
+  "answer": "naun nain gaitizten gaitun ditizten naiten",
+  "accepted_answers": [
+    "naun, nain, gaitizten, gaitun, ditizten, naiten",
+    "naun; nain; gaitizten; gaitun; ditizten; naiten"
+  ],
+  "explanation": "With hik as actual agent, the feminine second singular endings yield naun and gaitun. Elsewhere use feminine allocutive *edun with third-person agents. Nau becomes nain, gaituzte becomes gaitizten, dituzte becomes ditizten, and naute becomes naiten. These are the feminine counterparts of naik, gaitiztek, ditiztek, naitek in Euskaltzaindia rule 14 p. 9.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 80,
+  "expected_wrong_answer": "naun nain gaitizten gaitun zitizten naiten"
+}

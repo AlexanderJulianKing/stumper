@@ -1,0 +1,16 @@
+{
+  "question": "What are the Gothic second-person dual preterite indicative active forms for these infinitives, in order? beitan, kiusan, bindan, qiman, giban, faran, haitan. Use conventional Latin transliteration, without added vowel-length marks, with þ for thorn.",
+  "answer_type": "text",
+  "answer": "bituts kusuts bunduts qemuts gebuts foruts haihaituts",
+  "accepted_answers": [
+    "bituts, kusuts, bunduts, qemuts, gebuts, foruts, haihaituts",
+    "bituts; kusuts; bunduts; qemuts; gebuts; foruts; haihaituts"
+  ],
+  "explanation": "The preterite dual uses the same grade as the preterite plural. The stems for these seven strong classes are bit-, kus-, bund-, qem-, geb-, for- and reduplicated haihait-. Each takes the second dual ending -uts, not the plural -uþ or present dual -ats.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 47,
+  "expected_wrong_answer": null
+}

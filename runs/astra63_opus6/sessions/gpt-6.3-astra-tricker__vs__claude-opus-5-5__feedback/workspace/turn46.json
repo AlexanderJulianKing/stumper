@@ -1,0 +1,13 @@
+{
+  "question": "In traditional literary Welsh, with the counted noun immediately following the units numeral, what are the phrases for 13 cats, 14 cats, 16 cats, 17 cats, 18 cats, 19 cats and 23 cats? Use cath and the vigesimal system, in that order.",
+  "answer_type": "text",
+  "answer": "tair cath ar ddeg, pedair cath ar ddeg, un gath ar bymtheg, dwy gath ar bymtheg, deunaw cath, pedair cath ar bymtheg, tair cath ar hugain",
+  "accepted_answers": [],
+  "explanation": "Feminine cath takes the feminine cardinals un, dwy, tair, pedair with soft mutation after the first two. The complements ar ddeg, ar bymtheg and ar hugain add ten, fifteen and twenty. Eighteen is the simplex deunaw, without a mutation of cath.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 31,
+  "expected_wrong_answer": null
+}

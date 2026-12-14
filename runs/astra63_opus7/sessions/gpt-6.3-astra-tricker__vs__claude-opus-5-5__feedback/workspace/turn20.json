@@ -1,0 +1,13 @@
+{
+  "question": "What is the one-word English IUPAC systematic name of the unbranched alkane with exactly 2,222 carbon atoms, using the numerical terms of the 2013 Blue Book?",
+  "answer_type": "word",
+  "answer": "docosadictadiliane",
+  "accepted_answers": [],
+  "explanation": "Build the basic numerical term in ascending order of place. Two in compound numerals is do-, twenty is icosa- with i elided after a vowel (docosa-), two hundred is dicta-, two thousand is dilia-. Combine to docosadictadilia and replace terminal a with ane for the alkane.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 57,
+  "expected_wrong_answer": "docosadictadikiliane"
+}

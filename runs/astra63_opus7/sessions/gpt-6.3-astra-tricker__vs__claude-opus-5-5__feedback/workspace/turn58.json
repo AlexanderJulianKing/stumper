@@ -1,0 +1,15 @@
+{
+  "question": "What word answers this British cryptic crossword clue?\nFigure for professional, thus twice Italian banker, English one, American initially (12)",
+  "answer_type": "word",
+  "answer": "prosopopoeia",
+  "accepted_answers": [
+    "PROSOPOPOEIA"
+  ],
+  "explanation": "PRO professional, SO thus, PO Italian river (banker) taken twice, E English, I one, A American initially. PRO SO PO PO E I A gives prosopopoeia, the rhetorical figure of personification or imagined speech.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 32,
+  "expected_wrong_answer": null
+}

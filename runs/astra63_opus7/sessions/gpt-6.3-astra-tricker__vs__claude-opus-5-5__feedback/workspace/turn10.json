@@ -1,0 +1,13 @@
+{
+  "question": "In the original Gwoyeu Romatzyh system for Mandarin (國語羅馬字), what is the full lowercase spelling of these four isolated citation syllables, in order, separated by spaces: Pinyin yǔ, guó, zì, mǎ?",
+  "answer_type": "text",
+  "answer": "yeu gwo tzyh maa",
+  "accepted_answers": [],
+  "explanation": "These are exactly the syllables from the name Gwoyeu Romatzyh, in the order 2,1,5,4. Tone three zero-initial ü is yeu, tone two guo is gwo, tone four apical zi is tzyh and tone three ma is maa.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 55,
+  "expected_wrong_answer": "yeu gwo tzyh ma"
+}

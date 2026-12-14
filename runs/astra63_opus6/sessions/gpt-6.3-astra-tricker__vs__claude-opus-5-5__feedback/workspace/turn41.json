@@ -1,0 +1,16 @@
+{
+  "question": "What are the Gothic third-person plural preterite indicative active forms in order of kunnan, skulan, witan ‘know’, þaurban, magan, munan ‘think’, ogan ‘fear’ and wiljan? Use traditional Latin transliteration without vowel-length marks.",
+  "answer_type": "text",
+  "answer": "kunþedun skuldedun wissedun þaurftedun mahtedun mundedun ohtedun wildedun",
+  "accepted_answers": [
+    "kunþedun, skuldedun, wissedun, þaurftedun, mahtedun, mundedun, ohtedun, wildedun",
+    "kunþedun; skuldedun; wissedun; þaurftedun; mahtedun; mundedun; ohtedun; wildedun"
+  ],
+  "explanation": "The respective singular past forms are kunþa, skulda, wissa, þaurfta, mahta, munda, ohta and wilda. These are weak-type pasts. Removing -a and adding -edun gives the third plural, including irregular wissedun and kunþedun.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 56,
+  "expected_wrong_answer": null
+}

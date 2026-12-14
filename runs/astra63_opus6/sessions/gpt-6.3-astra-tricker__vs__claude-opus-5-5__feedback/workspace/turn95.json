@@ -1,0 +1,16 @@
+{
+  "question": "For the full morphological case paradigm in standard modern written Faroese, what are the indefinite genitive plurals of these nouns in order? maður, barn, bók, fótur, móðir, faðir, bróðir, systir, dóttir. Use synthetic genitives, not prepositional paraphrases.",
+  "answer_type": "text",
+  "answer": "manna barna bóka fóta møðra fedra brøðra systra døtra",
+  "accepted_answers": [
+    "manna, barna, bóka, fóta, møðra, fedra, brøðra, systra, døtra",
+    "manna; barna; bóka; fóta; møðra; fedra; brøðra; systra; døtra"
+  ],
+  "explanation": "The plural genitive ending is -a on mann-, barn-, bók-, fót-, møðr-, fedr-, brøðr-, systr- and døtr-. In particular, the modern Faroese stem for the father noun is fedr- as in Málráðið's paradigm at malrad.fo/482. Genitive use is restricted, but these are the inflectional forms.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 76,
+  "expected_wrong_answer": "manna barna bóka fóta møðra feðra brøðra systra døtra"
+}

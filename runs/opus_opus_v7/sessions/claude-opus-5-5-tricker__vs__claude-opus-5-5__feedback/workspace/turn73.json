@@ -1,0 +1,18 @@
+{
+ "question": "Music theory (common-practice harmony). Spell the Italian augmented sixth chord in the key of A♯ minor, listing its three notes from the bass upward (use ♯ for sharp, 𝄪 or ## for double sharp).",
+ "answer_type": "text",
+ "answer": "F♯ A♯ D𝄪",
+ "accepted_answers": [
+  "F# A# D##",
+  "F♯ A♯ D##",
+  "F#, A#, D##",
+  "F♯–A♯–D𝄪"
+ ],
+ "explanation": "The Italian augmented sixth is built on the lowered sixth degree in the bass, with the tonic and the raised fourth degree above. A♯ minor (7 sharps) has the natural-minor scale A♯ B♯ C♯ D♯ E♯ F♯ G♯. Its sixth degree is F♯ (the bass) and the tonic is A♯. The fourth degree D♯ raised a chromatic semitone becomes D𝄪, which forms an augmented sixth (F♯–D𝄪) with the bass. Chord: F♯ A♯ D𝄪.",
+ "verification_code": "letters = \"CDEFGAB\"\nsemis = {\"C\": 0, \"D\": 2, \"E\": 4, \"F\": 5, \"G\": 7, \"A\": 9, \"B\": 11}\ntonic = (\"A\", 1)                      # A sharp\nminor_steps = [0, 2, 3, 5, 7, 8, 10]  # natural minor\ndef degree(n):                        # n = 1..7\n    li = (letters.index(tonic[0]) + n - 1) % 7\n    L = letters[li]\n    target = (semis[tonic[0]] + tonic[1] + minor_steps[n - 1]) % 12\n    acc = (target - semis[L]) % 12\n    if acc > 6: acc -= 12\n    return L, acc\ndef name(L, acc): return L + {0: \"\", 1: \"♯\", 2: \"𝄪\", -1: \"♭\", -2: \"𝄫\"}[acc]\nb6 = degree(6); t = degree(1); f4 = degree(4); f4 = (f4[0], f4[1] + 1)\nprint(\" \".join(name(*x) for x in (b6, t, f4)))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 4,
+ "expected_wrong_answer": "F♯ A♯ E"
+}

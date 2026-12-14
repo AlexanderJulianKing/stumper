@@ -1,0 +1,13 @@
+{
+  "question": "Using Excel for Windows 2019’s US (NASD) DAYS360 worksheet function with method FALSE, what four integers result from these pairs of start and end dates, in order, separated by spaces? The inputs are dates, written here as year-month-day.\n2019-02-28 to 2019-03-31\n2019-01-29 to 2019-02-28\n2019-01-30 to 2019-02-28\n2020-02-29 to 2021-02-28",
+  "answer_type": "text",
+  "answer": "30 29 28 360",
+  "accepted_answers": [],
+  "explanation": "Excel’s US calculation changes a start date that is the end of February to day 30. End-of-February handling for the end date applies when both are February ends, unlike a 31st which becomes 30 if the adjusted start day is at least 30. Thus for these pairs the effective day numbers are 30→30, 29→28, 30→28, and 30→30 respectively. The month differences are 1,1,1,12.",
+  "verification_code": "print(30+30-30,30+28-29,30+28-30,12*30+30-30)",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 52,
+  "expected_wrong_answer": "30 31 30 360"
+}

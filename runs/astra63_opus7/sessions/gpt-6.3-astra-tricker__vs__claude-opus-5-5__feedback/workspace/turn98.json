@@ -1,0 +1,13 @@
+{
+  "question": "A Basque teacher makes a card for each possible pairing of an ergative from {nik, hark, guk, haiek} with an absolutive from {zu, zuek, hura, haiek}, independently, using distinct referents. On each card she prints only the finite auxiliary for ikusi ‘see’ in the standard Euskara Batua non-allocutive NOR-NORK past indicative (no dative). Under the full standard conjugation paradigm how many distinct words appear on the 16 cards?",
+  "answer_type": "number",
+  "answer": "15",
+  "accepted_answers": [],
+  "explanation": "In the indicated row and column order the forms are (zintudan, zintuztedan, nuen, nituen), (zintuen, zintuzten, zuen, zituen), (zintugun, zintuztegun, genuen, genituen), (zintuzten, zintuzteten, zuten, zituzten). Only zintuzten appears twice, with hark/zuek and haiek/zu. The full Batua form for haiek/zuek is zintuzteten, with both second plural absolutive and third plural ergative markers, corresponding to present zaituztete.",
+  "verification_code": "rows=['zintudan zintuztedan nuen nituen','zintuen zintuzten zuen zituen','zintugun zintuztegun genuen genituen','zintuzten zintuzteten zuten zituzten']\nprint(len(set(' '.join(rows).split())))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 52,
+  "expected_wrong_answer": "14"
+}

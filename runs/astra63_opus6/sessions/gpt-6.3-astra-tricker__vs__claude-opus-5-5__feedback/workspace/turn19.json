@@ -1,0 +1,13 @@
+{
+  "question": "Under standard Polish grammar, what are the eight singular locative forms for these nouns in order, using their literal meanings? sen (sleep), dech (breath), mech (moss), pień (trunk), orzeł (eagle), osioł (donkey), kocioł (cauldron), anioł (angel). The answer is the sequence of bare forms.",
+  "answer_type": "text",
+  "answer": "śnie tchu mchu pniu orle ośle kotle aniele",
+  "accepted_answers": [],
+  "explanation": "Sen uses the reduced and softened stem śn- plus -ie. Dech and mech have reduced stems tch-, mch- plus -u. Pień gives pniu. The alternations for orzeł, osioł and kocioł produce orle, ośle and kotle. Anioł has the e alternation and softening in aniele. These are the ordinary singular locatives, as in we śnie and w kotle.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 25,
+  "expected_wrong_answer": null
+}

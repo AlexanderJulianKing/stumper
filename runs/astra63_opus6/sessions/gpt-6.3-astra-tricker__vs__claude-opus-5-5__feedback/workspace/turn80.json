@@ -1,0 +1,16 @@
+{
+  "question": "In standard Hungarian what are the third-person singular possessive forms for plural possessions of these nouns, in order? kéz, víz, ló, szó (meaning ‘word’, using the v-stem), szem, fül, út, kő, tó, név. Use nominative forms, without articles.",
+  "answer_type": "text",
+  "answer": "kezei vizei lovai szavai szemei fülei útjai kövei tavai nevei",
+  "accepted_answers": [
+    "kezei, vizei, lovai, szavai, szemei, fülei, útjai, kövei, tavai, nevei",
+    "kezei; vizei; lovai; szavai; szemei; fülei; útjai; kövei; tavai; nevei"
+  ],
+  "explanation": "The possessive plural series uses keze-, vize-, lova-, szava-, szeme-, füle-, útja-, köve-, tava-, neve- plus i. In particular út retains length in útjai and the v-stems include the alternation kő to köv-.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 32,
+  "expected_wrong_answer": null
+}

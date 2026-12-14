@@ -1,0 +1,13 @@
+{
+  "question": "In Dyalog APL with ⎕IO←1, let A←2 3 4 5⍴⍳120 and B←3 1 2 1⍉A. What is the integer value of the vector inner product (⍳≢,B)+.×,B ?",
+  "answer_type": "number",
+  "answer": "21198",
+  "accepted_answers": [],
+  "explanation": "In a dyadic transpose each left-hand entry specifies the result axis for the corresponding source axis. Here the second and fourth source axes share result axis 1 (length min(3,5)), the third becomes axis 2 and the first becomes axis 3. Thus B[i,j,k] is A[k,i,j,i] in a 3 by 4 by 2 array. Ravel uses last axis fastest and the left vector has entries 1 through 24, so the dot product is as computed.",
+  "verification_code": "s=[1+60*k+20*i+5*j+i for i in range(3) for j in range(4) for k in range(2)]\nprint(sum(h*x for h,x in enumerate(s,1)))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 52,
+  "expected_wrong_answer": null
+}

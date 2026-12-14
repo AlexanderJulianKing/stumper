@@ -1,0 +1,13 @@
+{
+  "question": "In Euskara Batua, what familiar masculine allocutive (toka) finite verb forms replace the ordinary finite verbs in these six affirmative independent clauses? Hura etorri zen. Ni joan nintzen. Haiek sartu ziren. Hark ura edan zuen. Nik ura edan nuen. Guk ura edan genuen. The listener is not an argument of any verb. The answer is a six-word sequence in that order.",
+  "answer_type": "text",
+  "answer": "zuan ninduan zituan zian nian genian",
+  "accepted_answers": [],
+  "explanation": "In the past allocutive forms of the intransitive paradigm, zen becomes zuan, nintzen ninduan and ziren zituan. In the transitive past with a singular third-person object, the corresponding toka forms for third singular, first singular and first plural agents are zian, nian, genian respectively. The contrast between zuan for zen and zian for zuen distinguishes the two paradigms.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 57,
+  "expected_wrong_answer": null
+}

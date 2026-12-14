@@ -1,0 +1,15 @@
+{
+  "question": "What is the standard Wylie transliteration of བསྒྲུབས་ཤིང་བསྩལ་བའི་བཀའ་བརྒྱུད་ in lower case?",
+  "answer_type": "text",
+  "answer": "bsgrubs shing bstsal ba'i bka' brgyud",
+  "accepted_answers": [
+    "bsgrubs shing bstsal ba’i bka’ brgyud"
+  ],
+  "explanation": "The first syllable has prefix b, superscribed s, root g, subjoined r, u, and finals b and s. The second is sh+i+ng. The third is prefix b over the spelling s+tsa with final l, so bstsal. The fourth is ba with 'i. Then b+ka+' and b+r+g+y+u+d. Wylie separates syllables by spaces.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 65,
+  "expected_wrong_answer": "bsgrubs shing btsal ba'i bka' brgyud"
+}

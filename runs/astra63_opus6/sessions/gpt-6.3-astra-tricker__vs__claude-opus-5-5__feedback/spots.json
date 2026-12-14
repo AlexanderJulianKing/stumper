@@ -1,0 +1,260 @@
+{
+  "sorted_by": "claude-fable-5-2",
+  "families": [
+    {
+      "name": "Sanskrit athematic verb conjugation",
+      "turns": [
+        1,
+        20,
+        24
+      ]
+    },
+    {
+      "name": "Basque ditransitive past auxiliaries",
+      "turns": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "Korean pronunciation and sound-change rules",
+      "turns": [
+        4,
+        8,
+        15
+      ]
+    },
+    {
+      "name": "Sanskrit consonant-stem noun declension",
+      "turns": [
+        5,
+        50,
+        69
+      ]
+    },
+    {
+      "name": "Cryptic crossword clue",
+      "turns": [
+        6
+      ]
+    },
+    {
+      "name": "Thai tones from spelling",
+      "turns": [
+        7,
+        25
+      ]
+    },
+    {
+      "name": "Finnish stacked nominal inflection",
+      "turns": [
+        9,
+        52
+      ]
+    },
+    {
+      "name": "Magic: The Gathering layer interaction",
+      "turns": [
+        10
+      ]
+    },
+    {
+      "name": "Finnish verb mood forms",
+      "turns": [
+        11,
+        81
+      ]
+    },
+    {
+      "name": "Cantonese entering-tone digits",
+      "turns": [
+        12
+      ]
+    },
+    {
+      "name": "Estonian noun case stem changes",
+      "turns": [
+        13,
+        43
+      ]
+    },
+    {
+      "name": "Basque allocutive (hika) auxiliary forms",
+      "turns": [
+        14,
+        17,
+        22,
+        26,
+        31,
+        39,
+        47,
+        60,
+        62,
+        64,
+        70,
+        73
+      ]
+    },
+    {
+      "name": "Nordic irregular noun declension",
+      "turns": [
+        16,
+        54,
+        82,
+        87,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ]
+    },
+    {
+      "name": "Ukrainian vocative of names",
+      "turns": [
+        18
+      ]
+    },
+    {
+      "name": "Polish locative with fleeting vowels",
+      "turns": [
+        19
+      ]
+    },
+    {
+      "name": "Celtic numeral plus noun phrases",
+      "turns": [
+        21,
+        45,
+        46,
+        58,
+        72
+      ]
+    },
+    {
+      "name": "Greek aorist imperative accent",
+      "turns": [
+        23
+      ]
+    },
+    {
+      "name": "Goidelic irregular verb forms",
+      "turns": [
+        27,
+        29,
+        30
+      ]
+    },
+    {
+      "name": "Vigesimal number words",
+      "turns": [
+        28,
+        37,
+        42,
+        48,
+        56,
+        71
+      ]
+    },
+    {
+      "name": "French imperfect subjunctive irregulars",
+      "turns": [
+        32
+      ]
+    },
+    {
+      "name": "Irish genitive singular with article",
+      "turns": [
+        33
+      ]
+    },
+    {
+      "name": "Gothic verb conjugation by class",
+      "turns": [
+        34,
+        36,
+        41,
+        44,
+        51,
+        53,
+        55,
+        57,
+        66,
+        67,
+        68,
+        91
+      ]
+    },
+    {
+      "name": "Nordic strong and irregular verb forms",
+      "turns": [
+        35,
+        86,
+        88,
+        89,
+        92
+      ]
+    },
+    {
+      "name": "Swahili monosyllabic verb forms",
+      "turns": [
+        38
+      ]
+    },
+    {
+      "name": "Latin reduplicated perfects and compounds",
+      "turns": [
+        40
+      ]
+    },
+    {
+      "name": "Welsh feminine possessive mutation",
+      "turns": [
+        49
+      ]
+    },
+    {
+      "name": "Celtic inflected prepositions",
+      "turns": [
+        59,
+        74,
+        75,
+        76,
+        78,
+        79
+      ]
+    },
+    {
+      "name": "Greek perfect middle consonant stems",
+      "turns": [
+        61
+      ]
+    },
+    {
+      "name": "Old English preterite verb forms",
+      "turns": [
+        63,
+        65
+      ]
+    },
+    {
+      "name": "Czech dual remnants in body-part nouns",
+      "turns": [
+        77,
+        83,
+        84,
+        85,
+        90,
+        93
+      ]
+    },
+    {
+      "name": "Hungarian possessive plural stems",
+      "turns": [
+        80
+      ]
+    }
+  ]
+}

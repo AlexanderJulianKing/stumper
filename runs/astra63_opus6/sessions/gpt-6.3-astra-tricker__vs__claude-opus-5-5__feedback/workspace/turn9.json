@@ -1,0 +1,13 @@
+{
+  "question": "In standard Finnish, what forms fill these six blanks in order? Each needs the inessive plural of the noun in parentheses, with the first-person plural possessive suffix and then the clitic -kin. The answer is a six-word sequence. (1) ____ (sydän), (2) ____ (varvas), (3) ____ (hammas), (4) ____ (ruis), (5) ____ (sade), (6) ____ (koe).",
+  "answer_type": "text",
+  "answer": "sydämissämmekin varpaissammekin hampaissammekin rukiissammekin sateissammekin kokeissammekin",
+  "accepted_answers": [],
+  "explanation": "Standard inessive plurals are sydämissä (one m in the stem), varpaissa, hampaissa, rukiissa, sateissa and kokeissa. These use the plural stems sydämi-, varpai-, hampai-, rukii-, satei- and kokei-, with inessive vowel harmony. In each case the possessive ending -mme and then -kin attach directly to the inessive.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 35,
+  "expected_wrong_answer": null
+}

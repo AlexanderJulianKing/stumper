@@ -1,0 +1,16 @@
+{
+  "question": "In standard written Faroese, what are the third-person plural past indicative active forms of these verbs, in order? fara, koma, vera, gera, siga, síggja, fáa, taka, ganga, hava, eta, sova, standa, biðja, bera.",
+  "answer_type": "text",
+  "answer": "fóru komu vóru gjørdu søgdu sóu fingu tóku gingu høvdu ótu svóvu stóðu bóðu bóru",
+  "accepted_answers": [
+    "fóru, komu, vóru, gjørdu, søgdu, sóu, fingu, tóku, gingu, høvdu, ótu, svóvu, stóðu, bóðu, bóru",
+    "fóru; komu; vóru; gjørdu; søgdu; sóu; fingu; tóku; gingu; høvdu; ótu; svóvu; stóðu; bóðu; bóru"
+  ],
+  "explanation": "Faroese has uniform plural preterites in -u here. The strong or irregular plural bases are fór-, kom-, vór-, só-, fing-, tók-, ging-, ót-, svóv-, stóð-, bóð- and bór-. The weak/dental forms for gera, siga and hava are gjørdu, søgdu and høvdu. Interleaving those gives the sequence.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 51,
+  "expected_wrong_answer": null
+}

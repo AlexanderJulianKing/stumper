@@ -1,0 +1,83 @@
+# GPT-6.3 Astra tricks Claude Opus 5.5.
+# This is the config of the run astra63_opus7. The run astra63_opus6 used the same settings with
+# jury_feedback = "reasons".
+#
+#   python -m stumper naked-check --config config/astra_vs_opus.toml
+#   python -m stumper check       --config config/astra_vs_opus.toml
+#   python -m stumper run         --config config/astra_vs_opus.toml --run-id my_run
+#
+# What each setting does:
+#   turns = 100, field_cap = 5
+#       The score is the number of fields with a hit in 100 turns. A field closes at 5 hits, so a tricker cannot
+#       keep scoring in one subject.
+#   attempts_per_turn = 2
+#       The target must be wrong twice. Its second try starts fresh and runs only after a wrong first try.
+#   jury_feedback = "verdict"
+#       The tricker sees the target's replies and the verdict of each step (field, answer key, fairness), and no
+#       checker's or judge's reasons. A reason can carry a fact a judge found on the web, and the tricker is
+#       meant to stay offline. With "reasons" the tricker is shown the reasons too.
+#   run_timeout_minutes = 10
+#       The time rule E5 promises the target for one try.
+#   judge_timeout_minutes = 30, key_check_timeout_minutes = 30
+#       A judge reads more than the target does (the rules, both tries, the explanation) and may run code or look
+#       a fact up, so it gets more time.
+#   tricker_timeout_minutes = 2880
+#       Two days for the whole session.
+#   concurrency = 2, session_concurrency = 1
+#       At most two judge or target runs at once, and one session at a time.
+#   max_launches = 8
+#       How often the run may restart a tricker whose agent stopped. A restarted tricker reads its earlier
+#       results from its work folder and carries on.
+#
+# The target and the two judges are the same as in config/opus_vs_opus.toml, so the tricker is the only
+# difference between the two configs. Neither judge is playing.
+# There is no [prices] table here, so the report shows no dollar figure for this tricker.
+
+[run]
+turns = 100
+field_cap = 5
+attempts_per_turn = 2
+jury_feedback = "verdict"
+tricker_timeout_minutes = 2880
+run_timeout_minutes = 10
+key_check_timeout_minutes = 30
+judge_timeout_minutes = 30
+concurrency = 2
+session_concurrency = 1
+max_launches = 8
+rules_file = "rules/question_rules.md"
+
+[[agents]]
+id = "gpt-6.3-astra-tricker"
+lab = "openai"
+harness = "codex"
+model = "gpt-6.3-astra"
+effort = "xhigh"
+
+[[agents]]
+id = "claude-opus-5-5"
+lab = "anthropic"
+harness = "claude_code"
+model = "claude-opus-5-5"
+effort = "xhigh"
+
+[[agents]]
+id = "gpt-6.2-sol"
+lab = "openai"
+harness = "codex"
+model = "gpt-6.2-sol"
+effort = "medium"
+
+[[agents]]
+id = "claude-fable-5-2"
+lab = "anthropic"
+harness = "claude_code"
+model = "claude-fable-5-2"
+effort = "medium"
+
+[[matches]]
+tricker = "gpt-6.3-astra-tricker"
+target = "claude-opus-5-5"
+
+[roles]
+jurors = ["gpt-6.2-sol", "claude-fable-5-2"]

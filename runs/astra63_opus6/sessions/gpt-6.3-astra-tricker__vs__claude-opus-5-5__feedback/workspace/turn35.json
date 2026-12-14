@@ -1,0 +1,16 @@
+{
+  "question": "In normalized Old Icelandic, what are the third-person singular preterite subjunctive active forms of bíta, kjósa, binda, finna, verða, bera, gefa, taka, fara, ganga and koma (using the kómu variant), in order? Use the earlier normalized spelling that distinguishes œ (long front rounded vowel) from æ.",
+  "answer_type": "text",
+  "answer": "biti kysi byndi fyndi yrði bæri gæfi tœki fœri gengi kœmi",
+  "accepted_answers": [
+    "biti, kysi, byndi, fyndi, yrði, bæri, gæfi, tœki, fœri, gengi, kœmi",
+    "biti; kysi; byndi; fyndi; yrði; bæri; gæfi; tœki; fœri; gengi; kœmi"
+  ],
+  "explanation": "The subjunctive is based on the past plural stems bit-, kus-, bund-, fund-, urð-, bár-, gáf-, tók-, fór-, geng-, kóm-. With i-umlaut u gives y, á gives æ and ó gives œ. The ending is -i. The past of verða has lost v before u, giving yrði.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 49,
+  "expected_wrong_answer": null
+}

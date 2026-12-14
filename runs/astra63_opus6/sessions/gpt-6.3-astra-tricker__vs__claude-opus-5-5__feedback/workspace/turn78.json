@@ -1,0 +1,16 @@
+{
+  "question": "In standard literary Welsh, what are the third-person singular feminine inflected forms of the following prepositions, in order? am, ar, at, gan, heb, i, o, rhag, rhwng, trwy, wrth, yn. Use the bare forms, without reinforcing pronouns.",
+  "answer_type": "text",
+  "answer": "amdani arni ati ganddi hebddi iddi ohoni rhagddi rhyngddi trwyddi wrthi ynddi",
+  "accepted_answers": [
+    "amdani, arni, ati, ganddi, hebddi, iddi, ohoni, rhagddi, rhyngddi, trwyddi, wrthi, ynddi",
+    "amdani; arni; ati; ganddi; hebddi; iddi; ohoni; rhagddi; rhyngddi; trwyddi; wrthi; ynddi"
+  ],
+  "explanation": "The bases are amdan-, arn-, at-, gandd-, hebdd-, idd-, ohon-, rhagdd-, rhyngdd-, trwydd-, wrth- and yndd-. Feminine singular adds i in each case. This contrasts with masculine forms such as ganddo or trwyddo.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 27,
+  "expected_wrong_answer": null
+}

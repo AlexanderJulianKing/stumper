@@ -1,0 +1,16 @@
+{
+  "question": "In standard Swahili, what are the six single verb forms obtained from -la ‘eat’ in this order? (1) ‘they ate it’ (object chakula), (2) ‘they did not eat it’ (chakula), (3) ‘who ate’ (class 2 subject relative, explicit past tense, no object prefix), (4) ‘which they ate’ (chakula, explicit past tense with internal relative marker and no object marker), (5) ‘eat!’ (plural positive imperative with no object marker), (6) ‘eat it!’ (singular positive imperative with chakula object marker).",
+  "answer_type": "text",
+  "answer": "walikila hawakukila waliokula walichokula kuleni kile",
+  "accepted_answers": [
+    "walikila, hawakukila, waliokula, walichokula, kuleni, kile",
+    "walikila; hawakukila; waliokula; walichokula; kuleni; kile"
+  ],
+  "explanation": "With ki- as object marker the infinitival support ku- drops, giving wa-li-ki-la and ha-wa-ku-ki-la with negative past ku-. Internal relative markers are -o- and -cho- and the monosyllabic root retains ku-, hence waliokula and walichokula. The plural of kula! is kuleni! and a prefix ki- gives the imperative ki-l-e.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 45,
+  "expected_wrong_answer": null
+}

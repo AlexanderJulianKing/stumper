@@ -1,0 +1,13 @@
+{
+  "question": "In standard Klingon, a group of instructors issues the following commands to a class. What would the instructors’ own corresponding first-person plural indicative verb words be if they carried out each action themselves instead? For example, ‘Stand!’ becomes ‘We stand.’ Retain each object exactly, preserve aspect, use full explicit agreement and give the verb words as a space-separated sequence.\nA. ngop yItlhap! (Take the plates!)\nB. paqmey tItlhap! (Take the books!)\nC. negh yIlegh! (See the soldiers collectively!)\nD. puqpu' tIlegh! (See the children!)\nE. peQam! (Stand!)\nF. puq yIQaH! (Help the child!)\nG. tlhInganpu' tIQaHtaH! (Keep helping the Klingons!)\nH. QongDaqmey tIlegh! (See the beds!)",
+  "answer_type": "text",
+  "answer": "wItlhap DItlhap wIlegh DIlegh maQam wIQaH DIQaHtaH DIlegh",
+  "accepted_answers": [],
+  "explanation": "The third-person singular objects of yI- (here including the inherently plural but grammatically singular ngop and negh) require wI- with maH. The ordinary third-person plural objects of tI- require DI-. The subject-only imperative pe- becomes ma-. The continuous -taH stays attached to QaH in G.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 45,
+  "expected_wrong_answer": null
+}

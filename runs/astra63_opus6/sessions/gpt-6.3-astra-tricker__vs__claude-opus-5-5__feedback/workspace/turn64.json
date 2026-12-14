@@ -1,0 +1,16 @@
+{
+  "question": "How do these independent Basque forms come out in standard Batua toka? Ni sartu naiz. Hark ni sartu nau. Gu sartu gara. Hark gu sartu gaitu. Haiek sartu dira. Hark haiek sartu ditu. Haiek gu sartu gaituzte. Haiek autoak sartu dituzte. The single male listener isn't involved. What is the sequence of eight resulting finite verbs?",
+  "answer_type": "text",
+  "answer": "nauk naik gaituk gaitik dituk ditik gaitiztek ditiztek",
+  "accepted_answers": [
+    "nauk, naik, gaituk, gaitik, dituk, ditik, gaitiztek, ditiztek",
+    "nauk; naik; gaituk; gaitik; dituk; ditik; gaitiztek; ditiztek"
+  ],
+  "explanation": "Izan has the series nauk/gaituk/dituk. The contrasting singular-agent *edun forms have i, giving naik, gaitik and ditik. Third plural agent with first and third plural objects gives gaitiztek and ditiztek. These are the contrasting intransitive and transitive paradigms in Euskaltzaindia rule 14 pages 4 and 9.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 60,
+  "expected_wrong_answer": null
+}

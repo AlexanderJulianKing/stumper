@@ -1,0 +1,13 @@
+{
+  "question": "In the Gregorian ecclesiastical calculation of Easter (Western), what are the dates of the ecclesiastical Paschal full moons in 1954, 1981, 2049 and 2076? The answer is the sequence of day numbers in April separated by spaces, calculated under the fixed Gregorian rules, not a prediction of observations.",
+  "answer_type": "text",
+  "answer": "17 18 17 18",
+  "accepted_answers": [],
+  "explanation": "The uncorrected Metonic offsets h=(19*(Y mod 19)+C-C//4-g+15) mod 30, C=Y//100, g=(C-(C+8)//25+1)//3, are either 28 with high Golden Number or 29 in these years. For h=28 and Y mod 19>10, move April 18 to April 17. For h=29, move April 19 to April 18. These are full-moon dates before taking the next Sunday.",
+  "verification_code": "def f(y):\n c=y//100\n g=(c-(c+8)//25+1)//3\n h=(19*(y%19)+c-c//4-g+15)%30\n return h-10-(h==29 or h==28 and y%19>10)\nprint(*map(f,[1954,1981,2049,2076]))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 36,
+  "expected_wrong_answer": "18 19 18 19"
+}

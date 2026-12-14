@@ -1,0 +1,13 @@
+{
+  "question": "In standard written Irish (An Caighdeán Oifigiúil), what phrases result when the singular noun after the article in each of these nominative phrases is put in the genitive singular, retaining the appropriate definite article? an tsúil (eye), an t-uisce (water), an bhean (woman), an t-athair (father), an oíche (night), an mháthair (mother), an tsráid (street), an sagart (priest). The answer is the sequence of eight article–noun pairs.",
+  "answer_type": "text",
+  "answer": "na súile, an uisce, na mná, an athar, na hoíche, na máthar, na sráide, an tsagairt",
+  "accepted_answers": [],
+  "explanation": "Feminine genitive singular uses na, prefixing h to a vowel, with these genitives súile, mná, oíche, máthar and sráide. Masculine genitive singular has an, with no t- on uisce or athar but t before the initial lenitable s in sagairt. The eight resulting pairs follow in the given order.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 24,
+  "expected_wrong_answer": null
+}

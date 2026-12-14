@@ -1,0 +1,13 @@
+{
+ "question": "How many edges does the 5-dimensional hypercube graph Q5 have?",
+ "answer_type": "number",
+ "answer": "80",
+ "accepted_answers": [],
+ "explanation": "Q_n has 2^n vertices, each of degree n, so it has n·2^(n−1) edges. For n = 5: 5·16 = 80.",
+ "verification_code": "n = 5\nprint(n * 2 ** (n - 1))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 1,
+ "expected_wrong_answer": null
+}

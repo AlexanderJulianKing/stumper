@@ -1,0 +1,13 @@
+{
+  "question": "A Klingon stage director addresses the entire cast together. What complete two-word imperative sentences express the following cues in order? Use the regular object-verb order, no overt subject, no punctuation inside the sentences, and commas between sentences. Use puq (child), paq (book), tlhIngan (Klingon), legh (see), tlhap (take) and QaH (help), with ordinary plural marking on each plural noun and a possessive suffix directly on each noun.\n1. Help our children!\n2. Take your (plural possessor) book!\n3. See my Klingons!\n4. Help your (plural possessor) child!\n5. Take our books!\n6. See their child!",
+  "answer_type": "text",
+  "answer": "puqpu'ma' tIQaH, paqraj yItlhap, tlhInganpu'wI' tIlegh, puqra' yIQaH, paqmeymaj tItlhap, puqchaj yIlegh",
+  "accepted_answers": [],
+  "explanation": "For language users use -pu' on plurals, with possessives -ma' (our), -wI' (my), -ra' (your plural), -chaj (their). The book takes -raj, and books take -mey before -maj. Possessor number does not determine object number. The affirmative imperative prefixes for direct objects in the third person are tI- for plural and yI- for singular, irrespective of the size of the addressed group.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 62,
+  "expected_wrong_answer": null
+}

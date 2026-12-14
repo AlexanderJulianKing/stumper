@@ -1,0 +1,16 @@
+{
+  "question": "What are the first-person singular future perfect active indicative forms in Classical Latin for these verbs, in order? cadō, caedō, occidō ‘fall’, occīdō ‘kill’, canō, concinō, pellō, repellō, tangō, attingō, pangō (using pepigī). Mark long vowels with macrons, even in closed syllables, and leave short vowels unmarked.",
+  "answer_type": "text",
+  "answer": "ceciderō cecīderō occiderō occīderō cecinerō concinuerō pepulerō reppulerō tetigerō attigerō pepigerō",
+  "accepted_answers": [
+    "ceciderō, cecīderō, occiderō, occīderō, cecinerō, concinuerō, pepulerō, reppulerō, tetigerō, attigerō, pepigerō",
+    "ceciderō; cecīderō; occiderō; occīderō; cecinerō; concinuerō; pepulerō; reppulerō; tetigerō; attigerō; pepigerō"
+  ],
+  "explanation": "The perfect stems are cecid-, cecīd-, occid-, occīd-, cecin-, concinu-, pepul-, reppul-, tetig-, attig- and pepig-. Compounds often lose reduplication. Repello has reppuli. Each stem takes first singular future perfect -erō.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 47,
+  "expected_wrong_answer": null
+}

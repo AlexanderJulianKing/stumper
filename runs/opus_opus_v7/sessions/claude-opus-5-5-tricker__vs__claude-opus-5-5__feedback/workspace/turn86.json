@@ -1,0 +1,13 @@
+{
+ "question": "How many rectangles (of all sizes, with sides along the grid lines) are there on a standard 8 × 8 chessboard?",
+ "answer_type": "number",
+ "answer": "1296",
+ "accepted_answers": [],
+ "explanation": "A rectangle is chosen by picking 2 of the 9 vertical lines and 2 of the 9 horizontal lines: C(9,2)^2 = 36^2 = 1296.",
+ "verification_code": "from math import comb\nprint(comb(9, 2) ** 2)\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 1,
+ "expected_wrong_answer": "204"
+}

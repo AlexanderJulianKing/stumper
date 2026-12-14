@@ -1,0 +1,16 @@
+{
+  "question": "In standard Basque (Batua), put each of the following six intransitive clauses into familiar masculine allocutive speech to a man not involved in the events. What are the six resulting finite auxiliaries in order? Hura etorri zait. Hura etorri zaigu. Hura etorri zaio. Hura etorri zaie. Haiek etorri zaizkit. Haiek etorri zaizkigu.",
+  "answer_type": "text",
+  "answer": "zaidak zaiguk zaiok zaiek zaizkidak zaizkiguk",
+  "accepted_answers": [
+    "zaidak, zaiguk, zaiok, zaiek, zaizkidak, zaizkiguk",
+    "zaidak; zaiguk; zaiok; zaiek; zaizkidak; zaizkiguk"
+  ],
+  "explanation": "These NOR-NORI forms retain zai- for a singular absolutive and zaizki- for a plural one. The first singular dative -t expands to -da- before masculine allocutive -k. First plural -gu and third person -o, -e take -k directly. This gives zaidak, zaiguk, zaiok, zaiek, zaizkidak, zaizkiguk.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 38,
+  "expected_wrong_answer": null
+}

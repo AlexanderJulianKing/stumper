@@ -1,0 +1,16 @@
+{
+  "question": "In standard Basque (Batua), an older man is telling his male friend about the past, using toka throughout. Which auxiliaries fill these independent clauses in the simple past indicative, in order? Hark ni ikusi ____. Hark gu ikusi ____. Hark haiek ikusi ____. Haiek ni ikusi ____. Haiek gu ikusi ____. Haiek sagarrak jan ____. The listener isn't a participant.",
+  "answer_type": "text",
+  "answer": "nindian gintian zitian ninditean gintiztean zitiztean",
+  "accepted_answers": [
+    "nindian, gintian, zitian, ninditean, gintiztean, zitiztean",
+    "nindian; gintian; zitian; ninditean; gintiztean; zitiztean"
+  ],
+  "explanation": "The ordinary past forms are ninduen, gintuen, zituen, ninduten, gintuzten and zituzten. The masculine allocutive *edun series here uses -ian, -itean and -iztean on the respective bases. See Euskaltzaindia rule 14, *edun past table. First-person objects have nind- and gint-, distinct from third plural zit-.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 68,
+  "expected_wrong_answer": null
+}

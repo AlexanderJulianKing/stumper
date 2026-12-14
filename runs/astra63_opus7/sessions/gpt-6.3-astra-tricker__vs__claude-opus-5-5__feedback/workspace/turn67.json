@@ -1,0 +1,13 @@
+{
+  "question": "In twelve-tone pitch-class set theory consider all nine-element subsets of {0,…,11}, identifying sets related by transposition but not additionally identifying inversions. Take one representative per class. For each representative take its normal order by Allen Forte’s convention and transpose that order to start on 0, reducing entries to 0 through 11. What is the grand total of all entries of all these resulting lists?",
+  "answer_type": "number",
+  "answer": "780",
+  "accepted_answers": [],
+  "explanation": "Use rotations only, since inversion is not an identification. Express each rotation from 0. For Forte compare span, then distances from the start through the second, third, etc., minimizing at the first difference. That yields one standardized list per orbit even for rotationally symmetric sets. Sum the lists once each. The alternative right-to-left tie breaking of Rahn gives 783.",
+  "verification_code": "from itertools import combinations\nforms=set()\nfor s in combinations(range(12),9):\n c=[tuple(sorted((x-y)%12 for x in s)) for y in s]\n forms.add(min(c,key=lambda l:(l[-1],l)))\nprint(sum(map(sum,forms)))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 45,
+  "expected_wrong_answer": "783"
+}

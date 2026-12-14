@@ -1,0 +1,13 @@
+{
+  "question": "A Mandarin tone drill for zero-initial syllables has the following readings in Hanyu Pinyin: yī yí yǐ yì wū wú wǔ wù yū yú yǔ yù. What is the corresponding lowercase sequence in full Gwoyeu Romatzyh tonal spelling, with spaces between syllables (citation tones, no word-specific abbreviations)?",
+  "answer_type": "text",
+  "answer": "i yi yii yih u wu wuu wuh iu yu yeu yuh",
+  "accepted_answers": [],
+  "explanation": "For zero-initial i, u, iu the unmarked first tone is the bare final. Tone 2 gives yi, wu, yu. Tone 3 doubles i or u in the simple finals and changes iu to eu, retaining the initial glide for zero-initial syllables. Tone 4 takes the glide initial and ends in h for all three.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 45,
+  "expected_wrong_answer": "i yi yii yih u wu wuu wuh iu yu yeu yuhh"
+}

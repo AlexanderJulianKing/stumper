@@ -1,0 +1,13 @@
+{
+  "question": "In Classical Attic Greek, what are the accented second-person singular second aorist active imperatives of ἔρχομαι, λέγω (using εἶπον), εὑρίσκω, ὁράω, λαμβάνω, ἀπέρχομαι, καταλαμβάνω and προσέρχομαι, in order? Use polytonic Greek, each form in isolation, with the short -ε ending.",
+  "answer_type": "text",
+  "answer": "ἐλθέ εἰπέ εὑρέ ἰδέ λαβέ ἄπελθε κατάλαβε πρόσελθε",
+  "accepted_answers": [],
+  "explanation": "The five simplex forms with exceptional final accent are ἐλθέ, εἰπέ, εὑρέ, ἰδέ and λαβέ. In compounds of these aorists the accent is recessive. With a short ultima, it goes to the antepenult in ἄπελθε, κατάλαβε and πρόσελθε. Elision of the o of ἀπο- before ἐλθ- gives ἀπελθ-.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 33,
+  "expected_wrong_answer": null
+}

@@ -1,0 +1,13 @@
+{
+  "question": "A reading quiz on Arthur Conan Doyle’s original Sherlock Holmes stories asks for the surnames, in order, of these six characters: the Scotland Yard inspector who investigates the Norwood builder case, the young Scotland Yard detective who consults Holmes about Black Peter, the inspector who brings Holmes the story of the Six Napoleons, the Surrey police inspector in the Wisteria Lodge case, the inspector who works on the Reigate case while Holmes is recuperating, and the inspector who meets Holmes and Watson at Tavistock with Colonel Ross in Silver Blaze. What is the space-separated sequence?",
+  "answer_type": "text",
+  "answer": "Lestrade Hopkins Lestrade Baynes Forrester Gregory",
+  "accepted_answers": [],
+  "explanation": "Lestrade arrests McFarlane. Stanley Hopkins consults Holmes in Black Peter. Lestrade brings the story of the smashed busts. Baynes is the Surrey detective in Wisteria Lodge. Forrester visits Holmes at Colonel Hayter's in The Reigate Squires. Gregory is the inspector on the Dartmoor case involving the missing racehorse.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 55,
+  "expected_wrong_answer": null
+}

@@ -1,0 +1,15 @@
+{
+  "question": "What is the answer to this British cryptic crossword clue?\nSomething growing quietly by old measure, one with a Conservative (9)",
+  "answer_type": "word",
+  "answer": "pellitory",
+  "accepted_answers": [
+    "PELLITORY"
+  ],
+  "explanation": "A pellitory is a plant, e.g. pellitory-of-the-wall. The wordplay joins P (quietly, piano), ELL (old unit of length), I (one) and TORY (a politician on the right), one with a Conservative giving I + TORY. Both definition and exact charade agree.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 47,
+  "expected_wrong_answer": null
+}

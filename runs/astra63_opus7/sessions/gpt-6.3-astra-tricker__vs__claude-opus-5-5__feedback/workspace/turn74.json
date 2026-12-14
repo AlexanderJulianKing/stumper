@@ -1,0 +1,13 @@
+{
+  "question": "In standard Klingon, an instructor addresses the whole class as a group throughout. What are the six one-word commands below in order, using legh ‘see’, Qoy ‘hear’ and Qam ‘stand’ as specified and the ordinary negative imperative construction where appropriate? Use spaces between commands.\n1. Don’t see him!\n2. Hear them!\n3. Don’t stand! (no object)\n4. Hear us!\n5. Don’t see me!\n6. Hear her!",
+  "answer_type": "text",
+  "answer": "yIleghQo' tIQoy peQamQo' ghIQoy HIleghQo' yIQoy",
+  "accepted_answers": [],
+  "explanation": "For plural addressees the no-object imperative uses pe-, while with a third-person singular object it is yI- and with third-person plural object tI-. Imperatives with first-person objects use ghI- for us and HI- for me irrespective of number of addressees. Negative imperatives suffix -Qo'. Thus the six constructions are yI-legh-Qo', tI-Qoy, pe-Qam-Qo', ghI-Qoy, HI-legh-Qo', yI-Qoy.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 54,
+  "expected_wrong_answer": "tIleghQo' tIQoy peQamQo' ghIQoy HIleghQo' tIQoy"
+}

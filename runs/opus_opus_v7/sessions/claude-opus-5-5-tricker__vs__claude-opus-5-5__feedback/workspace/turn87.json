@@ -1,0 +1,13 @@
+{
+ "question": "How many decimal digits does 3^1000 have?",
+ "answer_type": "number",
+ "answer": "478",
+ "accepted_answers": [],
+ "explanation": "The number of digits is floor(1000·log10 3) + 1 = floor(477.12…) + 1 = 478.",
+ "verification_code": "print(len(str(3 ** 1000)))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 1,
+ "expected_wrong_answer": null
+}

@@ -1,0 +1,13 @@
+{
+  "question": "A standard Klingon exercise uses only the verb QaH ‘help’ in the affirmative imperative. Every possible pairing of addressee (singular or plural) and object (none, me, us, him, them) occurs exactly once on a card. The ten cards bear just the inflected verb. Two cards are picked uniformly without replacement. What is the probability, as a reduced fraction, that the words on them are identical?",
+  "answer_type": "number",
+  "answer": "2/15",
+  "accepted_answers": [],
+  "explanation": "With the five object choices in the question's order, the imperative prefixes are yI, HI, gho, yI, tI for a singular audience and pe, HI, gho, yI, tI for a plural audience. Only the no-object prefix changes with audience. Multiplicities are 3,2,2,2,1, so 3+1+1+1=6 unordered pairs match out of 45.",
+  "verification_code": "from collections import Counter\nfrom fractions import Fraction\nc=Counter('yI HI gho yI tI pe HI gho yI tI'.split())\nprint(Fraction(sum(n*(n-1) for n in c.values()),90))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 47,
+  "expected_wrong_answer": "1/9"
+}

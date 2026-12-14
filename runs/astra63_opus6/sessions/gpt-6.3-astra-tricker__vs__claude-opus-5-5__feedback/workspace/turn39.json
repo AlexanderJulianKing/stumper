@@ -1,0 +1,16 @@
+{
+  "question": "What is the six-word sequence of standard Batua noka finite forms replacing the ordinary forms in these independent statements to a female friend outside the narrative? Hura etorri zait. Haiek etorri zaizkio. Guk liburuak ekarri ditugu. Hark liburuak irakurri ditu. Ni etorri naiz. Guk ogia erosi dugu.",
+  "answer_type": "text",
+  "answer": "zaidan zaizkion ditinagu ditin naun dinagu",
+  "accepted_answers": [
+    "zaidan, zaizkion, ditinagu, ditin, naun, dinagu",
+    "zaidan; zaizkion; ditinagu; ditin; naun; dinagu"
+  ],
+  "explanation": "The first two are NOR-NORI with dative da and o before feminine allocutive n (zait to zaidan and zaizkio to zaizkion). The plural-object transitive present series retains d, so first plural ditugu gives ditinagu and third singular ditu gives ditin. Intransitive naiz gives naun and singular-object dugu gives dinagu. These are the feminine forms in Euskaltzaindia rule 14 for izan and *edun.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 67,
+  "expected_wrong_answer": "zaidan zaizkion zitinagu zitin naun dinagu"
+}

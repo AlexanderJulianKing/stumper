@@ -1,0 +1,16 @@
+{
+  "question": "In the full declension paradigm of standard modern Faroese, what are the definite genitive plurals, using the suffixed definite article, of these nouns in order? maður, barn, bók, fótur, móðir, faðir, bróðir, systir, dóttir. Use the morphological forms even though this case has limited use.",
+  "answer_type": "text",
+  "answer": "mannanna barnanna bókanna fótanna møðranna fedranna brøðranna systranna døtranna",
+  "accepted_answers": [
+    "mannanna, barnanna, bókanna, fótanna, møðranna, fedranna, brøðranna, systranna, døtranna",
+    "mannanna; barnanna; bókanna; fótanna; møðranna; fedranna; brøðranna; systranna; døtranna"
+  ],
+  "explanation": "The indefinite genitive plurals are manna, barna, bóka, fóta, møðra, fedra, brøðra, systra, døtra. The modern plural stem of faðir has d (Málráðið, malrad.fo/482). Suffixed genitive plural article -nna after final -a gives the definite forms in -anna throughout.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 73,
+  "expected_wrong_answer": "mannanna barnanna bókanna fótanna møðranna feðranna brøðranna systranna døtranna"
+}

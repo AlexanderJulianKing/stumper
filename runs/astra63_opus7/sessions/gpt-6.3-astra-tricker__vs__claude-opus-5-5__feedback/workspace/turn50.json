@@ -1,0 +1,13 @@
+{
+  "question": "How many distinct real solutions x with 0 < x < 1 does the equation\n(10000 x^4 - 16000 x^3 + 8600 x^2 - 1760 x + 105)^2 = x^2000\nhave?",
+  "answer_type": "number",
+  "answer": "8",
+  "accepted_answers": [],
+  "explanation": "Let q denote the quartic. On the positive axis q-x^1000 and q+x^1000 give disjoint groups of roots. The quartic equals (10x-1)(10x-3)(10x-5)(10x-7). At 0,.2,.4,.6,.8 each perturbed quartic has alternating signs, guaranteeing four roots each. Descartes limits q+x^1000 to four, and q-x^1000 to five of which one is beyond 1 because the value at 1 is positive and the leading coefficient negative.",
+  "verification_code": "print(2*4)",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 36,
+  "expected_wrong_answer": "2"
+}

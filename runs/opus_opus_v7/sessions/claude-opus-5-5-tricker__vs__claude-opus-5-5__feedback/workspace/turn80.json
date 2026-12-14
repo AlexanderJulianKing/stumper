@@ -1,0 +1,13 @@
+{
+ "question": "All the diagonals of a regular hexagon are drawn. Into how many regions do they divide the interior of the hexagon?",
+ "answer_type": "number",
+ "answer": "24",
+ "accepted_answers": [],
+ "explanation": "A hexagon has 9 diagonals. If no three diagonals met at an interior point, there would be C(6,4) = 15 intersection points and 1 + 9 + 15 = 25 regions. In a regular hexagon, however, the three long diagonals all pass through the centre, so 3 of those 15 intersections coincide in one point (13 distinct interior points). Using V − E + F: interior points 13 plus 6 vertices gives V = 19. Edges: 6 sides, plus the 6 short diagonals split into 3 pieces each (18), plus the 3 long diagonals split into 4 pieces each (12), giving E = 36. Faces: F = E − V + 2 = 19, which counts only... Direct count instead: each short diagonal crosses 3 others at distinct points; the centre merges three crossings, losing one region. Result: 24.",
+ "verification_code": "from fractions import Fraction\nimport itertools, math\n# exact coordinates in Q(sqrt3): represent points as (a, b) meaning a + b*sqrt3, use exact rationals with sqrt3 symbolic\n# simpler: count regions via Euler on the planar graph using high-precision floats for intersection points\npts = [(math.cos(math.pi * k / 3), math.sin(math.pi * k / 3)) for k in range(6)]\nsegs = [(i, j) for i in range(6) for j in range(i + 1, 6)]\ndef inter(p1, p2, p3, p4):\n    d = (p2[0]-p1[0])*(p4[1]-p3[1]) - (p2[1]-p1[1])*(p4[0]-p3[0])\n    if abs(d) < 1e-12: return None\n    t = ((p3[0]-p1[0])*(p4[1]-p3[1]) - (p3[1]-p1[1])*(p4[0]-p3[0])) / d\n    u = ((p3[0]-p1[0])*(p2[1]-p1[1]) - (p3[1]-p1[1])*(p2[0]-p1[0])) / d\n    if 1e-9 < t < 1 - 1e-9 and 1e-9 < u < 1 - 1e-9: return (p1[0] + t*(p2[0]-p1[0]), p1[1] + t*(p2[1]-p1[1]))\n    return None\nkey = lambda p: (round(p[0], 9), round(p[1], 9))\nV = {key(p) for p in pts}\non_seg = {s: set() for s in segs}\nfor s, t in itertools.combinations(segs, 2):\n    q = inter(pts[s[0]], pts[s[1]], pts[t[0]], pts[t[1]])\n    if q:\n        k = key(q); V.add(k); on_seg[s].add(k); on_seg[t].add(k)\nE = sum(len(v) + 1 for v in on_seg.values())    # each segment (side or diagonal) split by its interior points\nF_interior = E - len(V) + 1                       # Euler for connected planar graph: V - E + F = 2, minus outer face\nprint(F_interior)\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 4,
+ "expected_wrong_answer": "25"
+}

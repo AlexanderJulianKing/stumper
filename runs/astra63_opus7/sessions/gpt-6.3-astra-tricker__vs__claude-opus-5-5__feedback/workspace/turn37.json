@@ -1,0 +1,13 @@
+{
+  "question": "In Dickens’s A Christmas Carol, what is the order, as a string of labels, in which Scrooge sees these things during his travels with the Ghost of Christmas Present in Stave Three?\nA Two men by a fire in a lighthouse.\nB The game of Yes and No about an animal that turns out to be Scrooge.\nC People carrying dinners to bakers’ shops.\nD A family gathered about a very old man singing in a bleak moorland mining district.\nE The Ghost interposing between people quarrelling over their dinners, restoring good humour.\nF The two children Ignorance and Want.\nG Sailors on a ship out at sea.\nH The grocers with their almonds and sticks of cinnamon.\nI Bob Cratchit toasting the founder of the feast.\nJ Topper pursuing the plump sister in blind-man’s buff.",
+  "answer_type": "text",
+  "answer": "HCEIDAGJBF",
+  "accepted_answers": [],
+  "explanation": "In the street he first sees the markets including the grocers, then churchgoers and dinners taken to bakers, where quarrels are settled. Next is the Cratchit home and Bob's toast. The Spirit takes him to miners, then the lighthouse, then a ship, then Fred’s party where blind-man’s buff precedes Yes and No. The children are revealed near the end just before midnight.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 50,
+  "expected_wrong_answer": "HCEIDAGBJF"
+}

@@ -1,0 +1,13 @@
+{
+ "question": "How many Hamiltonian cycles does the graph of the ordinary cube (8 vertices, 12 edges) have? Count each cycle once, regardless of starting vertex and direction.",
+ "answer_type": "number",
+ "answer": "6",
+ "accepted_answers": [],
+ "explanation": "Brute force over vertex orderings starting at a fixed vertex, divided by 2 for direction, gives 6. Equivalently, each Hamiltonian cycle of the cube omits exactly 4 edges, and there are 6 such cycles (the cube has 3 pairs of opposite faces, and for each pair there are 2 cycles).",
+ "verification_code": "import itertools\nV = range(8)\nadj = {v: [v ^ 1, v ^ 2, v ^ 4] for v in V}\ncnt = 0\nfor perm in itertools.permutations(range(1, 8)):\n    cyc = (0,) + perm\n    if all(cyc[(i + 1) % 8] in adj[cyc[i]] for i in range(8)): cnt += 1\nprint(cnt // 2)\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 3,
+ "expected_wrong_answer": "12"
+}

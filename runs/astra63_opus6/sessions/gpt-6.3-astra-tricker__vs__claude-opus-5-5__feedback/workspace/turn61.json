@@ -1,0 +1,16 @@
+{
+  "question": "In Classical Attic Greek, what are the first-person plural perfect middle/passive indicative forms of γράφω, πέμπω, τρίβω, διώκω, πλέκω, πράττω, τάττω and φυλάττω in order? Use standard polytonic spelling.",
+  "answer_type": "text",
+  "answer": "γεγράμμεθα πεπέμμεθα τετρίμμεθα δεδιώγμεθα πεπλέγμεθα πεπράγμεθα τετάγμεθα πεφυλάγμεθα",
+  "accepted_answers": [
+    "γεγράμμεθα, πεπέμμεθα, τετρίμμεθα, δεδιώγμεθα, πεπλέγμεθα, πεπράγμεθα, τετάγμεθα, πεφυλάγμεθα",
+    "γεγράμμεθα; πεπέμμεθα; τετρίμμεθα; δεδιώγμεθα; πεπλέγμεθα; πεπράγμεθα; τετάγμεθα; πεφυλάγμεθα"
+  ],
+  "explanation": "The perfect stems before the ending -μεθα show assimilation of a labial to μ, with the extra nasal of the cluster in πέμπω dropping, and voicing of a velar to γ. The reduplicated bases give γεγραμ-, πεπεμ-, τετριμ-, δεδιωγ-, πεπλεγ-, πεπραγ-, τεταγ- and πεφυλαγ-. Accent recedes to the antepenult.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 43,
+  "expected_wrong_answer": null
+}

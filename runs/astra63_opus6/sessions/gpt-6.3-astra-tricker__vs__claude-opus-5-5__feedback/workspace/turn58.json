@@ -1,0 +1,13 @@
+{
+  "question": "For the Irish nouns súil (eye), cos (foot), cluas (ear), bos (palm), lámh (hand), bróg (shoe), and fuinneog (window), what are the conventional phrases with dhá ‘two’, in that order? Use the special dative/dual forms where these are preserved in traditional standard written usage.",
+  "answer_type": "text",
+  "answer": "dhá shúil, dhá chois, dhá chluais, dhá bhois, dhá láimh, dhá bhróg, dhá fhuinneog",
+  "accepted_answers": [],
+  "explanation": "After dhá, the traditional special forms include chois, chluais, bhois, láimh. Súil already ends in a slender consonant. Bróg and fuinneog use the ordinary singular with lenition, so bhróg and fhuinneog.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 40,
+  "expected_wrong_answer": null
+}

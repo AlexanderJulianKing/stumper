@@ -1,0 +1,16 @@
+{
+  "question": "What are the Classical Sanskrit locative plurals, in order, of the nominal stems vāc, diś, marut, manas, haviṣ, dhanus, rājan and ātman? Use IAST without accents and the spelling with visarga for the sibilant before s in the last syllable of the forms derived from manas, haviṣ and dhanus.",
+  "answer_type": "text",
+  "answer": "vākṣu dikṣu marutsu manaḥsu haviḥṣu dhanuḥṣu rājasu ātmasu",
+  "accepted_answers": [
+    "vākṣu, dikṣu, marutsu, manaḥsu, haviḥṣu, dhanuḥṣu, rājasu, ātmasu",
+    "vākṣu; dikṣu; marutsu; manaḥsu; haviḥṣu; dhanuḥṣu; rājasu; ātmasu"
+  ],
+  "explanation": "Locative plural -su follows the consonant reduction to k in vāc and diś with retroflexion to ṣ. Marut keeps its t. In the s-stems use the specified visarga plus s after a or ṣ after i and u. The n-stems give their middle stems rāja- and ātma- plus -su.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 34,
+  "expected_wrong_answer": null
+}

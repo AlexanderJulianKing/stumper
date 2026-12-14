@@ -1,0 +1,16 @@
+{
+  "question": "In standard Irish, what is the sequence of autonomous (saorbhriathar) future affirmative independent forms of these verbs in order? abair, beir, bí, clois (using the clois- variant), déan, faigh, feic, ith, tabhair, tar, téigh. Use the written forms of An Caighdeán Oifigiúil.",
+  "answer_type": "text",
+  "answer": "déarfar béarfar beifear cloisfear déanfar gheofar feicfear íosfar tabharfar tiocfar rachfar",
+  "accepted_answers": [
+    "déarfar, béarfar, beifear, cloisfear, déanfar, gheofar, feicfear, íosfar, tabharfar, tiocfar, rachfar",
+    "déarfar; béarfar; beifear; cloisfear; déanfar; gheofar; feicfear; íosfar; tabharfar; tiocfar; rachfar"
+  ],
+  "explanation": "The independent future bases are déar-, béar-, bei-, clois-, déan-, gheo-, feic-, íos-, tabhar-, tioc- and rach-. The autonomous uses -far or -fear according to broad or slender spelling, giving déarfar, béarfar, beifear, cloisfear, déanfar, gheofar, feicfear, íosfar, tabharfar, tiocfar and rachfar.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 37,
+  "expected_wrong_answer": null
+}

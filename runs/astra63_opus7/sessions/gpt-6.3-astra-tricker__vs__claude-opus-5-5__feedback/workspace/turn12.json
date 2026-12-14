@@ -1,0 +1,13 @@
+{
+  "question": "Under standard Japanese riichi mahjong rules, South wins by ron on 3m in the East round. Her closed hand immediately before the win is 1112223344455m (all characters), except that the discarded winning 3m is to be added to those 13 tiles. No riichi, dora of any kind, situational yaku, counters or sticks apply. How many points does the discarder pay?",
+  "answer_type": "number",
+  "answer": "16000",
+  "accepted_answers": [],
+  "explanation": "With 111 222 333 444 55, the 333 completed by ron is open for counting concealed triplets. Thus sanankou 2 + toitoi 2 + chinitsu 6 = 10 han, a nondealer baiman (16000). No suuankou, since the tile did not complete the pair in this interpretation and four triplets require that 55 be the pair. Any sequence interpretation cannot have three concealed triplets (removing three of the triples leaves a triple and pair, not a run and pair). Even chinitsu plus ryanpeikou and pinfu could only reach 10 here. No other yaku can push that over 10.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 58,
+  "expected_wrong_answer": "12000"
+}

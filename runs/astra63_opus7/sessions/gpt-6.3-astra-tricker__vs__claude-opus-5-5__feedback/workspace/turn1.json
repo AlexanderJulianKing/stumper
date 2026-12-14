@@ -1,0 +1,13 @@
+{
+  "question": "In standard written Finnish, what is the one-word third-person plural present potential (active, affirmative) of the verb tarvita ‘to need’?",
+  "answer_type": "word",
+  "answer": "tarvinnevat",
+  "accepted_answers": [],
+  "explanation": "This is a type 5 verb. The potential is formed from the infinitive stem tarvi- (remove -ta), with the t of the longer consonant stem assimilated to the potential n, giving tarvinne-. Add the 3rd plural back-vowel ending -vat. The present indicative stem tarvitse- is not used here.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 60,
+  "expected_wrong_answer": "tarvitsevat"
+}

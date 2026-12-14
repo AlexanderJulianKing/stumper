@@ -1,0 +1,16 @@
+{
+  "question": "In standard Czech, what are the genitive plural forms of these nouns in order? oko (human eye), oko (mesh of a net), ucho (human ear), ucho (cup handle), ruka (human hand), noha (human leg), rameno (human shoulder), koleno (human knee).",
+  "answer_type": "text",
+  "answer": "očí ok uší uch rukou nohou ramen kolen",
+  "accepted_answers": [
+    "očí, ok, uší, uch, rukou, nohou, ramen, kolen",
+    "očí; ok; uší; uch; rukou; nohou; ramen; kolen"
+  ],
+  "explanation": "Paired eyes and ears use očí and uší against regular non-anatomical ok and uch. Ruka and noha use rukou and nohou. Rameno and koleno have ordinary neuter genitive plurals ramen and kolen.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 31,
+  "expected_wrong_answer": null
+}

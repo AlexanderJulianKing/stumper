@@ -1,0 +1,4 @@
+{(0, 2): False, (1, 2): True, (2, 2): False, 'pass': False}
+{(0, 2): False, (1, 2): True, (2, 2): True, (3, 2): False, 'pass': True}
+
+[killed]

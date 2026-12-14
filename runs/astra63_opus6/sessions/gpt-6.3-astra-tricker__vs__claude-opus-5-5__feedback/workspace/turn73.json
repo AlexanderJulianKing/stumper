@@ -1,0 +1,16 @@
+{
+  "question": "In a standard Basque conversation, a woman addresses one female friend in noka throughout. Which finite forms complete these independent clauses in the present perfect? Ni etorri ____. Hark ni ikusi ____. Nik hi ikusi ____. Hark hi ikusi ____. Hark gu ikusi ____. Haiek hi ikusi ____. Haiek liburuak irakurri ____. Haiek ni ikusi ____. The addressee is a participant only as hi and isn't in gu.",
+  "answer_type": "text",
+  "answer": "naun nain haut hau gaitin haute ditizten naiten",
+  "accepted_answers": [
+    "naun, nain, haut, hau, gaitin, haute, ditizten, naiten",
+    "naun; nain; haut; hau; gaitin; haute; ditizten; naiten"
+  ],
+  "explanation": "Intransitive naiz becomes naun. With a third-person agent and a first-person object, allocutive nau, gaitu, naute yield nain, gaitin and naiten. Dituzte yields ditizten (Euskaltzaindia rule 14 p. 9). With hi as object, the plain hika agreement forms for first singular, third singular and third plural agents are haut, hau and haute, without allocutive marking.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 70,
+  "expected_wrong_answer": null
+}

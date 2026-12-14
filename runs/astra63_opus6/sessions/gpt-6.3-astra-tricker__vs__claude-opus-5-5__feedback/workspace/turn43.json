@@ -1,0 +1,16 @@
+{
+  "question": "In standard written Estonian, what are the partitive singular forms of these nouns in order? süda (heart), õlu (beer), liige (member), mõte (thought), võti (key), hammas (tooth), käsi (hand), uks (door), vesi (water), uus (the adjective ‘new’).",
+  "answer_type": "text",
+  "answer": "südant õlut liiget mõtet võtit hammast kätt ust vett uut",
+  "accepted_answers": [
+    "südant, õlut, liiget, mõtet, võtit, hammast, kätt, ust, vett, uut",
+    "südant; õlut; liiget; mõtet; võtit; hammast; kätt; ust; vett; uut"
+  ],
+  "explanation": "Süda has the irregular partitive südant and õlu has õlut. The next three partitives use the weak stem with t, giving liiget, mõtet and võtit. Hammas takes t directly. The contractions in the rest give kätt, ust, vett and uut.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 23,
+  "expected_wrong_answer": null
+}

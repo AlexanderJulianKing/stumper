@@ -1,0 +1,13 @@
+{
+  "question": "In standard Latvian, what are the genitive plural forms of these common nouns in order: briedis, pļava, zvaigzne, gulbis, akmens, nakts, valsts, sirds, puisis? Give the sequence of inflected words separated by spaces.",
+  "answer_type": "text",
+  "answer": "briežu pļavu zvaigžņu gulbju akmeņu nakšu valstu siržu puišu",
+  "accepted_answers": [],
+  "explanation": "Declension 2 alternates d to ž, b to bj, n to ņ, s to š before -u here. The fourth-declension pļava has plain pļavu. The fifth-declension zvaigzne changes zn to žņ. Sixth-declension nakts changes kt to kš, sirds changes d to ž, whereas valsts belongs to the exceptions without mutation.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 52,
+  "expected_wrong_answer": null
+}

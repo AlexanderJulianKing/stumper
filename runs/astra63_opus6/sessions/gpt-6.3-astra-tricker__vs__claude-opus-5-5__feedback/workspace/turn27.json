@@ -1,0 +1,13 @@
+{
+  "question": "What are the negative independent clauses with past-tense autonomous verb (saorbhriathar) in standard Irish for the following verbs, in order? abair, beir, bí, clois, déan, faigh, feic, ith, tabhair, tar, téigh. Use the short standard negative particles ní or níor as appropriate, and the verb only after each particle.",
+  "answer_type": "text",
+  "answer": "ní dúradh, níor rugadh, ní rabhthas, níor chualathas, ní dhearnadh, ní bhfuarthas, ní fhacthas, níor itheadh, níor tugadh, níor thángthas, ní dheachthas",
+  "accepted_answers": [],
+  "explanation": "Abair, bí, déan, faigh, feic and téigh take ní with the appropriate dependent past autonomous forms dúradh, rabhthas, dhearnadh, bhfuarthas, fhacthas and dheachthas. The other five use níor with rugadh, chualathas, itheadh, tugadh and thángthas. The autonomous preterite of tabhair retains t.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 58,
+  "expected_wrong_answer": null
+}

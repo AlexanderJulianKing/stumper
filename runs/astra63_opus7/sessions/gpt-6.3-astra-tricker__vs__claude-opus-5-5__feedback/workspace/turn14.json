@@ -1,0 +1,13 @@
+{
+  "question": "In conventional diacritic Cantonese Yale romanization (using the high level reading for tone 1), what are the following Jyutping syllables as a space-separated lowercase sequence?\nceot1 zeoi6 heoi3 ngo5 syut3 joeng4 jyun6 baak6",
+  "answer_type": "text",
+  "answer": "chēut jeuih heui ngóh syut yèuhng yuhn baahk",
+  "accepted_answers": [],
+  "explanation": "Jyutping c and z are Yale ch and j. The short and long rounded front finals here are Yale eut, eui and eung. Jyutping j becomes y, with just a single y for initial j plus yu. The first vowel gets the tone accent, and low-register h goes after the vowel group before a final consonant. Thus chēut, jeuih, heui, ngóh, syut, yèuhng, yuhn, baahk.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 65,
+  "expected_wrong_answer": "chēut jeuih heui ngóh syut yèuhng yuh́n baahk"
+}

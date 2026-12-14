@@ -1,0 +1,13 @@
+{
+  "question": "Under the MCC Laws of Cricket, 2017 Code (3rd Edition 2022), take the following four independent incidents in otherwise ordinary play. No extra penalties, short runs or other complications occur beyond those stated. What is the total number of runs credited to the striker personally across the four?\n1. Off a no-ball, the striker hits the ball, two runs are completed and the batters have crossed on the third when a fielder throws the ball. That throw goes to the boundary for four overthrows.\n2. A fair ball strikes the pad of a striker taking legitimate evasive action without bat contact. They complete two and have crossed on the third when the fielder throws it to the boundary for four overthrows.\n3. The striker hits a fair ball and five runs are completed before the untouched ball rolling along the ground reaches the boundary. They have crossed for a sixth when it reaches the boundary.\n4. The striker hits a fair ball. After the batters complete one, with neither having started a second, the moving ball strikes a fielding side helmet properly placed on the ground behind the wicketkeeper.",
+  "answer_type": "number",
+  "answer": "14",
+  "accepted_answers": [],
+  "explanation": "Under 19.8 count 2+1+4=7 batting runs in 1, the no-ball extra is separate. In 2 these are all leg byes, zero to striker. Under 19.7 the ordinary boundary in 3 gives the greater of four and the completed plus crossed runs, hence 6. In 4 Law 28.3 gives five penalty runs to the team plus the completed run, only the latter credited to the striker. The sum is 7+0+6+1.",
+  "verification_code": "print(2+1+4+0+max(4,5+1)+1)",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 47,
+  "expected_wrong_answer": "13"
+}

@@ -1,0 +1,13 @@
+{
+  "question": "In the conventional Hepburn-based ALA-LC system for Japanese, how would the following hiragana be romanized as isolated lowercase dictionary headwords in order, using macrons, a straight apostrophe where needed and spaces between words? しんよう, かんい, しんぶん, けっちゃく, つづく, ちぢむ, おおきい, おうさま, せんぱい, はっぴょう",
+  "answer_type": "text",
+  "answer": "shin'yō kan'i shinbun ketchaku tsuzuku chijimu ōkii ōsama senpai happyō",
+  "accepted_answers": [],
+  "explanation": "Syllabic n takes an apostrophe before y or a vowel but stays n before b and p. Sokuon plus ch gives tch. づ and ぢ are zu and ji here. The two long o spellings both take macrons. The long i in ōkii uses ii. Small tsu before py gives ppy.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 30,
+  "expected_wrong_answer": null
+}

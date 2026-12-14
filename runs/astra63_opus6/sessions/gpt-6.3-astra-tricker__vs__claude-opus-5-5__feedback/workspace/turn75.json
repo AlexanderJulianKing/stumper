@@ -1,0 +1,16 @@
+{
+  "question": "In standard modern Scottish Gaelic, what are the unreinforced third-person plural prepositional pronouns for these prepositions in order? aig, air, à, gu, de, do, fo, ann an, le, bho, ro, tro, eadar. Use the forms based on bho for ‘from’, and leotha for ‘with them’.",
+  "answer_type": "text",
+  "answer": "aca orra asta thuca dhiubh dhaibh fodhpa annta leotha bhuapa romhpa tromhpa eatarra",
+  "accepted_answers": [
+    "aca, orra, asta, thuca, dhiubh, dhaibh, fodhpa, annta, leotha, bhuapa, romhpa, tromhpa, eatarra",
+    "aca; orra; asta; thuca; dhiubh; dhaibh; fodhpa; annta; leotha; bhuapa; romhpa; tromhpa; eatarra"
+  ],
+  "explanation": "These are the third plural forms for at, on, out of, to, of, to, under, in, with, from, before, through and between. In particular de and do yield dhiubh and dhaibh, fo gives fodhpa, and ro and tro distinguish romhpa from tromhpa.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 31,
+  "expected_wrong_answer": null
+}

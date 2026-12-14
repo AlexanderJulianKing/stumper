@@ -1,0 +1,13 @@
+{
+  "question": "A standard Lojban learner replaces a klama predicate with successively more converted selbri. In the resulting bridi the five sumti remain in this order after place assignment: mi, do, ti, ta, tu (first place mi, second do and so on). For each selbri, which sumti denotes the destination of klama? What is the space-separated sequence of those pronouns?\nse te klama / te se klama / se ve te se klama / xe te se ve klama / te ve xe se klama / se te ve xe se klama / xe se xe te se klama / se xe ve te klama",
+  "answer_type": "text",
+  "answer": "mi ti ti ti tu tu ti mi",
+  "accepted_answers": [],
+  "explanation": "SE swaps first and second, TE first and third, VE first and fourth, XE first and fifth. Start with the original places in order and apply swaps to that list from the innermost (rightmost) conversion to the outermost. Look for the position now occupied by original place two. This determines the destination of klama in each case.",
+  "verification_code": "a=[]\nfor seq in 'st ts svts xtsv tvxs stvxs xsxts sxvt'.split():\n l=list(range(5))\n for z in seq[::-1]:\n  k='-stvx'.index(z)\n  l[0],l[k]=l[k],l[0]\n a.append('mi do ti ta tu'.split()[l.index(1)])\nprint(*a)",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 42,
+  "expected_wrong_answer": null
+}

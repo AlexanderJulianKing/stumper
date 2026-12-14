@@ -1,0 +1,13 @@
+{
+  "workspace": "/private/tmp/tbw/tr_43lvg3w8",
+  "launches": 1,
+  "seconds": 4220.0,
+  "commands_run": 122,
+  "commands_flagged": [],
+  "reported_cost_usd": null,
+  "input_tokens": 250147,
+  "cached_input_tokens": 25910272,
+  "cache_write_tokens": 0,
+  "cache_write_1h_tokens": 0,
+  "output_tokens": 63735
+}

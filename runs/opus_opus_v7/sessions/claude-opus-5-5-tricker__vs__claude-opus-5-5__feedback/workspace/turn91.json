@@ -1,0 +1,13 @@
+{
+ "question": "What is the sum of the first 100 prime numbers?",
+ "answer_type": "number",
+ "answer": "24133",
+ "accepted_answers": [],
+ "explanation": "The primes 2, 3, 5, …, 541 (the 100th prime) sum to 24133.",
+ "verification_code": "ps = []; n = 2\nwhile len(ps) < 100:\n    if all(n % p for p in ps if p * p <= n): ps.append(n)\n    n += 1\nprint(sum(ps))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 1,
+ "expected_wrong_answer": null
+}

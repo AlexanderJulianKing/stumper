@@ -1,0 +1,13 @@
+{
+ "question": "What does this Kotlin program (Kotlin 1.9 on the JVM, default settings) print? It compiles, with warnings only.\n\n```kotlin\nfun main() {\n    val a: Int? = 127\n    val b: Int? = 127\n    val c: Int? = 128\n    val d: Int? = 128\n    print(\"${a === b} ${c === d} \")\n    print(\"${'a' + 2} \")\n    print(\"${(-7) % 3} ${(-7).mod(3)} \")\n    print(\"${(1..10 step 4).toList()} ${(10 downTo 1 step 4).toList()} \")\n    print(\"${7 / 2 * 2.0} \")\n    println(\"${1 + 2}\" + 3)\n}\n```",
+ "answer_type": "text",
+ "answer": "true false c -1 2 [1, 5, 9] [10, 6, 2] 6.0 33",
+ "accepted_answers": [],
+ "explanation": "Nullable Int values are boxed as java.lang.Integer via Integer.valueOf, which caches values from -128 to 127. So the two boxed 127s are the same object (=== is true) and the two boxed 128s are different objects (false). 'a' + 2 is the Char c. In Kotlin, % is the remainder and takes the sign of the dividend, giving -1, while mod() (Kotlin 1.5+) takes the sign of the divisor, giving 2. 1..10 step 4 is [1, 5, 9] and 10 downTo 1 step 4 is [10, 6, 2]. 7 / 2 is integer division, 3, and 3 * 2.0 = 6.0. \"${1 + 2}\" + 3 is \"3\" + 3 = \"33\". Output: true false c -1 2 [1, 5, 9] [10, 6, 2] 6.0 33",
+ "verification_code": "def kmod(a, b): return a % b          # floor-mod (sign of divisor)\ndef krem(a, b): return a - b * int(a / b)   # truncated remainder (sign of dividend)\nparts = []\nparts.append(\"true\" if -128 <= 127 <= 127 else \"false\")   # Integer cache covers 127\nparts.append(\"true\" if -128 <= 128 <= 127 else \"false\")   # 128 is outside the cache\nparts.append(chr(ord('a') + 2))\nparts.append(str(krem(-7, 3))); parts.append(str(kmod(-7, 3)))\nparts.append(str(list(range(1, 11, 4))).replace(\"'\", \"\"))\nparts.append(str(list(range(10, 0, -4))))\nparts.append(repr(float((7 // 2) * 2.0)))\nparts.append(str(1 + 2) + \"3\")\nprint(\" \".join(parts))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 8,
+ "expected_wrong_answer": "true true c -1 2 [1, 5, 9] [10, 6, 2] 6.0 33"
+}

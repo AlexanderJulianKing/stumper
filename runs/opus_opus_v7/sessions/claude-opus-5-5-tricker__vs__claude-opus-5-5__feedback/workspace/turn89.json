@@ -1,0 +1,13 @@
+{
+ "question": "What is the smallest composite number n for which 2^(n−1) ≡ 1 (mod n)?",
+ "answer_type": "number",
+ "answer": "341",
+ "accepted_answers": [],
+ "explanation": "Such n are base-2 Fermat pseudoprimes. Checking composites in order, the first is 341 = 11 × 31: 2^10 ≡ 1 (mod 11) and 2^5 ≡ 1 (mod 31) give 2^340 ≡ 1 modulo both.",
+ "verification_code": "def composite(n): return any(n % d == 0 for d in range(2, int(n ** 0.5) + 1))\nn = 4\nwhile not (composite(n) and pow(2, n - 1, n) == 1): n += 1\nprint(n)\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 1,
+ "expected_wrong_answer": null
+}

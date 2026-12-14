@@ -1,0 +1,13 @@
+{
+ "question": "How many trailing zeros does 2025! (2025 factorial) have when written in base 12?",
+ "answer_type": "number",
+ "answer": "1008",
+ "accepted_answers": [],
+ "explanation": "12 = 2^2·3, so the number of trailing zeros is min(floor(v2/2), v3), with v2 and v3 the exponents of 2 and 3 in 2025!. By Legendre's formula, v2 = 1012+506+253+126+63+31+15+7+3+1 = 2017 and v3 = 675+225+75+25+8+2 = 1010. min(floor(2017/2), 1010) = min(1008, 1010) = 1008.",
+ "verification_code": "def v(n, p):\n    c = 0\n    while n: n //= p; c += n\n    return c\nprint(min(v(2025, 2) // 2, v(2025, 3)))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 3,
+ "expected_wrong_answer": "1010"
+}

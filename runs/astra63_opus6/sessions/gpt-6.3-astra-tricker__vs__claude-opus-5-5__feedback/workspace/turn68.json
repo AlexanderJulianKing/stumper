@@ -1,0 +1,16 @@
+{
+  "question": "What are the Gothic third-person singular indicative active forms in this order? salbon (present), haban (past), waknan (present), sokjan (past), fullnan (present), nasjan (past), haban (present), fullnan (past), waknan (past). Use Latin transliteration with þ and no added length marks.",
+  "answer_type": "text",
+  "answer": "salboþ habaida wakniþ sokida fullniþ nasida habaiþ fullnoda waknoda",
+  "accepted_answers": [
+    "salboþ, habaida, wakniþ, sokida, fullniþ, nasida, habaiþ, fullnoda, waknoda",
+    "salboþ; habaida; wakniþ; sokida; fullniþ; nasida; habaiþ; fullnoda; waknoda"
+  ],
+  "explanation": "The class II present has -oþ and class III present and past have -aiþ and -aida. Weak I gives sokida and nasida even though the former has a long stem. Class IV presents wakniþ and fullniþ have the strong present ending while pasts waknoda and fullnoda have -noda (Braune §195).",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 38,
+  "expected_wrong_answer": null
+}

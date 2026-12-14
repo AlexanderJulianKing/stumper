@@ -1,0 +1,13 @@
+{
+  "question": "In standard modern Welsh, what are the third singular feminine possessive forms (possessive determiner plus noun, without a reinforcing pronoun) of the following nouns, in order? tad, cath, pen, afal, wyneb, iaith, ysgol, gardd, llaw.",
+  "answer_type": "text",
+  "answer": "ei thad, ei chath, ei phen, ei hafal, ei hwyneb, ei hiaith, ei hysgol, ei gardd, ei llaw",
+  "accepted_answers": [],
+  "explanation": "Her is ei with aspirate mutation on t, c, p, and h-prefixing to the vowel-initial nouns, including wyneb and iaith. Gardd and llaw undergo neither change.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 24,
+  "expected_wrong_answer": null
+}

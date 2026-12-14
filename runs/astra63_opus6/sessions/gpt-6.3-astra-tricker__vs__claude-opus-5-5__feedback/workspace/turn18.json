@@ -1,0 +1,13 @@
+{
+  "question": "In standard Ukrainian under the 2019 orthography, what are the singular vocative forms of these ten male given names in order? Ігор, Олег (the form ending in -же), Ілля, Іван, Петро, Павло, Андрій, Микола, Василь, Лука. The answer is the ten-name sequence.",
+  "answer_type": "text",
+  "answer": "Ігорю Олеже Ілле Іване Петре Павле Андрію Миколо Василю Луко",
+  "accepted_answers": [],
+  "explanation": "Ігор has soft-group vocative Ігорю. The stipulated palatalizing form of Олег is Олеже. Ілля gives Ілле. Іван, Петро and Павло have -е, hence Іване Петре Павле. Андрій gives Андрію and Василь Василю. The hard first-declension names Микола and Лука have -о, hence Миколо and Луко.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 22,
+  "expected_wrong_answer": null
+}

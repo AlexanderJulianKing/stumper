@@ -1,0 +1,13 @@
+{
+  "question": "In standard Klingon fill in these verb blanks, all with legh ‘see’ in the plain affirmative form with full prefix agreement. Use the nouns in their normal literal senses: ngop ‘plates’, negh ‘soldiers collectively’, Dujmey ‘ships’, puqpu' ‘children’, jengva' ‘plate’. Items ending in tlhIH are commands to a group, all others are declaratives. What is the sequence of verb words in order, separated by spaces?\nA ngop ___ maH\nB Dujmey ___ maH\nC negh ___ chaH\nD puqpu' ___ chaH\nE ngop ___ tlhIH\nF Dujmey ___ tlhIH\nG jengva' ___ maH\nH puqpu' ___ maH\nI negh ___ maH",
+  "answer_type": "text",
+  "answer": "wIlegh DIlegh lulegh legh yIlegh tIlegh wIlegh DIlegh wIlegh",
+  "accepted_answers": [],
+  "explanation": "The inherently plural lexemes ngop and negh count grammatically as singular under The Klingon Dictionary, unlike normally pluralized Dujmey and puqpu'. Jengva' is a straightforward singular. For maH, the object agreement is wI- for third singular and DI- for third plural. For chaH use lu- and zero respectively. For the commands use yI- and tI- respectively regardless of addressee number. The word order is object-verb-subject.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 70,
+  "expected_wrong_answer": null
+}

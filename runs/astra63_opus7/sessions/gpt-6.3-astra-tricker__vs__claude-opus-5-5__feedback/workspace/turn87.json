@@ -1,0 +1,13 @@
+{
+  "question": "In standard written Hawaiian (with kahakō and ʻokina), what is the sequence of independent personal pronouns for these groups, separated by spaces? Each ‘you’ named below means one listener, there is just one speaker, and everyone named in a group is distinct.\nI and Keoni / you and Malia / I and you and Keoni / Keoni and Malia / I and you / I and Keoni and Malia / you and Keoni and Malia / all three of Keoni, Malia and Pua",
+  "answer_type": "text",
+  "answer": "māua ʻolua kākou lāua kāua mākou ʻoukou lākou",
+  "accepted_answers": [],
+  "explanation": "Use dual for the pairs and plural for the triples. In first person distinguish exclusive māua, mākou from inclusive kāua, kākou. Groups including the listener but not speaker are second person ʻolua, ʻoukou. Groups with neither are third person lāua, lākou.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 23,
+  "expected_wrong_answer": null
+}

@@ -1,0 +1,13 @@
+{
+ "question": "How many labelled simple graphs on 5 vertices (vertices labelled 1–5) are connected?",
+ "answer_type": "number",
+ "answer": "728",
+ "accepted_answers": [],
+ "explanation": "There are 2^10 = 1024 labelled graphs on 5 vertices. Counting connected ones, by recursion on the component containing vertex 1 or by brute force, gives 728.",
+ "verification_code": "import itertools\nV = range(5); E = list(itertools.combinations(V, 2)); cnt = 0\nfor mask in range(1 << len(E)):\n    adj = {v: set() for v in V}\n    for i, (a, b) in enumerate(E):\n        if mask >> i & 1: adj[a].add(b); adj[b].add(a)\n    seen = {0}; st = [0]\n    while st:\n        x = st.pop()\n        for y in adj[x]:\n            if y not in seen: seen.add(y); st.append(y)\n    cnt += len(seen) == 5\nprint(cnt)\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 2,
+ "expected_wrong_answer": null
+}

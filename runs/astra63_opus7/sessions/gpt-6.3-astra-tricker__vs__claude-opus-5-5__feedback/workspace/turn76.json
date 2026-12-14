@@ -1,0 +1,13 @@
+{
+  "question": "In standard Klingon turn the following statements into corresponding prohibitions, keeping the same addressee number and the same direct object (or lack thereof). What is the sequence of negative imperative verbs, in order, separated by spaces? The literal meanings of the stems are Qoy ‘hear’, legh ‘see’, Qam ‘stand’ and qIm ‘pay attention’.\n1. boQoy (you plural hear her)\n2. Dalegh (you singular see them)\n3. SuQam (you plural stand)\n4. cheQoy (you plural hear us)\n5. tulegh (you plural see me)\n6. bolegh (you plural see them)\n7. bIqIm (you singular pay attention, no object)\n8. bolegh (you plural see him)",
+  "answer_type": "text",
+  "answer": "yIQoyQo' tIleghQo' peQamQo' ghoQoyQo' HIleghQo' tIleghQo' yIqImQo' yIleghQo'",
+  "accepted_answers": [],
+  "explanation": "The ordinary prefixes are replaced by imperative prefixes and -Qo' is added to each stem. Third singular direct objects require yI- regardless of addressee number, third plural tI-, first singular HI-, first plural gho-. For no object choose pe- for plural addressees, yI- for singular. In particular, the last two instances of bolegh have different imperative forms because of the different specified object numbers.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 54,
+  "expected_wrong_answer": null
+}

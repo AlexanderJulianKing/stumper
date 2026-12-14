@@ -1,0 +1,16 @@
+{
+  "question": "In standard modern written Faroese, what are the indefinite nominative plurals of these nouns in order? maður, barn, bók, fótur, bróðir, faðir, móðir, systir, dóttir, sonur.",
+  "answer_type": "text",
+  "answer": "menn børn bøkur føtur brøður fedrar møður systrar døtur synir",
+  "accepted_answers": [
+    "menn, børn, bøkur, føtur, brøður, fedrar, møður, systrar, døtur, synir",
+    "menn; børn; bøkur; føtur; brøður; fedrar; møður; systrar; døtur; synir"
+  ],
+  "explanation": "These are the ordinary nominative plurals. Maður gives menn, barn gives børn, the root nouns give bøkur and føtur. The kinship forms are brøður, fedrar (the standard modern d spelling in Málráðið's paradigm at malrad.fo/482), møður, systrar, døtur and synir.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 73,
+  "expected_wrong_answer": "menn børn bøkur føtur brøður feðrar møður systrar døtur synir"
+}

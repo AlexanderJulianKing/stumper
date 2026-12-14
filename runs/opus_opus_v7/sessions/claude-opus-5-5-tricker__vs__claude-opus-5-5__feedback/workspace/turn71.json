@@ -1,0 +1,13 @@
+{
+ "question": "How many stereoisomers does 2,3,4-trihydroxypentanedioic acid (trihydroxyglutaric acid, HOOC–CH(OH)–CH(OH)–CH(OH)–COOH) have?",
+ "answer_type": "number",
+ "answer": "4",
+ "accepted_answers": [],
+ "explanation": "C2 and C4 are stereocentres, and C3 is a pseudoasymmetric centre whenever C2 and C4 have opposite configurations. With C2/C4 = (R,S) (two constitutionally identical but enantiomorphic ligands on C3), C3 can be r or s, giving two different meso diastereomers. With C2/C4 = (R,R) or (S,S), C3 is not a stereocentre, and these two forms are a pair of enantiomers. Total: 2 meso forms + 2 enantiomers = 4 stereoisomers.",
+ "verification_code": "# enumerate configurations (c2, c3, c4) with c in {R,S}; identify by symmetry (molecule is symmetric end-to-end)\nimport itertools\ndef canon(c2, c3, c4):\n    # reversing the chain swaps C2 and C4; C3 descriptor (pseudoasymmetric) is invariant to reversal\n    return min((c2, c3, c4), (c4, c3, c2))\nforms = set()\nfor c2, c4 in itertools.product('RS', repeat=2):\n    if c2 == c4:\n        forms.add(canon(c2, '-', c4))            # C3 not stereogenic\n    else:\n        for c3 in 'rs': forms.add(canon(c2, c3, c4))\nprint(len(forms))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 3,
+ "expected_wrong_answer": "8"
+}

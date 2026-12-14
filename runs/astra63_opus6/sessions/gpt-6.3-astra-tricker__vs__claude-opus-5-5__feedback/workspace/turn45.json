@@ -1,0 +1,13 @@
+{
+  "question": "Using standard literary Welsh with the numeral directly governing the noun, what phrases mean 2 dogs, 3 dogs, 6 dogs, 2 cats, 3 cats, 6 cats, 2 girls, 3 girls and 6 girls, in order? Use ci, cath and merch, the singular counted nouns, and spell out the numerals.",
+  "answer_type": "text",
+  "answer": "dau gi, tri chi, chwe chi, dwy gath, tair cath, chwe chath, dwy ferch, tair merch, chwe merch",
+  "accepted_answers": [],
+  "explanation": "Ci is masculine, cath and merch feminine. Dau and dwy cause soft mutation, so gi, gath and ferch. Masculine tri causes aspirate mutation of ci, while feminine tair leaves the noun radical. Chwe before the noun causes aspirate mutation c to ch, with no effect on m.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 26,
+  "expected_wrong_answer": null
+}

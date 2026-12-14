@@ -1,0 +1,13 @@
+{
+  "question": "In the novel Harry Potter and the Goblet of Fire, what is the chronological order of the following scenes as a string of their labels?\nA Harry sees Mr Crouch’s name on the Marauder’s Map while returning from the prefects’ bathroom.\nB Harry and Ron go down to the Hogwarts kitchens with Hermione for the first time and find Dobby there.\nC Moody demonstrates the Imperius Curse on Harry in class.\nD Hermione shows Harry and Ron the badges she has made for S.P.E.W. for the first time.\nE Harry receives Sirius’s letter brought by Hedwig telling him Sirius is coming north.\nF Hagrid shows Harry the dragons for the first task.\nG Harry opens the golden egg in the Gryffindor common room at the party after the first task.\nH Moody turns Draco Malfoy into a ferret.\nI Harry and Ron overhear Karkaroff and Snape talking outside during the Yule Ball.\nJ Harry gives his wand to Ollivander to be examined for the Tournament.",
+  "answer_type": "text",
+  "answer": "HDECJFGBIA",
+  "accepted_answers": [],
+  "explanation": "In book order, ferret in chapter 13, Hermione's badges in 14, Sirius's reply in 14, Imperius lesson in 15, wand examination in 18, dragons in 19, egg at the start of 21, then Dobby in the kitchens later in 21, Ball in 23 and map in 25.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 55,
+  "expected_wrong_answer": "HEDCJFGBIA"
+}

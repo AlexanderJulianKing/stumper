@@ -1,0 +1,13 @@
+{
+  "question": "In literary Welsh using traditional vigesimal numerals, what are the phrases for 31 men, 32 men, 33 men, 34 men, 36 men and 39 men, in that order? Use dyn directly counted with the units numeral, with the usual ‘on’ constructions and no o phrase.",
+  "answer_type": "text",
+  "answer": "un dyn ar ddeg ar hugain, deuddeg dyn ar hugain, tri dyn ar ddeg ar hugain, pedwar dyn ar ddeg ar hugain, un dyn ar bymtheg ar hugain, pedwar dyn ar bymtheg ar hugain",
+  "accepted_answers": [],
+  "explanation": "These are the counted teens 11, 12, 13, 14, 16, 19 plus ar hugain. Twelve uses deuddeg dyn. Eleven, thirteen and fourteen use ar ddeg and sixteen and nineteen use ar bymtheg. The noun remains dyn after these masculine numerals.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 32,
+  "expected_wrong_answer": null
+}

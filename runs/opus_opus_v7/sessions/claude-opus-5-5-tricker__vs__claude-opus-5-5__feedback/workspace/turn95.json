@@ -1,0 +1,13 @@
+{
+ "question": "In how many ways can 100 be written as the sum of two primes, if p + q and q + p count as the same?",
+ "answer_type": "number",
+ "answer": "6",
+ "accepted_answers": [],
+ "explanation": "The pairs are 3+97, 11+89, 17+83, 29+71, 41+59 and 47+53: 6 ways.",
+ "verification_code": "isp = lambda n: n > 1 and all(n % d for d in range(2, int(n ** 0.5) + 1))\nprint(sum(1 for p in range(2, 51) if isp(p) and isp(100 - p)))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 1,
+ "expected_wrong_answer": null
+}

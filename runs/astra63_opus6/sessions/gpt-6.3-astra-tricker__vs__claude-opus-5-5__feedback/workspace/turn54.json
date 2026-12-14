@@ -1,0 +1,16 @@
+{
+  "question": "In standard modern Icelandic, what are the genitive singular forms including the suffixed definite article for these nouns in order? maður, faðir, bróðir, móðir, systir, dóttir, sonur, barn, kona and bóndi.",
+  "answer_type": "text",
+  "answer": "mannsins föðurins bróðurins móðurinnar systurinnar dótturinnar sonarins barnsins konunnar bóndans",
+  "accepted_answers": [
+    "mannsins, föðurins, bróðurins, móðurinnar, systurinnar, dótturinnar, sonarins, barnsins, konunnar, bóndans",
+    "mannsins; föðurins; bróðurins; móðurinnar; systurinnar; dótturinnar; sonarins; barnsins; konunnar; bóndans"
+  ],
+  "explanation": "The genitive singular stems/forms are manns, föður, bróður, móður, systur, dóttur, sonar, barns, konu and bónda. The genitive article is -ins for masculine/neuter and -innar for feminine, dropping its initial i after a vowel.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 30,
+  "expected_wrong_answer": null
+}

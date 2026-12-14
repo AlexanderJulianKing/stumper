@@ -1,0 +1,13 @@
+{
+  "question": "In standard written Finnish, take the numeral 87 spelled out as a single word. What is its singular translative form with the first-person plural possessive suffix (as in 'into our eighty-seven', with possession marked on the numeral itself)?",
+  "answer_type": "word",
+  "answer": "kahdeksaksikymmeneksiseitsemäksemme",
+  "accepted_answers": [],
+  "explanation": "The base is kahdeksankymmentäseitsemän. Each component takes the translative, giving kahdeksaksi + kymmeneksi + seitsemäksi. The possessive suffix -mme goes at the end of the compound and makes the final -ksi into -kse- before it, hence seitsemäksemme. Earlier components do not get a possessive suffix.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 80,
+  "expected_wrong_answer": "kahdeksaksikymmeneksiseitsemäksimme"
+}

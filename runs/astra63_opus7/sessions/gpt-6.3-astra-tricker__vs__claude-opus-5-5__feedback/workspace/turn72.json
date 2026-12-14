@@ -1,0 +1,13 @@
+{
+  "question": "What is the sequence of Standard Written Finnish active past participles in nominative plural, separated by spaces, for the verbs paeta, rohkaista, vaieta, särkeä, purra, juosta, nähdä, tehdä, vanheta, käydä, tulla, tarvita, surra and lämmetä?",
+  "answer_type": "text",
+  "answer": "paenneet rohkaisseet vaienneet särkeneet purreet juosseet nähneet tehneet vanhenneet käyneet tulleet tarvinneet surreet lämmenneet",
+  "accepted_answers": [],
+  "explanation": "The NUT participle plural uses -neet or its assimilated equivalent. Contracted and -ita verbs have -nneet, hence paenneet, vaienneet, vanhenneet, tarvinneet, lämmenneet. S, r and l give -sseet, -rreet, -lleet in the cited verbs. Särkeä and käydä have särkeneet and käyneet, while nähdä and tehdä have nähneet and tehneet.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 28,
+  "expected_wrong_answer": null
+}

@@ -1,0 +1,16 @@
+{
+  "question": "In Gothic what is the first-person plural present indicative active of each of these verbs in order? greipan, nasjan, sokjan, salbon, haban, fullnan, witan ‘know’, skulan and magan. Use conventional Latin transliteration without editorial length marks.",
+  "answer_type": "text",
+  "answer": "greipam nasjam sokjam salbom habam fullnam witum skulum magum",
+  "accepted_answers": [
+    "greipam, nasjam, sokjam, salbom, habam, fullnam, witum, skulum, magum",
+    "greipam; nasjam; sokjam; salbom; habam; fullnam; witum; skulum; magum"
+  ],
+  "explanation": "The normal first plural present ending is -am, retained also after j in class I. Class II has -om. Class III gives habam and class IV has the strong present inflection, fullnam (Braune §195). The preterite-presents take -um, giving witum, skulum and magum.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 59,
+  "expected_wrong_answer": "greipam nasjam sokjam salbom habam fullnom witum skulum magum"
+}

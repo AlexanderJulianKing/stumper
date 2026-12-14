@@ -1,0 +1,13 @@
+{
+  "question": "What is the nearest integer to the convergent improper integral ∫₀^∞ 100 exp(9.9x) / (1 + exp(20x) sin² x) dx, with x in radians?",
+  "answer_type": "number",
+  "answer": "912",
+  "accepted_answers": [],
+  "explanation": "Omit 100 initially. Midpoint summation to π/2 gives .610630. To bound error there put u=e^(10x)sin x. For x≤.15 the integrand is <4.5 and thereafter it is ≤1/(2 sin .15)<3.4. Its logarithmic derivative is 9.9−2u²(10+cot x)/(1+u²), of magnitude below 50 (for small x use 2u/(1+u²)≤1). Thus two million steps cost under .00015. Around kπ for each positive k take radius 10^-6. On these windows freeze the exponentials at the center and replace sin² by squared displacement: the relative error is below .00004. The frozen Lorentzian extended to the line integrates to π exp(-kπ/10); its two omitted tails together are at most 2*10^6 exp(-10.1kπ). Outside the windows the true function is bounded by exp(-10.1x)csc² x. Between radii 10^-6 and .1 integrate this bound using sin t≥2t/π to get at most 5*10^6 exp(-10.1(kπ−.1)) per peak. Farther away use 101 exp(-10.1x) from π/2 onwards. These errors total less than .001 including midpoint error. The geometric sum adds 8.511315 so scaling gives 912.19 within .1.",
+  "verification_code": "import math as m\nN=2000000\nh=m.pi/(2*N)\ndef f(x):\n return m.exp(9.9*x)/(1+m.exp(20*x)*m.sin(x)**2)\nprint(round(100*(h*sum(f((i+.5)*h) for i in range(N))+m.pi/m.expm1(m.pi/10))))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 38,
+  "expected_wrong_answer": "61"
+}

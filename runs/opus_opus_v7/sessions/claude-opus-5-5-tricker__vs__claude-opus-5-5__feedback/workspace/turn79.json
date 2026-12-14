@@ -1,0 +1,13 @@
+{
+ "question": "How many lattice points (x, y) with integer coordinates satisfy x² + y² ≤ 100?",
+ "answer_type": "number",
+ "answer": "317",
+ "accepted_answers": [],
+ "explanation": "Count, for each integer x from −10 to 10, the integers y with y² ≤ 100 − x², i.e. 2·floor(√(100−x²)) + 1 values. Summing gives 317.",
+ "verification_code": "import math\nprint(sum(2 * math.isqrt(100 - x * x) + 1 for x in range(-10, 11)))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 2,
+ "expected_wrong_answer": null
+}

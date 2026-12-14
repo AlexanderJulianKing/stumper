@@ -1,0 +1,15 @@
+{
+  "question": "Which sequence of lexical tone numbers do these twelve monosyllables have in standard Central Thai? Use 1 for mid, 2 low, 3 falling, 4 high and 5 rising. The words in order are ทรัพย์ ทราบ บวช ครุฑ โกรธ เพชร เมฆ หญิง สร้าง ปราบ ผลาญ คว้า. The answer is the twelve-digit tone sequence.",
+  "answer_type": "text",
+  "answer": "432424353254",
+  "accepted_answers": [
+    "4 3 2 4 2 4 3 5 3 2 5 4"
+  ],
+  "explanation": "ทรัพย์ and ทราบ have low-class ทร pronounced s and dead endings, short then long, hence high and falling. บวช has a mid-class initial and dead ending (low). ครุฑ has low-class ค and short dead rhyme (high). โกรธ has mid-class ก and dead ending (low). เพชร has low-class พ and short dead rhyme (high). เมฆ has low-class ม and long dead rhyme (falling). หญิง has leading ห and unmarked live rhyme (rising). สร้าง has high-class ส with mai tho (falling). ปราบ has mid-class ป, dead (low). ผลาญ has high-class ผ, live (rising). คว้า has low-class ค with mai tho (high).",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 53,
+  "expected_wrong_answer": null
+}

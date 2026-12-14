@@ -1,0 +1,16 @@
+{
+  "question": "In normalized Old English (Early West Saxon), what are the third-person plural preterite indicative forms of the following verbs in order? witan ‘know’, cunnan, þurfan, sculan, magan, mōtan, durran, willan. Use þ and macrons, and the o-vowel preterite in sculan.",
+  "answer_type": "text",
+  "answer": "wiston cūþon þorfton scoldon meahton mōston dorston woldon",
+  "accepted_answers": [
+    "wiston, cūþon, þorfton, scoldon, meahton, mōston, dorston, woldon",
+    "wiston; cūþon; þorfton; scoldon; meahton; mōston; dorston; woldon"
+  ],
+  "explanation": "The preterite stems are wist-, cūþ-, þorft-, scold-, meaht-, mōst-, dorst- and wold-. They take preterite plural -on. In particular the earlier West Saxon broken vowel in meahton contrasts with later mihton.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 40,
+  "expected_wrong_answer": null
+}

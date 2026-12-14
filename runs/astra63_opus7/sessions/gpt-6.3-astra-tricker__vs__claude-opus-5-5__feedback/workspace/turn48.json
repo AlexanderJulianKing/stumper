@@ -1,0 +1,13 @@
+{
+  "question": "In the standard traditional Sanskrit paradigm, what is the sequence of the third-person plural present indicative active (laṭ parasmaipada) forms for the roots √han ‘strike’, √ad ‘eat’, √dviṣ ‘hate’, √vid ‘know’ (regular class 2, not perfect), √i ‘go’ (class 2), √as ‘be’, and √brū ‘say’? Use unaccented IAST with spaces.",
+  "answer_type": "text",
+  "answer": "ghnanti adanti dviṣanti vidanti yanti santi bruvanti",
+  "accepted_answers": [],
+  "explanation": "Third plural has the weak athematic stem and -anti, with irregular changes han > ghn, i > y, as > s, brū > bruv. The other weak stems remain as given.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 45,
+  "expected_wrong_answer": null
+}

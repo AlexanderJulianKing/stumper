@@ -1,0 +1,13 @@
+{
+  "question": "In the standard modern 72-melakarta (sampurna) scheme of Carnatic music, a scale on C uses the pitch classes C, D, D♯, F♯, G, G♯, A, C in ascending order, using twelve-tone keyboard approximations. What is its melakarta number?",
+  "answer_type": "number",
+  "answer": "55",
+  "accepted_answers": [],
+  "explanation": "The adjacent D and D♯ are R2 G2. F♯ is M2. G♯ and A are D1 N1 (not D2 N with a missing dha). Thus it's the first member of the fourth chakra of the prati-madhyama half: 36 + 3*6 + 1 = 55, Shamalangi.",
+  "verification_code": "print(36+3*6+1)",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 45,
+  "expected_wrong_answer": "56"
+}

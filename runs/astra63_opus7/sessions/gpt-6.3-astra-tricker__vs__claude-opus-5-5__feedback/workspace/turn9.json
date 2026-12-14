@@ -1,0 +1,15 @@
+{
+  "question": "In standard Klingon (Okrand), what single verb form on yaj ‘understand’ has first person plural subject and second person plural direct object and carries all of these suffix meanings: causation, resumption, ability, accomplished deliberately (aspect), and ‘if’? Use the usual case-sensitive Latin orthography.",
+  "answer_type": "word",
+  "answer": "reyajqa'moHlaHta'chugh",
+  "accepted_answers": [
+    "reyajqa’moHlaHta’chugh"
+  ],
+  "explanation": "We acting on you plural is re-. The root is yaj. The resumption suffix -qa' is type 3, causative -moH type 4, ability -laH type 5, deliberately accomplished -ta' type 7, conditional -chugh type 9. Concatenating in that obligatory order gives reyajqa'moHlaHta'chugh.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 55,
+  "expected_wrong_answer": "Sayajqa'moHlaHta'chugh"
+}

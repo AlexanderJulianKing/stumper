@@ -1,0 +1,13 @@
+{
+  "question": "In the J array language let\n   t =: , _3 ]\\. 1 + i. 11\nWhat is the numeric scalar value of (+/ t * 1 + i. #t)?",
+  "answer_type": "number",
+  "answer": "3570",
+  "accepted_answers": [],
+  "explanation": "The dyadic suffix adverb forms outfixes. A negative length means remove nonoverlapping shards in turn, including the last short shard. Thus from 1..11 omit respectively 1..3, 4..6, 7..9, 10..11. The identity verb retains each remainder. J assembles numeric rows with zero fill on the right to match the longest row (nine), so the ravel includes an extra zero after each of the first three rows. The weighted sum uses 1-origin weights.",
+  "verification_code": "s=[]\nfor k in range(0,11,3):\n a=[i for i in range(1,12) if not k<=i-1<k+3]\n s+=a+[0]*(9-len(a))\nprint(sum(i*x for i,x in enumerate(s,1)))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 65,
+  "expected_wrong_answer": null
+}

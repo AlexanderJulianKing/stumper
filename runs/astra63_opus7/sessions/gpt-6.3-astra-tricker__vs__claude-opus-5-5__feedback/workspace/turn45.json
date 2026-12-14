@@ -1,0 +1,13 @@
+{
+  "question": "What decimal integer does the Sanskrit phrase śrīkṛṣṇāya govindāya gopījanavallabhāya encode if read as a single numeral in the standard Kerala Kaṭapayādi system, with the units digit encoded first?",
+  "answer_type": "number",
+  "answer": "1434081318431512",
+  "accepted_answers": [],
+  "explanation": "Take only the consonant carrying the vowel in each syllable. Thus śrī kṛ ṣṇā ya give r k ṇ y (2 1 5 1), go vi ndā ya give g v d y (3 4 8 1), go pī ja na va lla bhā ya give g p j n v l bh y (3 1 8 0 4 3 4 1). Use these as the units through the highest place in succession.",
+  "verification_code": "d={s:(i+1)%10 for r in ['k kh g gh ṅ c ch j jh ñ','ṭ ṭh ḍ ḍh ṇ t th d dh n','p ph b bh m','y r l v ś ṣ s h'] for i,s in enumerate(r.split())}\nprint(sum(d[s]*10**i for i,s in enumerate('r k ṇ y g v d y g p j n v l bh y'.split())))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 27,
+  "expected_wrong_answer": null
+}

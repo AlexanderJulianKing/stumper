@@ -1,0 +1,16 @@
+{
+  "question": "In Gothic, what are the second-person dual present indicative active forms for these infinitives, in order? bairan, nasjan, sokjan, salbon, haban, fullnan, witan ‘know’, skulan. Use Latin transliteration without added vowel-length marks.",
+  "answer_type": "text",
+  "answer": "bairats nasjats sokjats salbots habaits fullnats wituts skuluts",
+  "accepted_answers": [
+    "bairats, nasjats, sokjats, salbots, habaits, fullnats, wituts, skuluts",
+    "bairats; nasjats; sokjats; salbots; habaits; fullnats; wituts; skuluts"
+  ],
+  "explanation": "Strong present second dual is -ats, which also follows j in weak I and n in weak IV (Braune §195). The other weak classes give salbots and habaits. Preterite-presents use -uts in the dual, so wituts and skuluts.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 48,
+  "expected_wrong_answer": null
+}

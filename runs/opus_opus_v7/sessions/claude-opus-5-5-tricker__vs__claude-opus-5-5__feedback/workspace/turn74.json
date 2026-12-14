@@ -1,0 +1,13 @@
+{
+ "question": "Penney's game with a fair coin: player A chooses the sequence HTH. Player B then chooses a different sequence of three flips, and the coin is tossed until one of the two sequences appears as three consecutive results; that player wins. If B chooses optimally, what is B's probability of winning? Give a fraction in lowest terms.",
+ "answer_type": "text",
+ "answer": "2/3",
+ "accepted_answers": [],
+ "explanation": "Using Conway's correlation (leading-number) method, B's best reply to HTH is HHT, which wins with odds 2:1, i.e. probability 2/3. Other replies do no better: TTH gives 5/8, HTT/THH/THT give 1/2, HHH 2/5, TTT 5/12.",
+ "verification_code": "from fractions import Fraction as F\nimport itertools\ndef corr(a, b): return sum(2 ** (len(a) - 1 - i) for i in range(len(a)) if a[i:] == b[:len(a) - i])\ndef pb(a, b):\n    AA, AB, BB, BA = corr(a, a), corr(a, b), corr(b, b), corr(b, a)\n    return F(AA - AB, (AA - AB) + (BB - BA))\nprint(max(pb(\"HTH\", \"\".join(b)) for b in itertools.product(\"HT\", repeat=3) if \"\".join(b) != \"HTH\"))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 3,
+ "expected_wrong_answer": "5/8"
+}

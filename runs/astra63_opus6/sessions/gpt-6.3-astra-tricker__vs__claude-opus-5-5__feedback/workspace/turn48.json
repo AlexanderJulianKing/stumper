@@ -1,0 +1,13 @@
+{
+  "question": "In traditional Cornish counting in the Standard Written Form (Revived Middle Cornish variants), what are the independent masculine cardinals for 21, 22, 23, 24, 25, 26 and 27? Use the vigesimal construction with warn.",
+  "answer_type": "text",
+  "answer": "onan warn ugens, dew warn ugens, tri warn ugens, peswar warn ugens, pymp warn ugens, hwegh warn ugens, seyth warn ugens",
+  "accepted_answers": [],
+  "explanation": "The units onan, dew, tri, peswar, pymp, hwegh and seyth come before warn ugens ‘on twenty’. The masculine forms for 2–4 distinguish these from the feminine forms diw, teyr and peder.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 43,
+  "expected_wrong_answer": null
+}

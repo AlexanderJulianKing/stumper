@@ -1,0 +1,13 @@
+{
+  "question": "In the usual standard Fijian full independent personal pronoun paradigm, what is the sequence of forms for these groups? Use the conventional trial (paucal) forms where the category says trial, and ordinary plural forms where it says plural, all with no preceding article.\n1 exclusive trial, 2 dual, 1 inclusive dual, 3 trial, 1 exclusive plural, 2 trial, 1 inclusive trial, 1 exclusive dual, 3 plural, 2 plural, 1 inclusive plural.\nThe answer is the sequence of words with spaces.",
+  "answer_type": "text",
+  "answer": "keitou kemudrau kedaru iratou keimami kemudou kedatou keirau ira kemuni keda",
+  "accepted_answers": [],
+  "explanation": "Inclusive forms are kedaru, kedatou, keda, exclusive keirau, keitou, keimami, second kemudrau, kemudou, kemuni in dual/trial/plural order. Third trial and plural are iratou and ira. These are independent forms, as distinguished from preverbal subject markers.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 45,
+  "expected_wrong_answer": null
+}

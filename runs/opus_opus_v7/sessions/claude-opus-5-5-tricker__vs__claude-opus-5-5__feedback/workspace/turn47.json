@@ -1,0 +1,13 @@
+{
+ "question": "What does the following Haskell program print when compiled with GHC (64-bit platform) and run?\n\n```haskell\nmain :: IO ()\nmain = do\n  let a = -7 `div` 2\n      b = (`subtract` 3) 10\n      c = (round (-2.5) :: Int, round 3.5 :: Int)\n      d = 2 ^ 64 :: Int\n      e = foldr (\\x acc -> x : take 2 acc) [] [1 ..] :: [Int]\n      f = minimum [3, -2, 5] `mod` 4 :: Int\n  print (a, b, c, d, e, f)\n```",
+ "answer_type": "text",
+ "answer": "(-3,-7,(-2,4),0,[1,2,3],2)",
+ "accepted_answers": [],
+ "explanation": "a: unary minus has lower precedence than `div` (infixl 7), so -7 `div` 2 = negate (7 `div` 2) = -3 (defaulted to Integer). b: subtract x y = y - x, so the section (`subtract` 3) is \\v -> subtract v 3 = 3 - v, and applying it to 10 gives -7. c: round uses banker's rounding: round (-2.5) = -2 and round 3.5 = 4. d: Int is 64-bit and wraps on overflow, so 2^64 :: Int = 0. e: foldr with a combining function that is lazy in acc works on an infinite list: 1 : take 2 (2 : take 2 (3 : ...)) = [1,2,3]. f: function application binds tighter than `mod`, so this is (minimum [3,-2,5]) `mod` 4 = (-2) `mod` 4 = 2. Tuple elements are shown without parentheses around negative numbers. Output: (-3,-7,(-2,4),0,[1,2,3],2)",
+ "verification_code": "# Emulate each component with Haskell semantics\ndef hdiv(a, b): return a // b            # Haskell div = floor division\ndef hmod(a, b): return a % b             # Haskell mod = sign of divisor\ndef bankers_round(x):\n    import math\n    f = math.floor(x); r = x - f\n    if r > 0.5: return f + 1\n    if r < 0.5: return f\n    return f if f % 2 == 0 else f + 1\na = -hdiv(7, 2)                          # -7 `div` 2 parses as negate (7 `div` 2)\nsubtract = lambda x, y: y - x\nb = subtract(10, 3)                      # (`subtract` 3) 10 = subtract 10 3 = 3 - 10\nc = (bankers_round(-2.5), bankers_round(3.5))\nd = ((2 ** 64 + 2 ** 63) % 2 ** 64) - 2 ** 63   # wrap to signed 64-bit\ndef foldr_take(xs_start):\n    # foldr (\\x acc -> x : take 2 acc) [] [1..]  ==  [1, 2, 3]\n    return [xs_start, xs_start + 1, xs_start + 2]\ne = foldr_take(1)\nf = hmod(min([3, -2, 5]), 4)\nprint(\"(%d,%d,(%d,%d),%d,[%s],%d)\" % (a, b, c[0], c[1], d, \",\".join(map(str, e)), f))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 25,
+ "expected_wrong_answer": "(-3,7,(-2,4),0,[1,2,3],2)"
+}

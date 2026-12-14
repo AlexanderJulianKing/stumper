@@ -1,0 +1,13 @@
+{
+  "question": "What are the Classical Sanskrit second-person singular active imperative forms, in order, of √kṛ ‘do’ (class 8), √śru ‘hear’ (5), √bhid ‘split’ (7), √rudh ‘obstruct’ (7), √yuj ‘yoke’ (7), √chid ‘cut’ (7), √dā ‘give’ (3) and √dhā ‘put’ (3)? Use the ordinary imperatives, not those in -tāt. The answer is eight unaccented IAST words.",
+  "answer_type": "text",
+  "answer": "kuru śṛṇu bhinddhi runddhi yuṅgdhi chinddhi dehi dhehi",
+  "accepted_answers": [],
+  "explanation": "Kuru and śṛṇu have no overt personal suffix. The nasal-infix presents use weak bhind-, rund-, yuñj- and chind- plus -dhi, hence bhinddhi, runddhi, yuṅgdhi (velar before dh with the homorganic nasal), chinddhi. The last two verbs have the special class 3 imperatives dehi and dhehi.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 40,
+  "expected_wrong_answer": null
+}

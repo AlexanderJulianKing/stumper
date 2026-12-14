@@ -1,0 +1,16 @@
+{
+  "question": "Speaking in standard Basque noka to one female friend, what are the nine finite auxiliaries needed for these independent statements? Hark ni ikusi nau. Hark gu ikusi gaitu. Hark gu ikusi gintuen. Haiek ni ikusi naute. Haiek ni ikusi ninduten. Haiek sagarrak jan dituzte. Haiek sagarrak jan zituzten. Gu joan gara. Gu joan ginen. The listener is not involved. The answer is the sequence of feminine allocutive replacements in the original order.",
+  "answer_type": "text",
+  "answer": "nain gaitin gintinan naiten ninditenan ditizten zitiztenan gaitun gintunan",
+  "accepted_answers": [
+    "nain, gaitin, gintinan, naiten, ninditenan, ditizten, zitiztenan, gaitun, gintunan",
+    "nain; gaitin; gintinan; naiten; ninditenan; ditizten; zitiztenan; gaitun; gintunan"
+  ],
+  "explanation": "Nau becomes nain (Euskaltzaindia rule 14 p. 9). For *edun the pairs are gaitu/gintuen to gaitin/gintinan, naute/ninduten to naiten/ninditenan, and dituzte/zituzten to ditizten/zitiztenan. Plural agents retain -te- and plural object -zte- before the feminine marker. Intransitive gara/ginen uses gaitun/gintunan. These are the noka paradigms of Euskaltzaindia rule 14.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 70,
+  "expected_wrong_answer": null
+}

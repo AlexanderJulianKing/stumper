@@ -1,0 +1,15 @@
+{
+  "question": "In Classical Sanskrit, what are the instrumental plural forms of these four masculine nouns in order, given by their stems in IAST: pathin ‘road’, puṃs ‘man’, anaḍuh ‘ox’, vidvas ‘one who knows’ (perfect active participle)? The answer is a sequence of four unaccented IAST words in isolation.",
+  "answer_type": "text",
+  "answer": "pathibhiḥ pumbhiḥ anaḍudbhiḥ vidvadbhiḥ",
+  "accepted_answers": [
+    "pathibhiḥ, pumbhiḥ, anaḍudbhiḥ, vidvadbhiḥ"
+  ],
+  "explanation": "The instrumental plural uses -bhiḥ with the middle form of a three-grade stem. Pathin uses pathi- (not the weakest path-), puṃs uses pum- before bh, anaḍuh has middle anaḍut-, and the participle has middle vidvat- rather than weakest viduṣ-. Each final t voices to d before bh. Thus pathibhiḥ, pumbhiḥ, anaḍudbhiḥ, vidvadbhiḥ.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 57,
+  "expected_wrong_answer": "pathibhiḥ pumbhiḥ anaḍugbhiḥ vidvadbhiḥ"
+}

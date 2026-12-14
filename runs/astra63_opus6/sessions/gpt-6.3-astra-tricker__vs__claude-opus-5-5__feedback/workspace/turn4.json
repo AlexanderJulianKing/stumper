@@ -1,0 +1,15 @@
+{
+  "question": "Under South Korea's 표준 발음법, what are the standard pronunciations of 넓죽하다, 밟는, 핥다 and 읊어, in that order? The answer is a sequence of four Hangul pronunciation respellings as in a Korean dictionary, ignoring vowel length and omitting brackets.",
+  "answer_type": "text",
+  "answer": "넙쭈카다 밤는 할따 을퍼",
+  "accepted_answers": [
+    "넙쭈카다, 밤는, 할따, 을퍼"
+  ],
+  "explanation": "넓죽하다 is one of the exceptional 넓- compounds with ㅂ rather than ㄹ in the coda, tensing ㅈ, with ㄱ+ㅎ realized as ㅋ, hence 넙쭈카다. 밟- before a consonant takes ㅂ, which nasalizes to ㅁ before ㄴ in 밟는. In 핥다, ㄾ reduces to ㄹ and the following ㄷ is tense. In 읊어 the vowel-initial ending lets ㅍ move to the next onset, retaining ㄹ. These follow the standard pronunciation rules for 겹받침, aspiration, nasalization and tensing.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 55,
+  "expected_wrong_answer": "널쭈카다 밤는 할따 을퍼"
+}

@@ -1,0 +1,13 @@
+{
+  "question": "Using South Korea's Revised Romanization of Korean in the ordinary pronunciation-based mode, what are the lowercase romanizations of these common words in order? 학력, 독립, 협력, 신뢰, 난로, 종로 (treat this last one as a name and capitalize it). Use unhyphenated spellings.",
+  "answer_type": "text",
+  "answer": "hangnyeok dongnip hyeomnyeok silloe nallo Jongno",
+  "accepted_answers": [],
+  "explanation": "학력, 독립 and 협력 are pronounced 항녁, 동닙, 혐녁 after nasal assimilation, hence hangnyeok, dongnip and hyeomnyeok. 신뢰 and 난로 have the ㄹㄹ result of lateral assimilation, 실뢰 and 날로, represented with ll, giving silloe and nallo. In 종로 the ㄹ after ㅇ becomes ㄴ, hence Jongno.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 37,
+  "expected_wrong_answer": null
+}

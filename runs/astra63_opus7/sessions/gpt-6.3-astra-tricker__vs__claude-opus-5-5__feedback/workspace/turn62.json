@@ -1,0 +1,13 @@
+{
+  "question": "Let m = 1000000007 and f(n) = 1 + (n/m)² + 2^(n−60) (1 + cos((2n²−1)π/m)). What is the nearest integer to the sum of 10/f(n) over all positive integers n?",
+  "answer_type": "number",
+  "answer": "617",
+  "accepted_answers": [],
+  "explanation": "The coefficient of the exponential vanishes at exactly two classes modulo the prime m: 2n²≡1, so n≡±970143207 (verified by squaring, and the quotient of 2n²−1 by m must be odd). Neither class occurs through 240. Sum that prefix directly, getting 585. For all other nonzero coefficients use 1+cos ≥ 2/m² by the sine chord bound, so the remaining nonexceptional tail is below 1e-33. The exceptional part is 10 times the sum over all integer k of 1/(1+(k+970143207/m)²), using evenness. Through |k|≤100000 it contributes about 31.5312 and the omitted terms are below .00021 by integral comparison. Total rounds to 617.",
+  "verification_code": "import math\np=1000000007\nr=pow((p+1)//2,(p+1)//4,p)\na=sum(1/(1+(n/p)**2+2.**(n-60)*(1+math.cos(math.pi*(2*n*n-1)/p))) for n in range(1,241))\nb=sum(1/(1+(k+r/p)**2) for k in range(-100000,100001))\nprint(round(10*(a+b)))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 52,
+  "expected_wrong_answer": "585"
+}

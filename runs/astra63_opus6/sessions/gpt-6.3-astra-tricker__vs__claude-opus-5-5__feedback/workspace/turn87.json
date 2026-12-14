@@ -1,0 +1,16 @@
+{
+  "question": "In standard written Faroese, what are the definite dative plural forms of these nouns, in order, using the suffixed article? maður, barn, bók, fótur, faðir, móðir, bróðir, systir, dóttir.",
+  "answer_type": "text",
+  "answer": "monnunum børnunum bókunum fótunum fedrunum møðrunum brøðrunum systrunum døtrunum",
+  "accepted_answers": [
+    "monnunum, børnunum, bókunum, fótunum, fedrunum, møðrunum, brøðrunum, systrunum, døtrunum",
+    "monnunum; børnunum; bókunum; fótunum; fedrunum; møðrunum; brøðrunum; systrunum; døtrunum"
+  ],
+  "explanation": "The indefinite dative plurals are monnum, børnum, bókum, fótum, fedrum, møðrum, brøðrum, systrum, døtrum. The definite ending -unum replaces -um on these stems. In particular, the vowel alternations are Faroese, e.g. monn-, børn-, møðr-, brøðr-.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 44,
+  "expected_wrong_answer": null
+}

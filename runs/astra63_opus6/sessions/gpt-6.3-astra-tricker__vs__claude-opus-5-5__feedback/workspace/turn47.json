@@ -1,0 +1,16 @@
+{
+  "question": "What are the six present-tense masculine allocutive forms in standard Batua (toka) for these independent Basque clauses in order? Hark ni ikusi nau. Hark gu ikusi gaitu. Hark haiek ikusi ditu. Haiek ni ikusi naute. Haiek gu ikusi gaituzte. Haiek haiek ikusi dituzte (the two groups are distinct). The listener is outside all these groups.",
+  "answer_type": "text",
+  "answer": "naik gaitik ditik naitek gaitiztek ditiztek",
+  "accepted_answers": [
+    "naik, gaitik, ditik, naitek, gaitiztek, ditiztek",
+    "naik; gaitik; ditik; naitek; gaitiztek; ditiztek"
+  ],
+  "explanation": "In the *edun paradigm, third singular agent gives the toka forms naik, gaitik, ditik for first singular, first plural, and third plural objects. With third plural agent the corresponding forms have -te- for the singular object and -zte- for the plural objects before -k. The standard series is given by Euskaltzaindia rule 14 on allocutives.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 64,
+  "expected_wrong_answer": null
+}

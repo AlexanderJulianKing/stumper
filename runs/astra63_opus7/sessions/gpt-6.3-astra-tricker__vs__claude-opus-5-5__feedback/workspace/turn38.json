@@ -1,0 +1,13 @@
+{
+  "question": "A normal 3×3×3 cube starts with the six center facelets marked U,R,F,D,L,B according to their positions. In standard Singmaster notation (M turns like L, E like D, S like F, and w denotes a two-layer turn) I perform the following, with each move relative to the current holding position.\nM' Rw U2 S y' Lw2 E Fw' x B E2 Dw S' z2 M Uw' L2 x' Bw E'\nWhat six-letter string of original center labels now occupies the up, right, front, down, left, back positions in that order?",
+  "answer_type": "text",
+  "answer": "ULBDRF",
+  "accepted_answers": [],
+  "explanation": "Use coordinates right, up, front, with outward unit vectors for the six faces. A clockwise quarter rotation about a is b mapped to a(a dot b) minus a cross b. Turn the middle layer for M E S, both nonnegative layers for wide turns, and the whole cube for x y z (as R U F). The program follows all six center stickers, finally inverting their positions to read off their original names.",
+  "verification_code": "v=dict(R=(1,0,0),L=(-1,0,0),F=(0,0,1),B=(0,0,-1),U=(0,1,0),D=(0,-1,0))\ndef rot(a,b):\n d=sum(x*y for x,y in zip(a,b))\n return tuple(d*a[i]-a[i-2]*b[i-1]+a[i-1]*b[i-2] for i in range(3))\ndef run(seq):\n p=v.copy()\n for w in seq.split():\n  k=w[0]\n  a=v[dict(x='R',y='U',z='F',M='L',E='D',S='F').get(k,k)]\n  for n in range(3 if \"'\" in w else 2 if '2' in w else 1):\n   for f,b in p.items():\n    d=sum(x*y for x,y in zip(a,b))\n    if k in 'xyz' or (d==0 if k in 'MES' else d>=0 if 'w' in w else d==1): p[f]=rot(a,b)\n return ''.join(next(f for f in p if p[f]==v[g]) for g in 'URFDLB')\n\nprint(run(\"M' Rw U2 S y' Lw2 E Fw' x B E2 Dw S' z2 M Uw' L2 x' Bw E'\"))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 30,
+  "expected_wrong_answer": null
+}

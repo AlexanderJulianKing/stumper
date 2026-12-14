@@ -1,0 +1,13 @@
+{
+  "question": "In standard Gwoyeu Romatzyh, what is the full lowercase spelling of the following Mandarin citation syllables, separated by spaces? The input is in Hanyu Pinyin: shuǐ, què, rén, jǐng, zài, liú.",
+  "answer_type": "text",
+  "answer": "shoei chiueh ren jiing tzay liou",
+  "accepted_answers": [],
+  "explanation": "Expand the Pinyin finals ui to uei and iu to iou. Third-tone uei becomes oei, giving shoei. Pinyin q is ch before i, üe is iue and a fourth tone final e adds h, giving chiueh. R and l are sonorants so their basic spellings ren and liou are already second tone. Jing doubles i in third tone, and the fourth tone of tzai replaces final i by y.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 70,
+  "expected_wrong_answer": "shoei chyueh ren jiing tzay liou"
+}

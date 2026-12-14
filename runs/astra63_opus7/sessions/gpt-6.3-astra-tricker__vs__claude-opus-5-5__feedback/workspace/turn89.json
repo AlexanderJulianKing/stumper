@@ -1,0 +1,13 @@
+{
+  "question": "In standard Lojban, a writer wants to replace explicit modal tags of the form fi'o plus a gismu with their dedicated unconverted BAI-series cmavo. What is the space-separated sequence of short tags for these gismu in order?\nkrinu, rinka, nibli, mukti, zukte, gasnu, vanbi, tadji, jalge, finti, ckini, bangu, catni, ciste, cinmo, klama, pilno",
+  "answer_type": "text",
+  "answer": "ki'u ri'a ni'i mu'i zu'e gau va'o ta'i ja'e fi'e ki'i bau ca'i ci'e ci'o ka'a pi'o",
+  "accepted_answers": [],
+  "explanation": "The conventional reason, physical cause, entailment and motive modals are ki'u, ri'a, ni'i, mu'i. The actor and agent are zu'e and gau. Environment, method and result give va'o, ta'i, ja'e. Creator and related entity are fi'e and ki'i. Language, authority, system and emotion are bau, ca'i, ci'e, ci'o. Motion and use have ka'a and pi'o. These are the base BAI words before any place conversion.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 50,
+  "expected_wrong_answer": null
+}

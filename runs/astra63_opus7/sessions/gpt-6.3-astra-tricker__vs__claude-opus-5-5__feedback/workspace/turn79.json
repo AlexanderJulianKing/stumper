@@ -1,0 +1,13 @@
+{
+  "question": "A Klingon teacher is undoing the ‘prefix trick’ with nob, ‘give’. These sentences have a third-person direct object and a first- or second-person recipient indexed on the verb. If each is rewritten with a separate explicit -vaD phrase for the recipient and the ordinary textbook verb prefix agreeing with the actual direct object, what are the resulting verb words, in order, separated by spaces? Retain the original mood and use full agreement.\nA. paq nunob chaH (they give us a book)\nB. paqmey HInob tlhIH (you all, give me books!)\nC. paq ghonob tlhIH (you all, give us a book!)\nD. paqmey nInob chaH (they give you singular books)\nE. paq renob maH (we give you plural a book)\nF. paqmey pInob maH (we give you singular books)\nG. paq HInob tlhIH (you all, give me a book!)\nH. paqmey ghonob SoH (you singular, give us books!)",
+  "answer_type": "text",
+  "answer": "lunob tInob yInob nob wInob DInob yInob tInob",
+  "accepted_answers": [],
+  "explanation": "With a separately expressed dative instead of the prefix trick, the object is paq (third singular) or paqmey (third plural). For subject chaH use lu- with the singular object and zero with the plural. For maH use wI- singular and DI- plural. Imperative takes yI- with a third singular object and tI- with a third plural regardless of audience size. Applying to each yields the eight specified words.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 61,
+  "expected_wrong_answer": null
+}

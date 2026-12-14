@@ -1,0 +1,16 @@
+{
+  "question": "What are the Czech instrumental plural forms of these nouns in order, in standard formal Czech? oko (human eye), oko (mesh opening), ucho (human ear), ucho (cup handle), ruka (human hand), noha (human leg), noha (table leg), rameno (human shoulder), koleno (human knee). The answer is a nine-word sequence.",
+  "answer_type": "text",
+  "answer": "očima oky ušima uchy rukama nohama nohami rameny koleny",
+  "accepted_answers": [
+    "očima, oky, ušima, uchy, rukama, nohama, nohami, rameny, koleny",
+    "očima; oky; ušima; uchy; rukama; nohama; nohami; rameny; koleny"
+  ],
+  "explanation": "Literal paired eyes, ears, hands and legs use the special old dual forms očima, ušima, rukama and nohama. For inanimate meanings the forms are regular oky, uchy, nohami. The standard instrumental plurals of rameno and koleno are rameny and koleny.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 32,
+  "expected_wrong_answer": null
+}

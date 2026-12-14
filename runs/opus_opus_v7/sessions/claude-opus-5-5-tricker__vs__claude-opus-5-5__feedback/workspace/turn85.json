@@ -1,0 +1,13 @@
+{
+ "question": "What is the smallest positive integer that has exactly 100 positive divisors?",
+ "answer_type": "number",
+ "answer": "45360",
+ "accepted_answers": [],
+ "explanation": "Write n = ∏ p_i^(a_i) with ∏(a_i+1) = 100 and choose exponents in decreasing order on the smallest primes. The best factorisation is 100 = 5·5·2·2, giving exponents 4,4,1,1: 2^4·3^4·5·7 = 16·81·35 = 45360.",
+ "verification_code": "def d(n):\n    c = 1; p = 2\n    while p * p <= n:\n        e = 0\n        while n % p == 0: n //= p; e += 1\n        c *= e + 1; p += 1\n    if n > 1: c *= 2\n    return c\nn = 1\nwhile d(n) != 100: n += 1\nprint(n)\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 2,
+ "expected_wrong_answer": null
+}

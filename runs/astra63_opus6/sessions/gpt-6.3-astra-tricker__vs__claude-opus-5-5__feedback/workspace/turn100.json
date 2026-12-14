@@ -1,0 +1,13 @@
+{
+  "question": "In the full noun declension paradigm of standard modern written Faroese, what pair of plural forms goes with each of these kinship nouns in order? bróðir, móðir, faðir, systir, dóttir. In each pair the first form is definite accusative with the suffixed article, and the second is indefinite genitive (the synthetic case form).",
+  "answer_type": "text",
+  "answer": "brøðurnar brøðra, møðurnar møðra, fedrarnar fedra, systrarnar systra, døturnar døtra",
+  "accepted_answers": [],
+  "explanation": "The bare accusative plurals are brøður, møður, fedrar, systrar and døtur. In all five cases the plural accusative article here adds -nar. The genitive plural removes the unstressed stem vowel before r in the forms in -ur, yielding brøðra, møðra and døtra, and replaces -ar with -a in fedra and systra. Modern Faroese has d in both fedrar and fedra as shown in Málráðið's modern paradigm at malrad.fo/482. Compare Stutt mállæra §25 on the kinship noun declensions and Lockwood §26 on the suffixed article.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 80,
+  "expected_wrong_answer": "brøðurnar brøðra, møðurnar møðra, feðrarnar feðra, systrarnar systra, døturnar døtra"
+}

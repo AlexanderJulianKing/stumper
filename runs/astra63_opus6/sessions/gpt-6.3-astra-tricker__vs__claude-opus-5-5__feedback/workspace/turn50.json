@@ -1,0 +1,16 @@
+{
+  "question": "What are the unaccented IAST forms in isolation of the nominative singular of these Classical Sanskrit stems, in order? diś (use the feminine noun ‘direction’), vāc (feminine ‘speech’), rāj (root noun ‘king’), vaṇij, samrāj, suhṛd, marut, dhanin, śvan, yuvan. Use voiceless word-final stops.",
+  "answer_type": "text",
+  "answer": "dik vāk rāṭ vaṇik samrāṭ suhṛt marut dhanī śvā yuvā",
+  "accepted_answers": [
+    "dik, vāk, rāṭ, vaṇik, samrāṭ, suhṛt, marut, dhanī, śvā, yuvā",
+    "dik; vāk; rāṭ; vaṇik; samrāṭ; suhṛt; marut; dhanī; śvā; yuvā"
+  ],
+  "explanation": "After final cluster simplification and devoicing, the palatals in diś, vāc and vaṇij yield k, but those of rāj and samrāj yield ṭ. Suhṛd ends in t, as does marut. The in-stem has -ī, and the last two irregular stems have strong nominatives śvā and yuvā.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 33,
+  "expected_wrong_answer": null
+}

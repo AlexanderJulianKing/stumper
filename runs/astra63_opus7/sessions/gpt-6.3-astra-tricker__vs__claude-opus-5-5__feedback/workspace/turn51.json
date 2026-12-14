@@ -1,0 +1,13 @@
+{
+  "question": "For 0 ≤ t ≤ 2π put z = exp(it), a = 1 − 10^(−100), and P(z) = (z^3 − 2z + 2)/(1 − a z^7). What is the nearest integer to (10^(−100)/π) ∫₀²π |P(z)|² dt ?",
+  "answer_type": "number",
+  "answer": "9",
+  "accepted_answers": [],
+  "explanation": "The denominator gives absolutely convergent geometric Fourier series in multiples of 7. The three residue classes of numerator exponents are distinct so by orthogonality the mean square is (1+4+4)/(1-a²). Multiplication by twice 10^-100 gives 18/(2-10^-100), rounding to 9.",
+  "verification_code": "from fractions import Fraction as F\nprint(round(18/(2-F(1,10**100))))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 16,
+  "expected_wrong_answer": "0"
+}

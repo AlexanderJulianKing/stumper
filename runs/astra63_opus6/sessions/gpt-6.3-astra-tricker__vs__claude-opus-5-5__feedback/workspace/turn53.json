@@ -1,0 +1,16 @@
+{
+  "question": "In Gothic, what are the second-person singular present indicative active forms of the infinitives giban, hausjan, nasjan, salbon, haban and fullnan, in order? Use Latin transliteration with þ and without vowel-length marks.",
+  "answer_type": "text",
+  "answer": "gibis hauseis nasjis salbos habais fullnis",
+  "accepted_answers": [
+    "gibis, hauseis, nasjis, salbos, habais, fullnis",
+    "gibis; hauseis; nasjis; salbos; habais; fullnis"
+  ],
+  "explanation": "The strong ending is -is. The long stem in hausjan gives hauseis against nasjis. Classes II and III give salbos and habais. Weak IV fullnan takes the strong endings in the present, hence fullnis (Braune §195).",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 63,
+  "expected_wrong_answer": "gibis hauseis nasjis salbos habais fullnos"
+}

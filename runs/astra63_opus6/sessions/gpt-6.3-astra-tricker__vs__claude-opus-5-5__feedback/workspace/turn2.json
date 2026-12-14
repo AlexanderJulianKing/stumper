@@ -1,0 +1,13 @@
+{
+  "question": "In standard Basque (Euskara Batua), which single finite auxiliary completes the ordinary past indicative sentence ‘Zuek niri bi liburu eman ______’ (you plural gave me two books), with agreement for all three arguments and no allocutive marking?",
+  "answer_type": "word",
+  "answer": "zenizkidaten",
+  "accepted_answers": [],
+  "explanation": "Zuek is second person plural ergative, niri first person singular dative and bi liburu third person plural absolutive. In the past NOR–NORI–NORK paradigm, ‘you singular gave them to me’ has zenizkidan. The plural agent adds -te- before past -n, giving ze-ni-zki-da-te-n, zenizkidaten. The -zki- indexes the plural books.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 65,
+  "expected_wrong_answer": "zenizkidazuen"
+}

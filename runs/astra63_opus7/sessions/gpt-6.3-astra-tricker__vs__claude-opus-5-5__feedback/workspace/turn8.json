@@ -1,0 +1,13 @@
+{
+  "question": "In musical pitch-class set theory, what is the prime form, under Tn/TnI using Allen Forte’s packing convention, of the set {C, D♭, E, F♯, G, A♭, B}? The form is a seven-digit string of pitch-class integers, with 0 for the first pitch class.",
+  "answer_type": "text",
+  "answer": "0124789",
+  "accepted_answers": [],
+  "explanation": "Translate the pitches to 0,1,4,6,7,8,11. Enumerate rotations starting at zero of both direct and inverted sets, minimizing total span first. Forte's tie break compares distance from the first member to the second, then to the third and so forth, choosing the smaller at the first difference. This yields 0124789 (the Forte form of 7-20). The other common convention comparing from the right gives 0125679 instead.",
+  "verification_code": "s=[0,1,4,6,7,8,11]\nc=[sorted((d*(x-y))%12 for x in s) for y in s for d in [1,-1]]\nprint(''.join(map(str,min(c,key=lambda l:(l[-1],l)))))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 60,
+  "expected_wrong_answer": "0125679"
+}

@@ -1,0 +1,13 @@
+{
+  "question": "In Klingon, replace each indefinite subject in the following short sentences with an explicit maH (‘we') as subject, dropping the indefinite-subject suffix. Keep direct objects and aspect unchanged, with full standard agreement (no prefix omissions). What is the ordered sequence of new verb words separated by spaces?\n1. puqpu' luleghlu'pu' (the children have been seen)\n2. paq laDlu' (the book is read)\n3. Daleghlu' (you singular are seen)\n4. paqmey lulaDlu'ta' (the books have been read, deliberately accomplished)\n5. boleghlu' (you plural are seen)\n6. puq leghlu' (the child is seen)\n7. Dujmey luleghlu' (the ships are seen)\nUse the normal straight apostrophe for the Klingon glottal stop.",
+  "answer_type": "text",
+  "answer": "DIleghpu' wIlaD pIlegh DIlaDta' relegh wIlegh DIlegh",
+  "accepted_answers": [],
+  "explanation": "With -lu' the indefinite subject construction uses lu- for the plural third-person object, no prefix for singular third person, and Da- and bo- for second singular and plural respectively. With explicit first plural subject, the prefixes for those same objects are DI-, wI-, pI- and re-. Remove -lu', retaining the aspect markers -pu' and -ta' in their original order.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 68,
+  "expected_wrong_answer": "wIleghpu' wIlaD pIlegh wIlaDta' relegh wIlegh wIlegh"
+}

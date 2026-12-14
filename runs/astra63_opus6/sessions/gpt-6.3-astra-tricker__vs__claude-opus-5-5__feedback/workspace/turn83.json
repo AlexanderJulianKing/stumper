@@ -1,0 +1,13 @@
+{
+  "question": "In formal standard Czech, put these noun phrases into the instrumental plural, in order, retaining their words and meanings. dlouhá noha (of a person), dlouhá noha (of a table), velké ucho (of a person), velké ucho (of a cup), modré oko (of a child), velké oko (in a net), široké rameno (of a swimmer), bolavé koleno (of a patient).",
+  "answer_type": "text",
+  "answer": "dlouhýma nohama, dlouhými nohami, velkýma ušima, velkými uchy, modrýma očima, velkými oky, širokými rameny, bolavými koleny",
+  "accepted_answers": [],
+  "explanation": "For anatomical noha, ucho and oko the dual-derived instrumentals take adjective endings in -ýma, with nohama, ušima, očima. Inanimate uses have normal plural endings, hence nohami, uchy, oky and adjectives in -ými. Rameno and koleno are regular even as body parts, hence širokými rameny and bolavými koleny.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 42,
+  "expected_wrong_answer": null
+}

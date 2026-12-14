@@ -1,0 +1,13 @@
+{
+  "question": "In formal standard Czech, what are the instrumental plural forms of these phrases in order, spelling out the numerals? (1) čtyři dřevěné nohy (of a chair), (2) dvě kovová ucha (of a pot), (3) dvě velké oči (of a person), (4) dvě ruce (of a person), (5) tři krátké nohy (of a stool).",
+  "answer_type": "text",
+  "answer": "čtyřmi dřevěnými nohami, dvěma kovovými uchy, dvěma velkýma očima, dvěma rukama, třemi krátkými nohami",
+  "accepted_answers": [],
+  "explanation": "Furniture legs take the regular instrumental plural nohami, with standard adjectives ending in -ými. Handles give uchy and real body parts give očima and rukama, with velkýma agreeing with eyes. Two has instrumental dvěma regardless of the noun here. Three and four have standard třemi and čtyřmi.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 48,
+  "expected_wrong_answer": null
+}

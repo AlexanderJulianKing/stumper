@@ -1,0 +1,13 @@
+{
+  "question": "Using standard Peurunvan Breton and the ordinary masculine cardinal form where gender matters, what are the spelled-out numbers 18, 19, 28, 39, 49, 58, 69, 78, 89 and 98, in order, with the traditional score-based system?",
+  "answer_type": "text",
+  "answer": "triwec'h, naontek, eizh warn-ugent, nav ha tregont, nav ha daou-ugent, triwec'h ha daou-ugent, nav ha tri-ugent, triwec'h ha tri-ugent, nav ha pevar-ugent, triwec'h ha pevar-ugent",
+  "accepted_answers": [],
+  "explanation": "18 is triwec'h, 19 naontek. From 21 to 29 the connector is warn-ugent. At 39 the unit before ha tregont should be nav, since the base is 30. The other bases are 40 daou-ugent, 60 tri-ugent and 80 pevar-ugent, preceded by the remaining unit or teen plus ha.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 55,
+  "expected_wrong_answer": null
+}

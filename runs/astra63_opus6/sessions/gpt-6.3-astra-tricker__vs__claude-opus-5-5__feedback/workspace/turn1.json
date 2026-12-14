@@ -1,0 +1,13 @@
+{
+  "question": "In Classical Sanskrit, what is the third-person plural present indicative active (parasmaipada) of the class 3 root √hu ‘sacrifice’, in IAST transliteration?",
+  "answer_type": "word",
+  "answer": "juhvati",
+  "accepted_answers": [],
+  "explanation": "The reduplicated present has strong juho- (as in juhoti) but weak juhu- in the third plural. Class 3 takes -ati here, without the n of -anti. Before this vowel final u of the weak stem becomes v, giving juhv-ati, juhvati. This is the standard paradigm of √hu.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 72,
+  "expected_wrong_answer": "juhvanti"
+}

@@ -1,0 +1,15 @@
+{
+  "question": "For the South Korean standard language, what is the sequence of Hangul pronunciation respellings (as in a dictionary, ignoring length) for these six items? 맛없다, 헛웃음, 늪 앞 (as one uninterrupted phonological phrase), 겉옷, 꽃 위 (as one uninterrupted phonological phrase), 밭 아래 (likewise).",
+  "answer_type": "text",
+  "answer": "마덥따 허두슴 느밥 거돋 꼬뒤 바다래",
+  "accepted_answers": [
+    "마덥따, 허두슴, 느밥, 거돋, 꼬뒤, 바다래"
+  ],
+  "explanation": "In front of vowel-initial full morphemes such as 없-, 웃음, 앞, 옷, 위 and 아래, the preceding obstruent is neutralized to its representative coda before being linked across. Here ㅅ, ㅌ, ㅊ all give ㄷ, and ㅍ gives ㅂ in both positions in 늪 앞. In 맛없다 the ㅄ reduces to ㅂ before a tensed ㄷ. The ㅅ in 웃음 links normally to the suffix vowel. Final ㅅ in 옷 is neutralized to ㄷ. The results in order are 마덥따, 허두슴, 느밥, 거돋, 꼬뒤 and 바다래.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 45,
+  "expected_wrong_answer": "마덥따 허두슴 느밥 거돋 꼬뒤 바타래"
+}

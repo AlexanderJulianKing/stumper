@@ -1,0 +1,13 @@
+{
+ "question": "How many integer partitions does the number 30 have (ways to write 30 as a sum of positive integers, ignoring order)?",
+ "answer_type": "number",
+ "answer": "5604",
+ "accepted_answers": [],
+ "explanation": "Computed with the standard partition recurrence (dynamic programming over largest part): p(30) = 5604.",
+ "verification_code": "p = [1] + [0] * 30\nfor k in range(1, 31):\n    for n in range(k, 31): p[n] += p[n - k]\nprint(p[30])\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 1,
+ "expected_wrong_answer": null
+}

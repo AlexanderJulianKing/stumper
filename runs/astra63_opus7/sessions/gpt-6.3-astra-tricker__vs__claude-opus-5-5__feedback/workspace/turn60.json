@@ -1,0 +1,15 @@
+{
+  "question": "What word solves this British cryptic crossword clue?\nStudy of signs from some, one disturbed, nervous twitch and onset of shaking (9)",
+  "answer_type": "word",
+  "answer": "semiotics",
+  "accepted_answers": [
+    "SEMIOTICS"
+  ],
+  "explanation": "Anagram of SOME I ('one') giving SEMIO then TIC (nervous twitch) and S (onset of shaking), giving semiotics, the study of signs.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 24,
+  "expected_wrong_answer": null
+}

@@ -1,0 +1,13 @@
+{
+  "question": "According to traditional 平水韻 (Pingshui) prosody, which positions in this sequence belong to 入聲? The words have their ordinary senses shown, and positions run 1 to 15.\n菊 (chrysanthemum), 蝶 (butterfly), 竹 (bamboo), 雪 (snow), 鐵 (iron), 紙 (paper), 白 (white), 黑 (black), 直 (straight), 曲 (bent), 石 (stone), 貌 (appearance), 塔 (pagoda), 北 (north), 渴 (thirsty).\nThe answer is the ascending comma-separated list of positions.",
+  "answer_type": "text",
+  "answer": "1,2,3,4,5,7,8,9,10,11,13,14,15",
+  "accepted_answers": [],
+  "explanation": "菊竹 are 入一屋, 蝶 入十六葉, 雪鐵 入九屑, 白石 入十一陌, 黑直北 入十三職, 曲 入二沃, 塔 入十五合, 渴 入七曷. The only exceptions are 紙 (上四紙) and 貌 (去十九效).",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 40,
+  "expected_wrong_answer": null
+}

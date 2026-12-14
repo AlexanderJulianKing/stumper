@@ -1,0 +1,84 @@
+#######
+#######
+...####
+XXXX.##
+.OX.X##
+solution [(4, 3)] legal 6
+
+#######
+#.#####
+.X..###
+XXXX.##
+...X###
+solution [(1, 4)] legal 8
+
+#######
+##.####
+##X####
+XX.X.##
+.X.X.##
+solution [(2, 3)] legal 6
+
+#######
+.######
+XX#####
+X.X####
+...X.##
+solution [(1, 4)] legal 6
+
+#######
+#######
+X.#X###
+.XXXX##
+O..XO.#
+solution [(1, 4)] legal 5
+
+#######
+##.####
+##X.###
+XX.X.##
+..XX###
+solution [(3, 2)] legal 6
+
+#######
+##.####
+##X####
+XX.X###
+.X.X.##
+solution [(2, 3)] legal 5
+
+#######
+###.###
+###X###
+XXXXX##
+...X.X#
+solution [(1, 4)] legal 5
+
+#######
+#.#####
+XX#.###
+.XXX###
+..XO.##
+solution [(0, 4)] legal 6
+
+#######
+#######
+XX.####
+..X####
+.XXX.##
+solution [(0, 3)] legal 5
+
+#######
+##.####
+X.X.###
+.XX.###
+.X.X###
+solution [(3, 3)] legal 7
+
+#######
+#######
+XXX####
+X.XX.##
+...X###
+solution [(1, 4)] legal 5
+

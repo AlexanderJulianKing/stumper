@@ -1,0 +1,13 @@
+{
+  "question": "A Klingon drill replaces the reciprocal sense ‘each other’ with a specified external direct object. Keep the same subject, mood and all non-reciprocal suffix meanings. All verbs are built on QaH ‘help’. With full textbook prefix agreement, what are the resulting verb words separated by spaces in exercise order?\nA. maQaHchuqtaH (we are helping each other) → replace each other by the children\nB. peQaHchuq (help each other!) → by one child\nC. peQaHchuq (help each other!) → by the children\nD. QaHchuqpu' (they have helped each other) → by one child\nE. maQaHchuq (we help each other) → by one child\nF. SuQaHchuqtaH (you all are helping each other) → by us\nG. maQaHchuqlaH (we can help each other) → by you all\nH. maQaHchuqpu' (we have helped each other) → by the children",
+  "answer_type": "text",
+  "answer": "DIQaHtaH yIQaH tIQaH luQaHpu' wIQaH cheQaHtaH reQaHlaH DIQaHpu'",
+  "accepted_answers": [],
+  "explanation": "The reciprocal -chuq goes with a no-object prefix. Remove it and switch to transitive prefixes. We→third plural DI, plural imperative→third singular yI, plural imperative→third plural tI, they→third singular lu, we→third singular wI, you plural→us che, we→you plural re, we→third plural DI. Preserve -taH, -pu' and -laH on their original stems.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 63,
+  "expected_wrong_answer": null
+}

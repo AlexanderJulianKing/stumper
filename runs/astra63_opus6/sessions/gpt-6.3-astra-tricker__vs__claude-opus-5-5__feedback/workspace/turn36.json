@@ -1,0 +1,16 @@
+{
+  "question": "In Gothic, what are the first-person dual preterite indicative active forms of nasjan, salbon, haban, fullnan, sokjan, bringan, waurkjan and þagkjan, in order? Use traditional Latin transliteration with þ, without vowel-length marks.",
+  "answer_type": "text",
+  "answer": "nasidedu salbodedu habaidedu fullnodedu sohtedu brahtedu waurhtedu þahtedu",
+  "accepted_answers": [
+    "nasidedu, salbodedu, habaidedu, fullnodedu, sohtedu, brahtedu, waurhtedu, þahtedu",
+    "nasidedu; salbodedu; habaidedu; fullnodedu; sohtedu; brahtedu; waurhtedu; þahtedu"
+  ],
+  "explanation": "The singular preterites are nasida, salboda, habaida, fullnoda, sohta, brahta, waurhta and þahta. In the dual the weak dental stem takes -edu for first person. Equivalently replace the final -a in each of those singular forms by -edu. This gives the stated eight forms.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 51,
+  "expected_wrong_answer": null
+}

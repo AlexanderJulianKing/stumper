@@ -1,0 +1,13 @@
+{
+  "question": "A single saturated six-membered ring, in cyclic order, consists of –O–NH–CH₂–S–PH–CH₂– (with the last CH₂ joined to the O). What is its Hantzsch–Widman name in English under the 2013 IUPAC organic rules, without stereodescriptors?",
+  "answer_type": "word",
+  "answer": "1,4,2,5-oxathiazaphosphinane",
+  "accepted_answers": [],
+  "explanation": "O has highest seniority and is numbered 1. Number toward N: the heteroatom locants taken together are 1,2,4,5 instead of 1,3,4,6. Cite in seniority order O,S,N,P so the locants are 1,4,2,5. The prefixes oxa, thia, aza, phospha contract before vowels (thia + aza gives thiaza) and last-cited P selects the saturated six-membered ending inane. All have ordinary bonding numbers.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 62,
+  "expected_wrong_answer": "1,4,2,5-oxathiazaphosphane"
+}

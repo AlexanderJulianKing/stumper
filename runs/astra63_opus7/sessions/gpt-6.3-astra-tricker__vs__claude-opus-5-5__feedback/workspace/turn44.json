@@ -1,0 +1,13 @@
+{
+  "question": "For each of the following hypothetical Lojban lujvo constructions, is a y-hyphen required at the FIRST boundary under the tosmabru test of The Complete Lojban Language? Treat each element as an available rafsi and include any independently required later hyphens when testing. What is the resulting seven-digit binary string, with 1 meaning required and 0 meaning unnecessary?\nA. tos + kam + gabru\nB. tos + kar + blanu\nC. tos + kas + tordu\nD. tos + kas + tadru\nE. tos + kas + bangu\nF. tos + kas + tag + mlu\nG. tos + kal + banzu",
+  "answer_type": "text",
+  "answer": "0001100",
+  "accepted_answers": [],
+  "explanation": "An initial to can detach if all the intervening consonant pairs are permissible initials up to a y or through a final CVCCV with an initial-permissible cluster. sk is a valid initial. A has mg (not initial). B ends in CCVCV instead of CVCCV, and the triple rbl prevents such a decomposition. C has st but rd is not initial. D has sk, st and dr all valid initial pairs, giving to skastadru. E needs a later y for sb, so the front becomes to skas-y-... unless protected, hence first y as well. F ends with a CCV and has no required later hyphen (gm is legal medially, gml is not a prohibited triple). G has lb, not initial. Therefore D,E only require the first y.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 64,
+  "expected_wrong_answer": "0001000"
+}

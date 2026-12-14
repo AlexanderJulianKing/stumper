@@ -1,0 +1,5 @@
+pools 300 40 tries 9676906
+zero 192 one 108
+found False
+
+[exited with code 0]

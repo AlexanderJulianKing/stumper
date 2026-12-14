@@ -1,0 +1,13 @@
+{
+  "question": "What are the forms of the two adjectives themselves in the following phrases, translated into standard Czech? Use both můj and malý agreeing with the noun in each instrumental plural phrase. (1) with my small hands, (2) with my small eyes, (3) with my small knees, (4) with my small ears. Use the short contracted forms of the possessive adjective. The answer is four pairs in order.",
+  "answer_type": "text",
+  "answer": "mýma malýma, mýma malýma, mými malými, mýma malýma",
+  "accepted_answers": [],
+  "explanation": "The old dual instrumentals rukama, očima and ušima require corresponding -ma on the possessive and adjective. Koleny is regular plural, hence mými malými there.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 31,
+  "expected_wrong_answer": null
+}

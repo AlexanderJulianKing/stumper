@@ -1,0 +1,16 @@
+{
+  "question": "In modern Icelandic, what are the first-person plural present subjunctive active forms of fara, koma, vera, gera, segja, sjá, fá, taka, ganga, hafa, eta, sofa, standa, biðja and bera, in order? Use standard written Icelandic.",
+  "answer_type": "text",
+  "answer": "förum komum séum gerum segjum sjáum fáum tökum göngum höfum etum sofum stöndum biðjum berum",
+  "accepted_answers": [
+    "förum, komum, séum, gerum, segjum, sjáum, fáum, tökum, göngum, höfum, etum, sofum, stöndum, biðjum, berum",
+    "förum; komum; séum; gerum; segjum; sjáum; fáum; tökum; göngum; höfum; etum; sofum; stöndum; biðjum; berum"
+  ],
+  "explanation": "The first plural takes -um, with u-umlaut in förum, tökum, göngum, höfum and stöndum. The subjunctive of vera uses sé- and yields séum. Segja and biðja retain j. The regular remaining stems give komum, gerum, sjáum, fáum, etum, sofum and berum.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 31,
+  "expected_wrong_answer": null
+}

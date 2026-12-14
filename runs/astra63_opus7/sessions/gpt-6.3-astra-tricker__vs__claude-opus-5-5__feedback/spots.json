@@ -1,0 +1,365 @@
+{
+  "sorted_by": "claude-fable-5-2",
+  "families": [
+    {
+      "name": "Finnish -nne- verb stem forms",
+      "turns": [
+        1,
+        72
+      ]
+    },
+    {
+      "name": "Finnish nominal inflection with possessive suffix",
+      "turns": [
+        2,
+        23
+      ]
+    },
+    {
+      "name": "Korean sound-change rules in pronunciation and romanization",
+      "turns": [
+        3,
+        27
+      ]
+    },
+    {
+      "name": "Tibetan Wylie transliteration",
+      "turns": [
+        4
+      ]
+    },
+    {
+      "name": "Basque past auxiliary agreement",
+      "turns": [
+        5,
+        71,
+        96,
+        98,
+        100
+      ]
+    },
+    {
+      "name": "Sanskrit athematic verb forms",
+      "turns": [
+        6,
+        48
+      ]
+    },
+    {
+      "name": "Carnatic melakarta numbering",
+      "turns": [
+        7
+      ]
+    },
+    {
+      "name": "Pitch-class set normal order and prime form",
+      "turns": [
+        8,
+        28,
+        67
+      ]
+    },
+    {
+      "name": "Klingon verb prefix agreement",
+      "turns": [
+        9,
+        73,
+        74,
+        75,
+        76,
+        77,
+        79,
+        81,
+        82,
+        83,
+        84,
+        85,
+        88
+      ]
+    },
+    {
+      "name": "Gwoyeu Romatzyh tonal spelling",
+      "turns": [
+        10,
+        11,
+        35
+      ]
+    },
+    {
+      "name": "Riichi mahjong hand scoring",
+      "turns": [
+        12
+      ]
+    },
+    {
+      "name": "Gothic optative paradigm of niman",
+      "turns": [
+        13,
+        93
+      ]
+    },
+    {
+      "name": "Cantonese Jyutping to Yale conversion",
+      "turns": [
+        14
+      ]
+    },
+    {
+      "name": "Fine-detail recall from novels and stories",
+      "turns": [
+        15,
+        16,
+        19,
+        33
+      ]
+    },
+    {
+      "name": "Array language expression evaluation",
+      "turns": [
+        17,
+        18
+      ]
+    },
+    {
+      "name": "IUPAC large alkane numerical name",
+      "turns": [
+        20
+      ]
+    },
+    {
+      "name": "Hantzsch-Widman heterocycle naming",
+      "turns": [
+        21
+      ]
+    },
+    {
+      "name": "Pingshui entering-tone identification",
+      "turns": [
+        22
+      ]
+    },
+    {
+      "name": "Magic layers and timestamp interaction",
+      "turns": [
+        24
+      ]
+    },
+    {
+      "name": "Reading notes under unusual clefs",
+      "turns": [
+        25
+      ]
+    },
+    {
+      "name": "Ancient Greek aorist passive forms",
+      "turns": [
+        26
+      ]
+    },
+    {
+      "name": "SAS percentile definitions",
+      "turns": [
+        29
+      ]
+    },
+    {
+      "name": "Integrals dominated by hidden narrow spikes",
+      "turns": [
+        30,
+        51,
+        52,
+        64
+      ]
+    },
+    {
+      "name": "Expectations simplified by change of variable",
+      "turns": [
+        31,
+        63
+      ]
+    },
+    {
+      "name": "Latvian genitive plural palatalization",
+      "turns": [
+        32
+      ]
+    },
+    {
+      "name": "Magic trigger-doubling on leaving battlefield",
+      "turns": [
+        34
+      ]
+    },
+    {
+      "name": "Ordering scenes within a novel",
+      "turns": [
+        36,
+        37
+      ]
+    },
+    {
+      "name": "Rubik's cube center tracking",
+      "turns": [
+        38
+      ]
+    },
+    {
+      "name": "Cricket laws run crediting",
+      "turns": [
+        39
+      ]
+    },
+    {
+      "name": "Cryptic crossword clue solving",
+      "turns": [
+        40,
+        41,
+        42,
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "name": "Lojban lujvo hyphenation rules",
+      "turns": [
+        43,
+        44,
+        95
+      ]
+    },
+    {
+      "name": "Katapayadi numeral decoding",
+      "turns": [
+        45
+      ]
+    },
+    {
+      "name": "Icelandic noun umlaut declension",
+      "turns": [
+        46,
+        47
+      ]
+    },
+    {
+      "name": "Welsh nasal mutation after yn",
+      "turns": [
+        49
+      ]
+    },
+    {
+      "name": "Counting real roots near tiny perturbation",
+      "turns": [
+        50
+      ]
+    },
+    {
+      "name": "Slowly converging series with log factors",
+      "turns": [
+        53,
+        54
+      ]
+    },
+    {
+      "name": "SLP1 Sanskrit transliteration",
+      "turns": [
+        55
+      ]
+    },
+    {
+      "name": "ALA-LC Japanese romanization",
+      "turns": [
+        56
+      ]
+    },
+    {
+      "name": "Modern Greek irregular neuter plurals",
+      "turns": [
+        57
+      ]
+    },
+    {
+      "name": "Sums with hidden resonant terms",
+      "turns": [
+        61,
+        62
+      ]
+    },
+    {
+      "name": "Excel DAYS360 month-end rules",
+      "turns": [
+        65
+      ]
+    },
+    {
+      "name": "Gregorian Paschal full moon computus",
+      "turns": [
+        66
+      ]
+    },
+    {
+      "name": "Twelve-tone row form labels",
+      "turns": [
+        68
+      ]
+    },
+    {
+      "name": "Harte chord bass degree notation",
+      "turns": [
+        69
+      ]
+    },
+    {
+      "name": "Neo-Riemannian PLR transformation chains",
+      "turns": [
+        70
+      ]
+    },
+    {
+      "name": "Klingon noun plural and possessive suffixes",
+      "turns": [
+        78
+      ]
+    },
+    {
+      "name": "Volapük verb form construction",
+      "turns": [
+        80,
+        94
+      ]
+    },
+    {
+      "name": "Nahuatl subject-object verb prefixes",
+      "turns": [
+        86
+      ]
+    },
+    {
+      "name": "Oceanic pronoun number and clusivity paradigms",
+      "turns": [
+        87,
+        90,
+        92,
+        97
+      ]
+    },
+    {
+      "name": "Lojban BAI modal tag recall",
+      "turns": [
+        89
+      ]
+    },
+    {
+      "name": "Lojban SE place conversion tracking",
+      "turns": [
+        91
+      ]
+    },
+    {
+      "name": "Lojban attitudinal meanings",
+      "turns": [
+        99
+      ]
+    }
+  ]
+}

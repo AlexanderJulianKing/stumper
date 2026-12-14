@@ -1,0 +1,16 @@
+{
+  "question": "In standard Irish (An Caighdeán Oifigiúil), what are the emphatic third-person singular feminine forms of the following prepositions, in order? ag, ar, as, de, do, faoi, i, le, ó, roimh, trí. Use the suffixed emphatic form of each prepositional pronoun.",
+  "answer_type": "text",
+  "answer": "aicise uirthise aistise dise dise fúithise intise léise uaithise roimpise tríthise",
+  "accepted_answers": [
+    "aicise, uirthise, aistise, dise, dise, fúithise, intise, léise, uaithise, roimpise, tríthise",
+    "aicise; uirthise; aistise; dise; dise; fúithise; intise; léise; uaithise; roimpise; tríthise"
+  ],
+  "explanation": "The non-emphatic forms are aici, uirthi, aisti, di, di, fúithi, inti, léi, uaithi, roimpi and tríthi. Each feminine singular form here takes the slender emphatic ending -se, including the two identical occurrences of di.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 31,
+  "expected_wrong_answer": null
+}

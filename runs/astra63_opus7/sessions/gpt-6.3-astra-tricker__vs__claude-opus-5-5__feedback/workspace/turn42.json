@@ -1,0 +1,15 @@
+{
+  "question": "Which word solves this British-style cryptic clue?\nFigure of speech from worker about sacred sound over a continent (11)",
+  "answer_type": "word",
+  "answer": "antonomasia",
+  "accepted_answers": [
+    "ANTONOMASIA"
+  ],
+  "explanation": "ANT means worker, ON is about, OM is the sacred syllable and ASIA a continent. ANT + ON + OM + ASIA spells ANTONOMASIA, a rhetorical figure involving substitution of an epithet for a proper name or the reverse.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 35,
+  "expected_wrong_answer": null
+}

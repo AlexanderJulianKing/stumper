@@ -1,0 +1,13 @@
+{
+ "question": "How many perfect matchings does the graph of the ordinary cube (8 vertices, 12 edges) have?",
+ "answer_type": "number",
+ "answer": "9",
+ "accepted_answers": [],
+ "explanation": "Brute force over all sets of 4 disjoint edges covering the 8 vertices gives 9. There are 3 'parallel' matchings, one per edge direction, and 6 more that mix two directions.",
+ "verification_code": "import itertools\nedges = [(v, v ^ b) for v in range(8) for b in (1, 2, 4) if v < v ^ b]\nprint(sum(1 for c in itertools.combinations(edges, 4) if len({x for e in c for x in e}) == 8))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 2,
+ "expected_wrong_answer": "6"
+}

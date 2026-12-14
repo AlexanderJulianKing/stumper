@@ -1,0 +1,13 @@
+{
+ "question": "In Microsoft Excel, a cell contains the formula\n\n    =-2^2^3+10-3^2\n\nWhat number does the cell display?",
+ "answer_type": "number",
+ "answer": "65",
+ "accepted_answers": [],
+ "explanation": "Excel's operator precedence (Microsoft's documented table) puts negation (unary minus) above exponentiation (^). Operators of equal precedence are evaluated left to right, so ^ is left-associative in Excel. So -2^2^3 = ((-2)^2)^3 = 4^3 = 64, not -(2^(2^3)) = -256. In 10-3^2 the minus is binary subtraction (lower precedence than ^), giving 10 - 9 = 1. Total 64 + 1 = 65.",
+ "verification_code": "import re\n# Minimal evaluator following Excel's documented precedence:\n# unary minus > ^ (left-assoc) > * / > + - ; equal precedence evaluated left to right.\ntokens = re.findall(r\"\\d+|[-+*/^()]\", \"-2^2^3+10-3^2\")\npos = [0]\ndef peek(): return tokens[pos[0]] if pos[0] < len(tokens) else None\ndef take(): pos[0] += 1; return tokens[pos[0] - 1]\ndef primary():\n    t = take()\n    if t == '(':\n        v = additive(); take(); return v\n    return float(t)\ndef unary():\n    if peek() == '-':\n        take(); return -unary()\n    if peek() == '+':\n        take(); return unary()\n    return primary()\ndef power():\n    v = unary()\n    while peek() == '^':\n        take(); v = v ** unary()      # left-associative\n    return v\ndef mult():\n    v = power()\n    while peek() in ('*', '/'):\n        op = take(); r = power(); v = v * r if op == '*' else v / r\n    return v\ndef additive():\n    v = mult()\n    while peek() in ('+', '-'):\n        op = take(); r = mult(); v = v + r if op == '+' else v - r\n    return v\nprint(int(additive()))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 25,
+ "expected_wrong_answer": "-255"
+}

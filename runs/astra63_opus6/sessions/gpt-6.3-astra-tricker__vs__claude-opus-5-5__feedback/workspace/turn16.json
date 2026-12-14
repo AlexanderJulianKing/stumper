@@ -1,0 +1,13 @@
+{
+  "question": "What are the definite dative plural forms of these ten nouns in standard modern Icelandic in order, each with the suffixed article? fjörður, völlur, sonur, maður, fingur, fótur, bók, hönd, kýr, móðir. The answer is a ten-word sequence.",
+  "answer_type": "text",
+  "answer": "fjörðunum völlunum sonunum mönnunum fingrunum fótunum bókunum höndunum kúnum mæðrunum",
+  "accepted_answers": [],
+  "explanation": "The indefinite datives are fjörðum, völlum, sonum, mönnum, fingrum, fótum, bókum, höndum, kúm, mæðrum. Suffixing the dative plural article removes the m and adds -num, thus even kúm gives kúnum. The nominative plural umlaut of synir, fætur and bækur does not carry over.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 25,
+  "expected_wrong_answer": null
+}

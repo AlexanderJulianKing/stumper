@@ -1,0 +1,13 @@
+{
+  "question": "In standard Fijian (Bauan), replace these full pronouns by the subject markers of the corresponding person, number and clusivity in ordinary affirmative future clauses immediately before na. What is the space-separated sequence of markers alone (no na), using the short forms where applicable?\nkedatou, irau, kemudou, keirau, ira, kedaru, iratou, kemudrau, keda, keitou, au, iko, koya",
+  "answer_type": "text",
+  "answer": "datou rau dou keirau era daru ratou drau da keitou au o e",
+  "accepted_answers": [],
+  "explanation": "For inclusive trial, dual and plural the preverbal forms are datou, daru, da. Exclusive keirau and keitou stay as given. Second singular, dual and trial use o, drau and dou. Third singular, dual, trial and plural take e, rau, ratou, era. First singular takes au.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 49,
+  "expected_wrong_answer": null
+}

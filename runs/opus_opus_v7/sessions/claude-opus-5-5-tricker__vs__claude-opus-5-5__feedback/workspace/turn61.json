@@ -1,0 +1,15 @@
+{
+ "question": "Each example below shows an input list of integers and the output list produced from it by the same rule.\n\nExample 1: [0, 7, 0, 3, 3, 0, 5, 0, 5, 0, 7, 0, 4, 0, 0, 0, 4, 0]  →  [0, 7, 0, 3, 3, 0, 5, 5, 5, 0, 7, 0, 4, 4, 4, 4, 4, 0]\nExample 2: [2, 0, 9, 9, 0, 0, 0, 6, 0, 0, 6, 0, 2, 0, 1, 0, 0, 1]  →  [2, 0, 9, 9, 0, 2, 0, 6, 6, 6, 6, 0, 2, 0, 1, 1, 1, 1]\nExample 3: [0, 0, 8, 0, 1, 1, 0, 6, 6, 0, 3, 3, 0, 8, 0, 0, 0, 0]  →  [0, 0, 8, 0, 1, 1, 0, 6, 6, 0, 3, 3, 0, 8, 0, 0, 0, 0]\n\nApply the same rule to this test input:\n\n[5, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 9, 0, 9, 0, 0, 0, 5]\n\nWhat is the output list?",
+ "answer_type": "text",
+ "answer": "[5, 5, 0, 2, 2, 0, 5, 5, 5, 5, 0, 9, 9, 9, 0, 5, 5, 5]",
+ "accepted_answers": [
+  "[5,5,0,2,2,0,5,5,5,5,0,9,9,9,0,5,5,5]"
+ ],
+ "explanation": "Rule: each nonzero value occurs exactly twice and marks the two ends of an interval, which is filled with that value. When an interval lies inside a longer one, the inner interval is kept whole. The longer interval is set to 0 in the position just before and the position just after each inner interval, and keeps its value elsewhere. Example 2 shows this: the 2-interval (positions 0–12) contains 9 (2–3) and 6 (7–10). Positions 1, 4, 6 and 11 become 0, while position 5, not next to an inner interval, keeps the value 2. In Examples 1 and 3 these zeros happen to clear everything between the outer interval's ends. So 'outer intervals are left unfilled' fails at position 5 of Ex.2. 'Fill inward from each end, stopping one before the first inner interval' also fails there, and so do other gap sizes. Test: the 5-interval (0–17) contains 2 (3–4) and 9 (11–13). Positions 2, 5, 10 and 14 become 0. Positions 0–1, 6–9 and 15–17 stay 5, and 11–13 are filled with 9. Output: [5, 5, 0, 2, 2, 0, 5, 5, 5, 5, 0, 9, 9, 9, 0, 5, 5, 5]",
+ "verification_code": "TEST = [5, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 9, 0, 9, 0, 0, 0, 5]\npos = {}\nfor i, v in enumerate(TEST):\n    if v: pos.setdefault(v, []).append(i)\niv = {v: (p[0], p[1]) for v, p in pos.items()}\nout = [0] * len(TEST)\nfor v, (a, b) in sorted(iv.items(), key=lambda t: -(t[1][1] - t[1][0])):\n    for i in range(a, b + 1): out[i] = v\nfor v, (a, b) in iv.items():\n    for w, (c, d) in iv.items():\n        if v != w and a < c and d < b:\n            for i in (c - 1, d + 1):\n                if a < i < b and not any(c2 <= i <= d2 for w2, (c2, d2) in iv.items() if w2 != v and (d2 - c2) < (b - a)):\n                    out[i] = 0\nprint(\"[\" + \", \".join(map(str, out)) + \"]\")\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 45,
+ "expected_wrong_answer": null
+}

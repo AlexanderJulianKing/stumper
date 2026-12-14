@@ -1,0 +1,16 @@
+{
+  "question": "What are the masculine nominative singular present active participles in Gothic of these verbs, in this order, using the ordinary strong participial forms in -s? bindan, sokjan, nasjan, salbon, haban, fullnan, waknan. Use Latin transliteration without added length marks.",
+  "answer_type": "text",
+  "answer": "bindands sokjands nasjands salbonds habands fullnands waknands",
+  "accepted_answers": [
+    "bindands, sokjands, nasjands, salbonds, habands, fullnands, waknands",
+    "bindands; sokjands; nasjands; salbonds; habands; fullnands; waknands"
+  ],
+  "explanation": "The present participle has -ands for strong verbs and classes I, III and IV, with the j retained in the class I forms, and -onds in class II. In particular fullnan and waknan have strong-type present morphology with -nands rather than the o of their preterites.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 43,
+  "expected_wrong_answer": null
+}

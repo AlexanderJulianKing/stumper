@@ -1,0 +1,13 @@
+{
+  "question": "In the usual normalized Old Icelandic spelling with ǫ (short rounded a), what is the sequence of dative plural forms of these nouns: vǫllr ‘field’, fjǫrðr ‘fjord’, faðir ‘father’, dóttir, maðr, fótr ‘foot’, bók, hǫnd and knǫrr ‘merchant ship’? Use spaces between forms.",
+  "answer_type": "text",
+  "answer": "vǫllum fjǫrðum feðrum dœtrum mǫnnum fótum bókum hǫndum knǫrrum",
+  "accepted_answers": [],
+  "explanation": "The u-stems have vǫllum, fjǫrðum. The kinship r-stems have i-mutated feðrum and dœtrum. Maðr has mǫnnum. Fótr and bók have unmutated long vowels before -um, whereas hǫnd and knǫrr have u-mutated ǫ in this form.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 43,
+  "expected_wrong_answer": null
+}

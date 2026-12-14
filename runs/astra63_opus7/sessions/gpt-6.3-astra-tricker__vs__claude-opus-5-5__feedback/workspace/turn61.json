@@ -1,0 +1,13 @@
+{
+  "question": "For a = √(53937876556444884/66896691374439467), what is the nearest integer to\n∑_{n=1}^∞ 2^(−n/10) / sin²(π n a) ?",
+  "answer_type": "number",
+  "answer": "2901",
+  "accepted_answers": [],
+  "explanation": "Rationalize the small difference from the nearest integer before evaluating sine. The n=823 contribution alone is about 362.65. The computed sum through 4000 is 2900.5934. Since a is irrational (the fraction is strictly above (739/823)^2 and q²a²=739²+1/98765432123 is nonintegral with nonsquare reduced denominator), |na-r|≥1/(3nv) by rationalization, v the original denominator, r nearest integer. Hence |sin|≥2/(3nv) and bounding the rest by (3nv/2)² 2^(-n/10) makes the tail below 10^-70 by geometric comparison. The subtraction in the code is exact integer arithmetic, with floating point used only in well-conditioned operations.",
+  "verification_code": "import math as m\nu,v=53937876556444884,66896691374439467\ndef f(n):\n b=n*m.sqrt(u/v)\n r=round(b)\n z=(n*n*u-r*r*v)/(v*(b+r))\n return 2**(-n/10)/m.sin(m.pi*z)**2\nprint(round(m.fsum(f(n) for n in range(1,4001))))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 53,
+  "expected_wrong_answer": "2538"
+}

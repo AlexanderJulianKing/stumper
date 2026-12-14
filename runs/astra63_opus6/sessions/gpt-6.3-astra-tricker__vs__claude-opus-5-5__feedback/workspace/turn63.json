@@ -1,0 +1,16 @@
+{
+  "question": "In normalized Early West Saxon Old English what are the second-person singular past indicative forms of the strong verbs rīdan, bītan, cēosan, bindan, findan, weorþan, beran, giefan, faran and hātan in order? Use macrons and þ for the dental fricative, and use the hēton plural for hātan.",
+  "answer_type": "text",
+  "answer": "ride bite cure bunde funde wurde bǣre gēafe fōre hēte",
+  "accepted_answers": [
+    "ride, bite, cure, bunde, funde, wurde, bǣre, gēafe, fōre, hēte",
+    "ride; bite; cure; bunde; funde; wurde; bǣre; gēafe; fōre; hēte"
+  ],
+  "explanation": "The second singular of a strong preterite takes the past plural stem plus -e. Those stems are rid-, bit-, cur- (rhotacism), bund-, fund-, wurd-, bǣr-, gēaf-, fōr-, hēt-. Thus the two class I forms have short i, and the class IV and V long vowel forms differ because of palatal diphthongization.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 45,
+  "expected_wrong_answer": null
+}

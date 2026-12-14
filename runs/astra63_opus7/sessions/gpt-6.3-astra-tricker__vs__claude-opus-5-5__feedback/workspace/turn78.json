@@ -1,0 +1,13 @@
+{
+  "question": "In standard Klingon, consider the ordinary explicit plural suffixes and possessive suffixes on tlhIngan ‘Klingon’, DeS ‘arm’ and nav ‘paper’. The Klingons are language users, and the arms are attached body parts. How are these translated as single nouns with both number and possessor overtly marked, in order? Use spaces between words.\nour Klingons, your (plural possessor) arms, your (singular possessor) Klingons, our papers, my arms, your (plural possessor) Klingons, our arms, your (singular possessor) papers, my Klingons",
+  "answer_type": "text",
+  "answer": "tlhInganpu'ma' DeSDu'raj tlhInganpu'lI' navmeymaj DeSDu'wIj tlhInganpu'ra' DeSDu'maj navmeylIj tlhInganpu'wI'",
+  "accepted_answers": [],
+  "explanation": "Use -pu' on language users, -Du' on body parts, -mey on papers. For our, your singular, my, your plural, respectively, language users take -ma', -lI', -wI', -ra'. Other nouns take -maj, -lIj, -wIj, -raj. These follow the number suffix.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 39,
+  "expected_wrong_answer": null
+}

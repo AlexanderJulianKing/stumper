@@ -1,0 +1,13 @@
+{
+  "question": "In standard te reo Māori, what is the ordered sequence of full possessive determiner phrases before the noun for the following grammatical specifications? Use the long forms with macrons. ‘Us’ excludes the listener unless marked inclusive. Separate entries by commas.\nA-category, one possession, us two exclusive / O-category, several possessions, you two / A-category, several possessions, us three inclusive / O-category, one possession, them two / A-category, one possession, you three / O-category, several possessions, us three exclusive / A-category, several possessions, them two / O-category, one possession, us two inclusive / A-category, one possession, them three",
+  "answer_type": "text",
+  "answer": "tā māua, ō kōrua, ā tātou, tō rāua, tā koutou, ō mātou, ā rāua, tō tāua, tā rātou",
+  "accepted_answers": [],
+  "explanation": "With dual or plural possessors use tā or tō before the independent pronoun for singular possession, ā or ō for multiple possessions. First exclusive dual/plural are māua/mātou and inclusive tāua/tātou. Second kōrua/koutou, third rāua/rātou. Substitution yields the nine listed sequences.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 30,
+  "expected_wrong_answer": null
+}

@@ -1,0 +1,13 @@
+{
+  "question": "For the standard Icelandic nouns fjörður, völlur, köttur, sonur, björn, þráður, skógur, lækur, þáttur and fótur, what are the nominative plurals in the same order, in ordinary present-day spelling, separated by spaces?",
+  "answer_type": "text",
+  "answer": "firðir vellir kettir synir birnir þræðir skógar lækir þættir fætur",
+  "accepted_answers": [],
+  "explanation": "The historical u-stem and related patterns show i-mutation fjörð-/firð-, völl-/vell-, kött-/kett-, son-/syn-, björn-/birn-, þráð-/þræð-, þátt-/þætt- before -ir, while lækur has lækir. Skógur is skógar and fótur is the root noun with plural fætur.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 29,
+  "expected_wrong_answer": null
+}

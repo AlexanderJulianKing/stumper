@@ -1,0 +1,19 @@
+[project]
+name = "stumper"
+version = "0.10.0"
+description = "A benchmark in which one AI model writes fair questions that another AI model answers wrongly."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["stumper"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+# runs/ holds the trickers' own scripts, some named like tests. They are records, not tests.
+norecursedirs = ["runs", ".*", "__pycache__"]

@@ -1,0 +1,13 @@
+{
+  "question": "In literary Welsh, what are the resulting forms in this ordered mutation exercise? Use the initial mutation of the place name required immediately after yn meaning ‘in’, without an intervening article. The names are Caerdydd, Penfro, Bangor, Trefynwy, Dinbych, Gwynedd, Llanelli, Rhuthun and Machynlleth. What is the space-separated list of place names themselves after the mutations?",
+  "answer_type": "text",
+  "answer": "Nghaerdydd Mhenfro Mangor Nhrefynwy Ninbych Ngwynedd Llanelli Rhuthun Machynlleth",
+  "accepted_answers": [],
+  "explanation": "Yn locative governs nasal mutation (the preposition itself also varies). C goes to ngh, P to mh, B to m, T to nh, D to n and G to ng. Ll, Rh and M do not nasal-mutate. Welsh capitalizes the first letter of the new initial.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 32,
+  "expected_wrong_answer": null
+}

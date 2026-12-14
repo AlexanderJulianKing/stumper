@@ -1,0 +1,13 @@
+{
+  "question": "What are the eight affirmative third-person singular present potential active forms in standard Finnish for these verbs, in order, each with the interrogative enclitic -ko/-kö? olla, juosta, nähdä, lämmetä, paeta, surra, häiritä, pudota. The answer is an eight-word sequence.",
+  "answer_type": "text",
+  "answer": "lieneekö juosseeko nähneekö lämmenneekö paenneeko surreeko häirinneekö pudonneeko",
+  "accepted_answers": [],
+  "explanation": "Olla has suppletive lienee. Juos- and sur- assimilate the potential nasal to give juossee and surree. Näh- has nähnee. The t of the consonant stems lämmet-, paet-, häirit- and pudot- assimilates before n giving lämmennee, paennee, häirinnee and pudonnee. The question particle has front -kö for lienee, nähnee, lämmennee, häirinnee, and back -ko for the others.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 48,
+  "expected_wrong_answer": null
+}

@@ -1,0 +1,13 @@
+{
+ "question": "How many groups of order 12 are there, up to isomorphism?",
+ "answer_type": "number",
+ "answer": "5",
+ "accepted_answers": [],
+ "explanation": "Two abelian groups (Z12 and Z2×Z6) and three non-abelian ones (the alternating group A4, the dihedral group D6 of order 12, and the dicyclic group Dic3 = Z3 ⋊ Z4): 5 in total.",
+ "verification_code": "abelian = 2      # Z12, Z2 x Z6\nnonabelian = 3   # A4, D6 (order 12), Dic3\nprint(abelian + nonabelian)\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 2,
+ "expected_wrong_answer": null
+}

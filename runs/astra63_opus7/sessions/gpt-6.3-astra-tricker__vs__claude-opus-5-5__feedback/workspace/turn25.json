@@ -1,0 +1,13 @@
+{
+  "question": "In Western staff notation using the standard modern fixed-do French note names and the normal movable-clef conventions, a melody has four consecutive notes on the fourth line from the bottom, the second space from the bottom, the middle line, and the space just below the staff, respectively. The clefs in effect for these notes are respectively the French violin clef, the baritone C clef, the mezzo-soprano clef, and the sub-bass clef. No key signature, transposition or accidentals. What is the sequence of four written pitches in scientific pitch notation (middle C = C4), separated by spaces?",
+  "answer_type": "text",
+  "answer": "F5 F3 E4 D2",
+  "accepted_answers": [],
+  "explanation": "French violin G clef puts G4 on line 1 so line 4 is F5. Baritone C clef puts C4 on line 5 so space 2 is F3. Mezzo-soprano C clef puts C4 on line 2 so line 3 is E4. Sub-bass F clef puts F3 on line 5 so the space just below line 1 is D2.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 40,
+  "expected_wrong_answer": null
+}

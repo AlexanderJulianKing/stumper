@@ -1,0 +1,13 @@
+{
+  "question": "A Lojban morphology exercise assigns the following hypothetical rafsi and asks for the actual assembled lujvo, including all mandatory hyphens under The Complete Lojban Language. What are the resulting four words, in order, separated by spaces?\n1. bai + rul + pan + dja + tos + bak + zun + tsa + lab + fra\n2. tos + kas + tak + lam + bra\n3. ba'u + ran + tca + kaj + zel + ban + dza + sut + rai\n4. tos + mas + tag + bangu",
+  "answer_type": "text",
+  "answer": "bainrulpanydjatosybakyzunytsalabyfra toskastaklambra ba'unranytcakajyzelbanydzasutrai tosmastagbangu",
+  "accepted_answers": [],
+  "explanation": "The initial CVV and CV'V get n before r in the long words. In 1 put y in ndj, sb, kz, nts, bf because of a forbidden triple, mismatched voicing, mismatched voicing, a forbidden triple, and mismatched voicing respectively. In 3 ntc and ndz are forbidden triples and jz a forbidden pair. Word 2 ends with CCV, without a later y, hence no tosmabru hyphen. In 4 gb is not a permissible initial cluster and ng in bangu is not one either, so again the initial to cannot detach. Other joints are permitted.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 52,
+  "expected_wrong_answer": null
+}

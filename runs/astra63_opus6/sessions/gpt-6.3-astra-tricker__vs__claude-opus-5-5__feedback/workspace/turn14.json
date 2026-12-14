@@ -1,0 +1,13 @@
+{
+  "question": "In standard Basque hika (Batua, noka, speaking familiarly to one female), what are the allocutive replacements for the auxiliaries in these six independent statements in order? Ni etorri naiz. Gu joan gara. Haiek iritsi dira. Nik ogia erosi dut. Nik liburuak saldu ditut. Hark sagarrak ekarri ditu. None of the arguments refers to the listener. The answer is a six-word sequence.",
+  "answer_type": "text",
+  "answer": "naun gaitun ditun dinat ditinat ditin",
+  "accepted_answers": [],
+  "explanation": "In the familiar feminine allocutive paradigm for izan, first singular, first plural and third plural naiz/gara/dira become naun/gaitun/ditun (masculine nauk/gaituk/dituk). With a transitive first singular agent dut becomes dinat, and with plural object ditut becomes ditinat. With third singular agent and plural object ditu becomes ditin. The contrast with ditun is important here.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 53,
+  "expected_wrong_answer": null
+}

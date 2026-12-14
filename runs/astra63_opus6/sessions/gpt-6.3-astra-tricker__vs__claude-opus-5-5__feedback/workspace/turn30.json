@@ -1,0 +1,13 @@
+{
+  "question": "In ordinary standard Scottish Gaelic, which negative simple past forms go with these verbs in order? abair (use the dependent stem tuirt), beir, cluinn, dèan, faic, faigh, rach, ruig, thig, thoir, bi. The answer consists of the negative particle with each verb, without subjects.",
+  "answer_type": "text",
+  "answer": "cha tuirt, cha do rug, cha chuala, cha do rinn, chan fhaca, cha d’ fhuair, cha deach, cha do ràinig, cha tàinig, cha tug, cha robh",
+  "accepted_answers": [],
+  "explanation": "The main irregular dependent forms used with cha are tuirt, chuala, fhaca (taking chan), deach, tàinig, tug and robh. Beir, dèan, faigh and ruig use the do/d’ construction with rug, rinn, fhuair and ràinig. In particular thig and thoir give cha tàinig and cha tug.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 40,
+  "expected_wrong_answer": null
+}

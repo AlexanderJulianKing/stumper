@@ -1,0 +1,18 @@
+{
+  "question": "In Tolkien’s The Hobbit, which dwarf specifically falls into the enchanted stream as the party is crossing it in Mirkwood, and which dwarf shoots the leaping hart at that incident, in that order?",
+  "answer_type": "text",
+  "answer": "Bombur and Thorin",
+  "accepted_answers": [
+    "Bombur, Thorin",
+    "Bombur Thorin",
+    "Bombur and Thorin Oakenshield",
+    "Bombur, Thorin Oakenshield"
+  ],
+  "explanation": "Bombur is last to cross and is knocked into the stream as the deer leaps. Thorin, the only one ready, shoots the hart. It is explicitly Thorin’s shot that strikes it, though the dwarves lose the chance to follow up.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 38,
+  "expected_wrong_answer": "Bombur and Kili"
+}

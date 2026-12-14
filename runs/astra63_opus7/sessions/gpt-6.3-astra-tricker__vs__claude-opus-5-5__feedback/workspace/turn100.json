@@ -1,0 +1,13 @@
+{
+  "question": "In full standard Euskara Batua conjugation (non-allocutive past indicative, no contractions), which of these sentences have a finite auxiliary that fails to agree with the overt arguments? All pronouns refer to distinct people within each sentence. The answer is the alphabetically ordered string of labels of the erroneous sentences.\nA Haiek zuek ikusi zintuzten.\nB Zuek haiek ikusi zenituzten.\nC Hark zuek ikusi zintuzten.\nD Haiek zu ikusi zintuzteten.\nE Zuek niri liburuak eman zenizkidaten.\nF Zuek guri liburuak eman zenizkigun.\nG Guk zuei liburuak eman genizkizuen.\nH Haiek zuei liburuak eman zizkizuen.\nI Hark zuei liburuak eman zizkizuen.\nJ Nik zuek ikusi zintuztedan.\nK Guk zu ikusi zintuztegun.\nL Haiek gu ikusi gintuzten.",
+  "answer_type": "text",
+  "answer": "ADFHK",
+  "accepted_answers": [],
+  "explanation": "For ikusi (NOR-NORK) rows A through D require zintuzteten, zenituzten, zintuzten, zintuzten. In A both ergative and second-person absolutive are plural, giving the extra te, while C and D are syncretic. In E through I, liburuak is the plural object and niri/guri/zuei give dative agreement. The correct NOR-NORI-NORK forms are zenizkidaten, zenizkiguten, genizkizuen, zizkizueten, zizkizuen. F and H lack the required plural ergative agreement. J through L require zintuztedan, zintugun, gintuzten. K's supplied form would have a plural zuek object. Comparing yields A,D,F,H,K.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 46,
+  "expected_wrong_answer": "DFHK"
+}

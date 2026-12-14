@@ -1,0 +1,15 @@
+{
+  "question": "What is the Standard Korean pronunciation of the single word 핥는다 (‘licks’), written in Hangul as in a Korean dictionary pronunciation field, ignoring vowel length?",
+  "answer_type": "word",
+  "answer": "할른다",
+  "accepted_answers": [
+    "[할른다]"
+  ],
+  "explanation": "The final cluster ㄾ simplifies to ㄹ before a consonant. The following ㄴ is lateralized after ㄹ. In fact 핥는[할른] is a standard example of this lateralization with ㄾ in the Korean standard pronunciation rules (표준 발음법 제20항). The following 다 remains 다.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 55,
+  "expected_wrong_answer": "한는다"
+}

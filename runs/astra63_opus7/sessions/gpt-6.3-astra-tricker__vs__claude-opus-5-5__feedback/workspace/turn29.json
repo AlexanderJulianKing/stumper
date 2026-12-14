@@ -1,0 +1,13 @@
+{
+  "question": "For the unweighted sample 2, 5, 9, 17, 25, 30, 55, 60, 78, 98, consider the five sample percentile definitions numbered 1 through 5 as in SAS 9.4 PROC UNIVARIATE (PCTLDEF). Let pᵢ be the 25th percentile under definition i. What is the value of p₁ + 2p₂ + 4p₃ + 8p₄ + 16p₅?",
+  "answer_type": "number",
+  "answer": "261",
+  "accepted_answers": [],
+  "explanation": "np=2.5. Definition 1 interpolates to 7. Definition 2 uses nearest even rank in a tie, rank 2, hence 5. Definition 3 uses the empirical CDF inverse, rank 3, hence 9. Definition 4 interpolates at (n+1)p=2.75, giving 8. Definition 5 averages only at integer np so it also gives 9. Thus the sum is 7+10+36+64+144=261.",
+  "verification_code": "a,b=5,9\nprint((a+b)//2+2*a+4*b+8*(a+3*(b-a)//4)+16*b)",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 50,
+  "expected_wrong_answer": "269"
+}

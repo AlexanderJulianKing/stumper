@@ -1,0 +1,13 @@
+{
+ "question": "Into how many regions do 6 great circles, no three of which pass through a common point, divide the surface of a sphere?",
+ "answer_type": "number",
+ "answer": "32",
+ "accepted_answers": [],
+ "explanation": "Each pair of great circles meets in exactly 2 antipodal points, so V = 2·C(6,2) = 30. Each circle is cut by the other 5 circles into 10 arcs, so E = 60. Euler's formula V − E + F = 2 gives F = 32 (in general, n(n−1) + 2).",
+ "verification_code": "n = 6\nprint(n * (n - 1) + 2)\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 1,
+ "expected_wrong_answer": null
+}

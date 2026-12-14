@@ -1,0 +1,16 @@
+{
+  "question": "In standard Finnish, what are the comparative forms of the adjectives hyvä, pitkä, lyhyt, lämmin, hapan, uusi, pieni, suuri, vanha, and kova, each inflected in the plural elative? Use the pitempi variant for pitkä and the comparative with stem happama- for hapan.",
+  "answer_type": "text",
+  "answer": "paremmista pitemmistä lyhyemmistä lämpimämmistä happamammista uudemmista pienemmistä suuremmista vanhemmista kovemmista",
+  "accepted_answers": [
+    "paremmista, pitemmistä, lyhyemmistä, lämpimämmistä, happamammista, uudemmista, pienemmistä, suuremmista, vanhemmista, kovemmista",
+    "paremmista; pitemmistä; lyhyemmistä; lämpimämmistä; happamammista; uudemmista; pienemmistä; suuremmista; vanhemmista; kovemmista"
+  ],
+  "explanation": "The comparatives are parempi, pitempi, lyhyempi, lämpimämpi, happamampi, uudempi, pienempi, suurempi, vanhempi, kovempi. In the elative plural -mpi yields -mmista or -mmistä with vowel harmony. The variant comparative pidempi likewise inflects pidemmistä.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 28,
+  "expected_wrong_answer": null
+}

@@ -1,0 +1,13 @@
+{
+  "question": "Which lines in this Klingon exercise have the correct standard prefix for the intended subject, object and mood? Use full textbook agreement, without colloquial omissions or indirect objects. The verb is legh ‘see’. The answer is the string of labels of all correct lines, in order.\nA. legh — they see it\nB. nIlegh — they see you (singular)\nC. lulegh — they see them\nD. lIlegh — she sees you (plural)\nE. tIlegh — all of you, see him!\nF. yIlegh — all of you, see it!\nG. pelegh — all of you, see them!\nH. lulegh — they see her\nI. bolegh — you (plural) see him\nJ. chelegh — you (plural) see me\nK. Dulegh — she sees you (singular)\nL. legh — he sees them",
+  "answer_type": "text",
+  "answer": "BDFHIKL",
+  "accepted_answers": [],
+  "explanation": "The standard prefixes required down the list are lu, nI, zero, lI, yI, yI, tI, lu, bo, tu, Du, zero. Third plural on third singular needs lu-, whereas third plural on third plural is zero. Plural addressees use yI- for imperatives with third singular objects and tI- with plural objects, reserving pe- for no object. Checking against the given forms leaves B D F H I K L.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 54,
+  "expected_wrong_answer": "BDEHIKL"
+}

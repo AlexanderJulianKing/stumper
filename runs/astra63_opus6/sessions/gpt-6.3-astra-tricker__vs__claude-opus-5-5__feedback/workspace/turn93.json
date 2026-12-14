@@ -1,0 +1,16 @@
+{
+  "question": "What are the standard Czech dative plurals, in order, of oko (human eye), oko (hole in a net), ucho (human ear), ucho (pot handle), ruka (person’s hand), noha (person’s leg), noha (table leg), koleno (person’s knee)? Use the usual literary dual-derived forms where they survive alongside regular plurals.",
+  "answer_type": "text",
+  "answer": "očím okům uším uchům rukám nohám nohám kolenům",
+  "accepted_answers": [
+    "očím, okům, uším, uchům, rukám, nohám, nohám, kolenům",
+    "očím; okům; uším; uchům; rukám; nohám; nohám; kolenům"
+  ],
+  "explanation": "Oko and ucho retain special body-part forms očím and uším against ordinary neuter okům and uchům. Ruka and noha have dative plurals rukám and nohám, also nohám for furniture, while koleno gives kolenům.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 31,
+  "expected_wrong_answer": null
+}

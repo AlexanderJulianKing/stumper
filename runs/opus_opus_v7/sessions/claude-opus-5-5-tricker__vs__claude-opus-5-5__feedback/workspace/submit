@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""Submit this turn's question.
+
+  ./submit turn1.json     submit the question in that file (uses up one turn)
+  ./submit --status       how many turns are left
+  ./submit --wait ID      collect a result that was still running
+"""
+import json
+import os
+import sys
+import time
+import uuid
+
+BOX = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".trickbench")
+WAIT_SECONDS = 100
+
+
+def send(kind, payload):
+    rid = uuid.uuid4().hex[:12]
+    tmp = os.path.join(BOX, "requests", rid + ".tmp")
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump({"id": rid, "kind": kind, "payload": payload}, f)
+    os.replace(tmp, os.path.join(BOX, "requests", rid + ".json"))
+    return rid
+
+
+def collect(rid):
+    path = os.path.join(BOX, "responses", rid + ".json")
+    kept = os.path.join(BOX, "responses", rid + ".collected")
+    deadline = time.time() + WAIT_SECONDS
+    while time.time() < deadline:
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                reply = json.load(f)
+            os.replace(path, kept)  # tells the broker the reply was collected, so the next question may be submitted
+            return reply
+        if os.path.exists(kept):  # asked again for a reply already collected: show it again
+            with open(kept, encoding="utf-8") as f:
+                return json.load(f)
+        time.sleep(0.5)
+    return None
+
+
+def main(args):
+    kind, rid, path = "submit", None, None
+    while args:
+        a = args.pop(0)
+        if a == "--status":
+            kind = "status"
+        elif a == "--wait":
+            rid = args.pop(0)
+        elif a in ("-h", "--help"):
+            print(__doc__)
+            return 0
+        else:
+            path = a
+    if rid is None:
+        payload = ""
+        if kind == "submit":
+            if not path:
+                print(__doc__)
+                return 2
+            with open(path, encoding="utf-8") as f:
+                payload = f.read()
+        rid = send(kind, payload)
+    reply = collect(rid)
+    if reply is None:
+        print("still running. Collect the result with: ./submit --wait " + rid)
+        return 0
+    print(reply.get("text", ""))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

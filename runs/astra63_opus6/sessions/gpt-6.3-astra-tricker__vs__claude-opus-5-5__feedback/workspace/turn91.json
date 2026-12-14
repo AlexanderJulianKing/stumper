@@ -1,0 +1,16 @@
+{
+  "question": "In Gothic what is the second-person plural present indicative active, in order, of bairan, qiman, giban, kiusan, slepan, nasjan, hausjan, salbon, haban, fullnan and waknan? Use Latin transliteration with þ and omit editorial vowel-length marks.",
+  "answer_type": "text",
+  "answer": "bairiþ qimiþ gibiþ kiusiþ slepiþ nasjiþ hauseiþ salboþ habaiþ fullniþ wakniþ",
+  "accepted_answers": [
+    "bairiþ, qimiþ, gibiþ, kiusiþ, slepiþ, nasjiþ, hauseiþ, salboþ, habaiþ, fullniþ, wakniþ",
+    "bairiþ; qimiþ; gibiþ; kiusiþ; slepiþ; nasjiþ; hauseiþ; salboþ; habaiþ; fullniþ; wakniþ"
+  ],
+  "explanation": "The strong verbs take -iþ. The short and long class I stems contrast nasjiþ with hauseiþ. Class II has -oþ, class III -aiþ. Class IV uses strong present endings, hence fullniþ and wakniþ, as in Braune §195.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 41,
+  "expected_wrong_answer": null
+}

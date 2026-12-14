@@ -1,0 +1,13 @@
+{
+  "question": "What are the Classical Sanskrit third-person singular parasmaipada imperfect forms of √dā ‘give’ (class 3), √dhā ‘put’ (3), √hu ‘sacrifice’ (3), √dviṣ ‘hate’ (2), √lih ‘lick’ (2), √duh ‘milk’ (2), √han ‘kill’ (2) and √as ‘be’ (2), in that order? The answer is the sequence of eight unaccented IAST words in isolation.",
+  "answer_type": "text",
+  "answer": "adadāt adadhāt ajuhot adveṭ aleṭ adhok ahan āsīt",
+  "accepted_answers": [],
+  "explanation": "The augmented strong reduplicated stems take -t, giving adadāt, adadhāt and ajuhot. Strong dveṣ-, leh-, doh- combine with the secondary third singular ending and reduce at word end to dveṭ, leṭ, dhok respectively (the last has aspiration thrown back on d). With augment these give adveṭ, aleṭ, adhok. Han gives ahan with loss of final t after n. The irregular imperfect of as is āsīt.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 55,
+  "expected_wrong_answer": null
+}

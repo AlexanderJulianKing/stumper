@@ -1,0 +1,16 @@
+{
+  "question": "What are the third-person singular present indicative active forms of these Faroese infinitives in standard spelling, in order? fara, koma, vera, gera, siga, síggja, fáa, taka, ganga, hava, eta, sova, standa, biðja, bera.",
+  "answer_type": "text",
+  "answer": "fer kemur er ger sigur sær fær tekur gongur hevur etur svevur stendur biður ber",
+  "accepted_answers": [
+    "fer, kemur, er, ger, sigur, sær, fær, tekur, gongur, hevur, etur, svevur, stendur, biður, ber",
+    "fer; kemur; er; ger; sigur; sær; fær; tekur; gongur; hevur; etur; svevur; stendur; biður; ber"
+  ],
+  "explanation": "The irregular presents include fer, er, ger, sigur, sær, fær, hevur and ber. The others take -ur with their present stems, giving kemur, tekur, gongur, etur, svevur, stendur and biður. These are the forms with hann as subject.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 43,
+  "expected_wrong_answer": null
+}

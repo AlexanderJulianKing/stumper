@@ -1,0 +1,13 @@
+{
+ "question": "How many abelian groups of order 1,800 are there, up to isomorphism?",
+ "answer_type": "number",
+ "answer": "12",
+ "accepted_answers": [],
+ "explanation": "1800 = 2^3 · 3^2 · 5^2. By the structure theorem, the number of abelian groups is the product of the partition numbers of the exponents: p(3)·p(2)·p(2) = 3·2·2 = 12.",
+ "verification_code": "def partitions(n, m=None):\n    if m is None: m = n\n    if n == 0: return 1\n    return sum(partitions(n - k, k) for k in range(1, min(n, m) + 1))\nn = 1800; f = {}; p = 2\nwhile n > 1:\n    while n % p == 0: f[p] = f.get(p, 0) + 1; n //= p\n    p += 1\nr = 1\nfor e in f.values(): r *= partitions(e)\nprint(r)\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 2,
+ "expected_wrong_answer": "8"
+}

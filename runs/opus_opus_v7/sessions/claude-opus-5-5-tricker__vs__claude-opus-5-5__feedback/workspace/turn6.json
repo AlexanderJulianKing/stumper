@@ -1,0 +1,16 @@
+{
+ "question": "In CPython 3.12, what is the value of the expression\n\nsum([0.1] * 10)\n\nGive it exactly as Python's repr() would display it.",
+ "answer_type": "text",
+ "answer": "1.0",
+ "accepted_answers": [
+  "1",
+  "1.00"
+ ],
+ "explanation": "Python 3.12 changed the built-in sum() for floats: the documentation of sum() says 'Changed in version 3.12: Summation of floats switched to an algorithm that gives higher accuracy and better commutativity on most builds', and What's New in Python 3.12 lists 'sum() now uses Neumaier summation' (gh-100425). In CPython 3.12's builtin_sum_impl, the start value 0 (int) is added to the first float normally (giving 0.1); then every further exact float x is added with Neumaier compensation: t = s + x; if |s| >= |x|: c += (s - t) + x else c += (x - t) + s; s = t; and at the end, if c is nonzero and finite, s += c.\nFor ten copies of 0.1 the naive left-to-right float sum is 0.9999999999999999 (that is what Python 3.11 and earlier print), but the compensated sum is exactly 1.0 (the compensation term recovers the lost low-order bits; it agrees with math.fsum([0.1]*10) == 1.0). So in CPython 3.12 the expression evaluates to 1.0. The verification code reproduces the 3.12 algorithm step by step.",
+ "verification_code": "xs = [0.1] * 10\ns = 0 + xs[0]   # int start value + first float (generic add)\nc = 0.0\nfor x in xs[1:]:\n    t = s + x\n    if abs(s) >= abs(x):\n        c += (s - t) + x\n    else:\n        c += (x - t) + s\n    s = t\nif c:\n    s += c\nprint(repr(s))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 45,
+ "expected_wrong_answer": "0.9999999999999999"
+}

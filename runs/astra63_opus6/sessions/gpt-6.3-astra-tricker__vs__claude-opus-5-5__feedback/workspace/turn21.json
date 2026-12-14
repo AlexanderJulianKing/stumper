@@ -1,0 +1,13 @@
+{
+  "question": "Using the traditional Welsh vigesimal numerals with the counted noun directly after the units (no o construction), what are the noun phrases for 17 years, 18 years, 19 years, 21 years and 22 years in order? Use blwyddyn ‘year’, full literary forms and words for the numbers.",
+  "answer_type": "text",
+  "answer": "dwy flynedd ar bymtheg, deunaw mlynedd, pedair blynedd ar bymtheg, un flwyddyn ar hugain, dwy flynedd ar hugain",
+  "accepted_answers": [],
+  "explanation": "Blwyddyn has special counted forms. Two years uses feminine dwy and soft-mutated flynedd, four uses pedair blynedd and one un flwyddyn. Seventeen and nineteen are two and four on fifteen, giving dwy flynedd ar bymtheg and pedair blynedd ar bymtheg. Eighteen takes the nasal form in deunaw mlynedd. For 21 and 22 add ar hugain to the one- and two-year phrases.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 55,
+  "expected_wrong_answer": null
+}

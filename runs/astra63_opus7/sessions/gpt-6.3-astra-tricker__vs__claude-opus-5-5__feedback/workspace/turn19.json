@@ -1,0 +1,19 @@
+{
+  "question": "In the novel Harry Potter and the Order of the Phoenix, when the six students split into two trios while fleeing the Death Eaters in the Department of Mysteries, who are the other two in Harry’s trio?",
+  "answer_type": "text",
+  "answer": "Hermione and Neville",
+  "accepted_answers": [
+    "Neville and Hermione",
+    "Hermione Granger and Neville Longbottom",
+    "Neville Longbottom and Hermione Granger",
+    "Hermione, Neville",
+    "Neville, Hermione"
+  ],
+  "explanation": "In the chase after the prophecy shelves are smashed, Harry is with Hermione and Neville. Hermione is hit by Dolohov's silent spell and Neville has to help Harry move her. Ron, Ginny and Luna have gone the other way and rejoin them afterwards.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 34,
+  "expected_wrong_answer": "Ron and Hermione"
+}

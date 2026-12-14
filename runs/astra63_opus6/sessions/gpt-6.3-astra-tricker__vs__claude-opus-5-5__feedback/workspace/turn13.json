@@ -1,0 +1,13 @@
+{
+  "question": "In standard Estonian, what are the singular genitive forms of the following eight nominatives in order? süda (heart), õde (sister), käsi (hand), vesi (water), uks (door), süsi (coal), vars (stem), kaas (lid). The answer is an eight-word sequence.",
+  "answer_type": "text",
+  "answer": "südame õe käe vee ukse söe varre kaane",
+  "accepted_answers": [],
+  "explanation": "The irregular genitive stems are süda : südame, õde : õe, käsi : käe, vesi : vee, uks : ukse, süsi : söe, vars : varre and kaas : kaane. In particular the coal noun has vowel change in söe and the lid has n rather than s in kaane.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 30,
+  "expected_wrong_answer": null
+}

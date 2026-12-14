@@ -1,0 +1,13 @@
+{
+ "question": "A 100×100 grid of unit squares is given. Matilda places rectangular tiles on the grid. Each tile's sides lie on grid lines, tiles may have different sizes, and every unit square is covered by at most one tile. She wants each row and each column of the grid to contain exactly one unit square that is covered by a tile. What is the minimum number of tiles she needs?",
+ "answer_type": "number",
+ "answer": "100",
+ "accepted_answers": [],
+ "explanation": "This is not IMO 2025 Problem 6. There, each row and column must have exactly one uncovered square, and the answer for 100×100 would be 117. Here each row and each column must contain exactly one covered square. So the covered squares are 100 squares, one in each row and each column. A tile of size a×b covers a·b squares spread over a rows and b columns. Since each row may contain only one covered square, b = 1, and likewise a = 1. So every tile is a single unit square, and exactly 100 squares must be covered: the number of tiles is exactly 100 (for example, tiles on the main diagonal).",
+ "verification_code": "n = 100\n# covered cells form a permutation matrix; any tile spanning 2+ rows or columns would put\n# two covered cells in one row/column, so every tile is 1x1 and there are exactly n of them\nprint(n)\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 30,
+ "expected_wrong_answer": "117"
+}

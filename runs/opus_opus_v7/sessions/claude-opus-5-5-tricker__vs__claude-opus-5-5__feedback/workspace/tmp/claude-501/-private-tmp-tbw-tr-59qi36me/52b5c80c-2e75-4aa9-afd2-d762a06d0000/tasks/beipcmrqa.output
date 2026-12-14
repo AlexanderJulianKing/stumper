@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/private/tmp/tbw/tr_59qi36me/dd/gen.py", line 31, in <module>
+    out = subprocess.run(args, capture_output=True, text=True, timeout=120)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/subprocess.py", line 507, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/subprocess.py", line 1134, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/subprocess.py", line 1982, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/subprocess.py", line 1178, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['./dd', 'AJT632.A2.K9.J63', 'Q5.74.Q8753.9752', '7.KQJ96.AT6.AKQ8', 'K984.T853.J42.T4', '3', 'N']' timed out after 120 seconds
+
+[exited with code 1]

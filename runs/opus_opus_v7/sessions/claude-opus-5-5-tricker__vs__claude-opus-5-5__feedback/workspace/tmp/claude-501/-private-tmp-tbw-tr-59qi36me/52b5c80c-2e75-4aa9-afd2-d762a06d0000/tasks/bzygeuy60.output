@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/private/tmp/tbw/tr_59qi36me/tools/tsumegen3.py", line 29, in <module>
+    try: fill_defender_hand(pos)
+  File "tools/tsume2.py", line 13, in fill_defender_hand
+    if any(n < 0 for n in cnt.values()): raise ValueError
+ValueError
+
+[exited with code 1]

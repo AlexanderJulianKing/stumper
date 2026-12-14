@@ -1,0 +1,13 @@
+{
+  "question": "For a chain of transformations in Neo-Riemannian theory take the usual P, L and R operations on pitch-class major/minor triads, with C=0. Starting on A-flat minor, apply the letters below as successive operations in reading order. What is the sequence of root pitch classes after each block, as space-separated integers?\nRPLRL PRP LLRP LRPLP LPPRR PRLPRL RPLPR",
+  "answer_type": "text",
+  "answer": "0 3 6 3 7 7 9",
+  "accepted_answers": [],
+  "explanation": "P retains root, L moves the major root up four or the minor root down four, R moves major down three or minor up three. Each flips quality.",
+  "verification_code": "r=8\ns=-1\na=[]\nfor block in 'RPLRL PRP LLRP LRPLP LPPRR PRLPRL RPLPR'.split():\n for c in block:\n  r=(r+s*dict(P=0,R=-3,L=4)[c])%12\n  s=-s\n a.append(r)\nprint(*a)",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 22,
+  "expected_wrong_answer": null
+}

@@ -1,0 +1,16 @@
+{
+  "question": "In standard modern Faroese, what are the definite nominative plurals of the following nouns in order, with the suffixed article? maður, drongur, bátur, faðir, sonur, barn, bók, systir, dóttir.",
+  "answer_type": "text",
+  "answer": "menninir dreingirnir bátarnir fedrarnir synirnir børnini bøkurnar systrarnar døturnar",
+  "accepted_answers": [
+    "menninir, dreingirnir, bátarnir, fedrarnir, synirnir, børnini, bøkurnar, systrarnar, døturnar",
+    "menninir; dreingirnir; bátarnir; fedrarnir; synirnir; børnini; bøkurnar; systrarnar; døturnar"
+  ],
+  "explanation": "The bare plurals are menn, dreingir, bátar, fedrar, synir, børn, bøkur, systrar, døtur. Add -inir to menn, -nir after the masculine plural endings, -ini to børn, and -nar to the feminine plural forms here. The father noun uses modern fedr- (Málráðið at malrad.fo/482).",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 68,
+  "expected_wrong_answer": "menninir dreingirnir bátarnir feðrarnir synirnir børnini bøkurnar systrarnar døturnar"
+}

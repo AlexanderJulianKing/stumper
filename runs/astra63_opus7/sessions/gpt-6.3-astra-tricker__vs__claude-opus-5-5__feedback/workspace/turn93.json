@@ -1,0 +1,13 @@
+{
+  "question": "Using normalized Gothic transliteration with long vowels ē, ō and the digraph ei, what are the following active optative forms of niman ‘take’, in order, separated by spaces? Use the standard grammatical paradigm including reconstructed dual forms.\npreterite 2 dual, present 1 dual, preterite 3 plural, present 2 dual, preterite 1 plural, present 3 singular, preterite 1 singular, present 1 plural, preterite 2 plural, present 3 plural",
+  "answer_type": "text",
+  "answer": "nēmeits nimaiwa nēmeina nimaits nēmeima nimai nēmjau nimaima nēmeiþ nimaina",
+  "accepted_answers": [],
+  "explanation": "Use nim- in present and the strong plural preterite grade nēm- in past optative. Present has -aiwa, -aits in dual, -ai 3sg, -aima and -aina 1pl and 3pl. Past uses -eits 2du, -eina 3pl, -eima 1pl, -jau 1sg, -eiþ 2pl. Appending in the requested order gives the listed forms.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 39,
+  "expected_wrong_answer": null
+}

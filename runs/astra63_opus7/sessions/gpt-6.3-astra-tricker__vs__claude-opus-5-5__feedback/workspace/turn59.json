@@ -1,0 +1,15 @@
+{
+  "question": "What word solves this British cryptic clue?\nFormer partner, English politician, left Arkansas for model (8)",
+  "answer_type": "word",
+  "answer": "exemplar",
+  "accepted_answers": [
+    "EXEMPLAR"
+  ],
+  "explanation": "The definition is model. EX (former partner) + E (English) + MP (politician) + L (left) + AR (Arkansas) gives exemplar.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 26,
+  "expected_wrong_answer": null
+}

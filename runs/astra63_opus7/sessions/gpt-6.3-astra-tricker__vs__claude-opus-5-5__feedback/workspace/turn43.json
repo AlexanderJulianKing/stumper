@@ -1,0 +1,13 @@
+{
+  "question": "In the Lojban morphology of The Complete Lojban Language, consider forming lujvo from the following hypothetical rafsi sequences. Assume the indicated forms are available, regardless of meaning. Which single hyphen letter (y, r or n), if any, must go at each plus sign? The answer is the sequence in order, using 0 for no hyphen and omitting spaces.\n1. bai+kla\n2. bai+klama\n3. ba'u+ro'i\n4. ban+tsa\n5. tav+pra\n6. tos+mabru\n7. bal+zda\n8. bai+rau\n9. ban+dja\n10. melbi reduced to its four-letter rafsi melb, then melb+rai",
+  "answer_type": "text",
+  "answer": "0rnyyy0nyy",
+  "accepted_answers": [],
+  "explanation": "Initial CVV or CV'V requires r (n before r), except in exactly a two-part compound ending in CCV. Thus 1,2,3,8 give 0,r,n,n respectively. In 4 and 9, nts and ndj are prohibited triples. In 5, vp is an illegal voiced-unvoiced pair. In 6, tos+mabru would break as to smabru under the tosmabru test (sm and br are permissible initials). Hence 4,5,6,9 take y. In 7, lz is a permissible medial pair and no hyphen is needed. Four-letter rafsi always require y in 10.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 61,
+  "expected_wrong_answer": "0rnyyy0n0y"
+}

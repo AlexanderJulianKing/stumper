@@ -1,0 +1,16 @@
+{
+  "question": "In the standard reconstructed classroom paradigm of Gothic niman ‘take’, what is the first-person dual preterite optative active? Use Latin transliteration with long e written ē, and Gothic ei written ei.",
+  "answer_type": "word",
+  "answer": "nēmeiwa",
+  "accepted_answers": [
+    "nemeiwa",
+    "nêmeiwa"
+  ],
+  "explanation": "Niman is class IV strong, with the plural preterite stem nēm- in the preterite optative (compare nēmun). The first-person dual preterite optative ending is -eiwa, distinct from indicative -u and present optative -aiwa. Thus nēmeiwa.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 50,
+  "expected_wrong_answer": "nēmeima"
+}

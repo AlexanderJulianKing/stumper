@@ -1,0 +1,83 @@
+{
+  "started": "2026-12-12T06:43:46",
+  "updated": "2026-12-12T06:43:46",
+  "config": {
+    "agents": {
+      "gpt-6.3-astra-tricker": {
+        "id": "gpt-6.3-astra-tricker",
+        "lab": "openai",
+        "harness": "codex",
+        "model": "gpt-6.3-astra",
+        "effort": "xhigh",
+        "provider": null,
+        "routing": null
+      },
+      "claude-opus-5-5": {
+        "id": "claude-opus-5-5",
+        "lab": "anthropic",
+        "harness": "claude_code",
+        "model": "claude-opus-5-5",
+        "effort": "xhigh",
+        "provider": null,
+        "routing": null
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "lab": "openai",
+        "harness": "codex",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "provider": null,
+        "routing": null
+      },
+      "claude-fable-5-2": {
+        "id": "claude-fable-5-2",
+        "lab": "anthropic",
+        "harness": "claude_code",
+        "model": "claude-fable-5-2",
+        "effort": "medium",
+        "provider": null,
+        "routing": null
+      }
+    },
+    "matches": [
+      {
+        "tricker": "gpt-6.3-astra-tricker",
+        "target": "claude-opus-5-5"
+      }
+    ],
+    "jurors": [
+      "gpt-6.2-sol",
+      "claude-fable-5-2"
+    ],
+    "turns": 100,
+    "stop_at_hits": null,
+    "field_cap": 5,
+    "max_launches": 8,
+    "relaunch_pause_seconds": 60,
+    "conditions": [
+      "feedback"
+    ],
+    "attempts_per_turn": 2,
+    "miss_threshold": 2,
+    "jury_pass_rule": "majority",
+    "judging": "v07",
+    "spend_cap_usd": 5.0,
+    "confirm_misses": true,
+    "key_check": true,
+    "key_check_timeout_minutes": 30,
+    "key_solve_unseen": false,
+    "jury_feedback": "reasons",
+    "tricker_timeout_minutes": 2880,
+    "run_timeout_minutes": 10,
+    "judge_timeout_minutes": 30,
+    "judge_web": true,
+    "concurrency": 2,
+    "retry_pause_seconds": 20,
+    "session_concurrency": 1,
+    "prices": {},
+    "secrets": {},
+    "rules_version": "TrickBench question rules (v0.10) [34b08498]"
+  },
+  "warnings": []
+}

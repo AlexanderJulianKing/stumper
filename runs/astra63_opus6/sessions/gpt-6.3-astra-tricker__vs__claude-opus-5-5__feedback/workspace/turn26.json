@@ -1,0 +1,16 @@
+{
+  "question": "In standard Batua noka speech to a woman outside the events, what are the allocutive finite forms, in order, for these six independent past-tense statements? Nik haiek ikusi nituen. Hark haiek ikusi zituen. Guk haiek ikusi genituen. Haiek etorri ziren. Hura etorri zen. Ni joan nintzen.",
+  "answer_type": "text",
+  "answer": "nitinan zitinan genitinan zitunan zunan nindunan",
+  "accepted_answers": [
+    "nitinan, zitinan, genitinan, zitunan, zunan, nindunan",
+    "nitinan; zitinan; genitinan; zitunan; zunan; nindunan"
+  ],
+  "explanation": "In the feminine allocutive past the transitive third plural object forms nituen, zituen and genituen have the series -itinan with the corresponding n-, z- and gen- beginnings. For izan, the third plural has zitunan, distinct from zitinan, the third singular zunan and the first singular nindunan. The hearer is only indexed allocutively.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 62,
+  "expected_wrong_answer": null
+}

@@ -1,0 +1,13 @@
+{
+  "question": "In Magic: The Gathering, I control a basic Forest, two nontoken Grizzly Bears and a nontoken Ashaya, Soul of the Wild with two +1/+1 counters on it. My opponent casts Blood Moon. After it resolves and state-based actions have been checked, I activate the mana ability of every untapped permanent I control that has one, once each. All my permanents started untapped and I've controlled them since my last turn began. How much red mana do I produce? No other relevant objects or effects are present.",
+  "answer_type": "number",
+  "answer": "3",
+  "accepted_answers": [],
+  "explanation": "Ashaya makes all three nontoken creatures I control Forest lands in layer 4. Blood Moon depends on this effect since it changes which permanents it applies to, and so it applies afterwards, making those three nonbasic lands Mountains. They lose their printed abilities, including Ashaya's characteristic-defining ability for power and toughness. The two counters keep it alive as a 2/2, and its already-applied type effect continues to work. All three creatures can tap for red, while the basic Forest taps for green.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 31,
+  "expected_wrong_answer": "0"
+}

@@ -1,0 +1,435 @@
+{
+  "sorted_by": "gpt-6.2-sol",
+  "families": [
+    {
+      "name": "Finding a forced checkmate move",
+      "turns": [
+        1,
+        15,
+        20
+      ]
+    },
+    {
+      "name": "Weekday calculations under century leap-year rules",
+      "turns": [
+        2,
+        82
+      ]
+    },
+    {
+      "name": "Counting stereoisomers with molecular symmetry",
+      "turns": [
+        3,
+        71
+      ]
+    },
+    {
+      "name": "Counting legal moves in chess variants",
+      "turns": [
+        4,
+        30,
+        68
+      ]
+    },
+    {
+      "name": "Riichi mahjong hand scoring",
+      "turns": [
+        5
+      ]
+    },
+    {
+      "name": "CPython floating-point summation",
+      "turns": [
+        6
+      ]
+    },
+    {
+      "name": "Counting regions cut by intersecting boundaries",
+      "turns": [
+        7,
+        80,
+        94
+      ]
+    },
+    {
+      "name": "Minimum poker raises after short all-ins",
+      "turns": [
+        8
+      ]
+    },
+    {
+      "name": "Tracking sand through an hourglass reversal",
+      "turns": [
+        9
+      ]
+    },
+    {
+      "name": "Ordinal exponentiation and Cantor normal form",
+      "turns": [
+        10
+      ]
+    },
+    {
+      "name": "Magic continuous effect layers and dependencies",
+      "turns": [
+        11
+      ]
+    },
+    {
+      "name": "Baseball fourth-out appeals and run scoring",
+      "turns": [
+        12
+      ]
+    },
+    {
+      "name": "Counterfeit coin identification by balance",
+      "turns": [
+        13
+      ]
+    },
+    {
+      "name": "Scoring contracts in trick-taking games",
+      "turns": [
+        14,
+        39,
+        70
+      ]
+    },
+    {
+      "name": "Assigning CIP descriptors from SMILES",
+      "turns": [
+        16
+      ]
+    },
+    {
+      "name": "MySQL collation and string comparison",
+      "turns": [
+        17
+      ]
+    },
+    {
+      "name": "Inferring rectangle transformations from marker counts",
+      "turns": [
+        18
+      ]
+    },
+    {
+      "name": "Magic combat damage and triggered abilities",
+      "turns": [
+        19
+      ]
+    },
+    {
+      "name": "Double-dummy bridge trick counting",
+      "turns": [
+        21,
+        36
+      ]
+    },
+    {
+      "name": "Adjusting oversubscribed Islamic inheritance shares",
+      "turns": [
+        22
+      ]
+    },
+    {
+      "name": "Haskell numeric evaluation and rounding",
+      "turns": [
+        23,
+        47
+      ]
+    },
+    {
+      "name": "Historical facts at specified dates",
+      "turns": [
+        24
+      ]
+    },
+    {
+      "name": "Time-averaged distances between planets",
+      "turns": [
+        25
+      ]
+    },
+    {
+      "name": "Retrograde chess last-move deduction",
+      "turns": [
+        26
+      ]
+    },
+    {
+      "name": "Hebrew-to-Gregorian calendar conversion",
+      "turns": [
+        27
+      ]
+    },
+    {
+      "name": "Cryptic crossword wordplay",
+      "turns": [
+        28
+      ]
+    },
+    {
+      "name": "Orienting faces from a folded cube net",
+      "turns": [
+        29
+      ]
+    },
+    {
+      "name": "Belief from visible contents and misleading labels",
+      "turns": [
+        31
+      ]
+    },
+    {
+      "name": "Simulating a deterministic shedding card game",
+      "turns": [
+        32
+      ]
+    },
+    {
+      "name": "C preprocessor expansion and rescanning",
+      "turns": [
+        33
+      ]
+    },
+    {
+      "name": "J rank and array reduction",
+      "turns": [
+        34
+      ]
+    },
+    {
+      "name": "Python integer string parsing and limits",
+      "turns": [
+        35
+      ]
+    },
+    {
+      "name": "Floating-point tolerance in floor and equality",
+      "turns": [
+        37,
+        50
+      ]
+    },
+    {
+      "name": "Python structural pattern matching",
+      "turns": [
+        38
+      ]
+    },
+    {
+      "name": "Ruby collection and object semantics",
+      "turns": [
+        40
+      ]
+    },
+    {
+      "name": "Haskell character and string escaping",
+      "turns": [
+        41
+      ]
+    },
+    {
+      "name": "Go life and death without ko",
+      "turns": [
+        42
+      ]
+    },
+    {
+      "name": "Minimum rectangle tiling with row-column constraints",
+      "turns": [
+        43,
+        48
+      ]
+    },
+    {
+      "name": "Counting Hamiltonian paths and cycles",
+      "turns": [
+        44,
+        45,
+        51,
+        63,
+        84
+      ]
+    },
+    {
+      "name": "Excel operator precedence and associativity",
+      "turns": [
+        46
+      ]
+    },
+    {
+      "name": "Go territory under Japanese scoring",
+      "turns": [
+        49
+      ]
+    },
+    {
+      "name": "Inferring matching-endpoint fills with gaps",
+      "turns": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ]
+    },
+    {
+      "name": "Rust temporary lifetimes and drop order",
+      "turns": [
+        62
+      ]
+    },
+    {
+      "name": "Integer division and signed remainder semantics",
+      "turns": [
+        64,
+        66
+      ]
+    },
+    {
+      "name": "Prolog backtracking, cut, and dynamic clauses",
+      "turns": [
+        65
+      ]
+    },
+    {
+      "name": "Rotations of a coin rolling around coins",
+      "turns": [
+        67
+      ]
+    },
+    {
+      "name": "Golf stroke and penalty counting",
+      "turns": [
+        69
+      ]
+    },
+    {
+      "name": "Tracking stickers through Rubik's Cube moves",
+      "turns": [
+        72
+      ]
+    },
+    {
+      "name": "Spelling an Italian augmented sixth chord",
+      "turns": [
+        73
+      ]
+    },
+    {
+      "name": "Coin-toss pattern overlap and first occurrence",
+      "turns": [
+        74,
+        81
+      ]
+    },
+    {
+      "name": "Torus knot crossing numbers",
+      "turns": [
+        75
+      ]
+    },
+    {
+      "name": "Counting subgroups of a finite group",
+      "turns": [
+        76
+      ]
+    },
+    {
+      "name": "Counting finite groups up to isomorphism",
+      "turns": [
+        77,
+        98
+      ]
+    },
+    {
+      "name": "Factorial trailing zeros in a composite base",
+      "turns": [
+        78
+      ]
+    },
+    {
+      "name": "Counting lattice points inside a circle",
+      "turns": [
+        79
+      ]
+    },
+    {
+      "name": "Counting perfect matchings and domino tilings",
+      "turns": [
+        83,
+        90
+      ]
+    },
+    {
+      "name": "Smallest integer with a prescribed divisor count",
+      "turns": [
+        85,
+        97
+      ]
+    },
+    {
+      "name": "Counting axis-aligned rectangles and squares on grids",
+      "turns": [
+        86,
+        99
+      ]
+    },
+    {
+      "name": "Counting decimal digits of a power",
+      "turns": [
+        87
+      ]
+    },
+    {
+      "name": "Counting unlabelled trees",
+      "turns": [
+        88
+      ]
+    },
+    {
+      "name": "Finding the smallest base-two Fermat pseudoprime",
+      "turns": [
+        89
+      ]
+    },
+    {
+      "name": "Enumerating primes for sums and prime pairs",
+      "turns": [
+        91,
+        95
+      ]
+    },
+    {
+      "name": "Counting connected labelled graphs",
+      "turns": [
+        92
+      ]
+    },
+    {
+      "name": "Counting integer partitions",
+      "turns": [
+        93
+      ]
+    },
+    {
+      "name": "Counting derangements",
+      "turns": [
+        96
+      ]
+    },
+    {
+      "name": "Counting hypercube edges",
+      "turns": [
+        100
+      ]
+    }
+  ]
+}

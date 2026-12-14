@@ -1,0 +1,16 @@
+{
+  "question": "In Danish, what are the ordinals for 53, 62, 74, 87 and 99 in order? Use the traditional full forms with -sindstyvende, in standard Danish orthography.",
+  "answer_type": "text",
+  "answer": "treoghalvtredsindstyvende toogtresindstyvende fireoghalvfjerdsindstyvende syvogfirsindstyvende nioghalvfemsindstyvende",
+  "accepted_answers": [
+    "treoghalvtredsindstyvende, toogtresindstyvende, fireoghalvfjerdsindstyvende, syvogfirsindstyvende, nioghalvfemsindstyvende",
+    "treoghalvtredsindstyvende; toogtresindstyvende; fireoghalvfjerdsindstyvende; syvogfirsindstyvende; nioghalvfemsindstyvende"
+  ],
+  "explanation": "Danish puts the unit first with og. The long ordinal tens are halvtredsindstyvende, tresindstyvende, halvfjerdsindstyvende, firsindstyvende and halvfemsindstyvende. The prefixes are treog-, toog-, fireog-, syvog- and niog- respectively.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 37,
+  "expected_wrong_answer": null
+}

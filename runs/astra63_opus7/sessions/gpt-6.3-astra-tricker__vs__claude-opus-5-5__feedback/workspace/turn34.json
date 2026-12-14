@@ -1,0 +1,13 @@
+{
+  "question": "In Magic: The Gathering under the 2023 rules, a single player controls the following permanents and no others, Elesh Norn, Mother of Machines, Panharmonicon, Yarok, the Desecrated, Teysa Karlov, a Blood Artist and a Grizzly Bears. Her opponent controls just basic lands. The player has enough floating mana and casts a second Elesh Norn, Mother of Machines. It resolves, and for the legend rule she puts the older Elesh Norn in the graveyard. Nothing else happens except applying the rules, including putting triggered abilities on the stack. How many Blood Artist ability instances are put on the stack?",
+  "answer_type": "number",
+  "answer": "2",
+  "accepted_answers": [],
+  "explanation": "The ability triggers on a death, not an entry. The only creature dying is one Elesh Norn. It dies as a state-based action, after entry. Only Teysa adds one death trigger, so there are two.",
+  "verification_code": "print(1+1)",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 20,
+  "expected_wrong_answer": "4"
+}

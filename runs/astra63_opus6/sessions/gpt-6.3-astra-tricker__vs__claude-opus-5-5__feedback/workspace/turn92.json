@@ -1,0 +1,16 @@
+{
+  "question": "In standard written Icelandic, what are the second-person singular preterite indicative active forms of bíta, kjósa, binda, finna, verða, gefa, fara, halda, taka, ganga, vera and hafa, in order? Use forms immediately after a separately stated þú, without enclitic pronouns.",
+  "answer_type": "text",
+  "answer": "beist kaust bast fannst varðst gafst fórst hélst tókst gekkst varst hafðir",
+  "accepted_answers": [
+    "beist, kaust, bast, fannst, varðst, gafst, fórst, hélst, tókst, gekkst, varst, hafðir",
+    "beist; kaust; bast; fannst; varðst; gafst; fórst; hélst; tókst; gekkst; varst; hafðir"
+  ],
+  "explanation": "The strong singular preterite stems beit, kaus, batt, fann, varð, gaf, fór, hélt, tók, gekk and irregular var combine with the second singular marking to give beist, kaust, bast, fannst, varðst, gafst, fórst, hélst, tókst, gekkst, varst. The weak past of hafa gives hafðir.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 36,
+  "expected_wrong_answer": null
+}

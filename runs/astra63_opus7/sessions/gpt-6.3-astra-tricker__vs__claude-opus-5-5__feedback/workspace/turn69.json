@@ -1,0 +1,13 @@
+{
+  "question": "Under Harte-style popular music chord notation using root-relative degrees for the bass (as in the original Harte et al. chord syntax), what absolute bass pitch classes in C=0 numbering are indicated by these chord labels in order? The answer is a space-separated list of integers.\nG#:min7/b3  Bb:7/3  D#:dim7/bb7  Ab:maj7/7  E#:min/5  Cb:9/b7  F##:aug/#5",
+  "answer_type": "text",
+  "answer": "11 2 0 7 0 9 3",
+  "accepted_answers": [],
+  "explanation": "Scale degrees are relative to the root’s major scale, not the chord quality. Use roots 8,10,3,8,5,11,7 and offsets 3,4,9,11,7,10,8 mod twelve.",
+  "verification_code": "print(*[(x+y)%12 for x,y in zip([8,10,3,8,5,11,7],[3,4,9,11,7,10,8])])",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 26,
+  "expected_wrong_answer": null
+}

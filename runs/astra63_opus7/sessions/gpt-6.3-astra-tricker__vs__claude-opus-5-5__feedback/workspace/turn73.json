@@ -1,0 +1,13 @@
+{
+  "question": "In standard tlhIngan Hol as in The Klingon Dictionary, what verb prefixes fill these slots in order? Each arrow indicates subject acting on direct object, in ordinary affirmative statements except the two specified imperatives. Use bare prefixes separated by spaces.\nwe→you(pl), you(pl)→us, I→you(pl), they→you(sg), he→you(pl), you(sg)→us, they→him, you(pl)→me, we→you(sg), imperative you(pl)→him, imperative you(sg)→me, they→us, I→you(sg), you(pl)→them",
+  "answer_type": "text",
+  "answer": "re che Sa nI lI ju lu tu pI yI HI nu qa bo",
+  "accepted_answers": [],
+  "explanation": "The ordinary prefix table gives re/che/Sa for the first three. Third plural acting on second singular takes nI, third singular acting on second plural takes lI. Then ju, lu, tu, pI. The imperative table has yI for singular third-person object even with plural addressee, HI for first singular object. Finally nu, qa, bo.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 45,
+  "expected_wrong_answer": null
+}

@@ -1,0 +1,13 @@
+{
+ "question": "This Rust program is compiled with edition 2021 (it compiles, with only warnings). What line does it print?\n\n```rust\nstruct D(&'static str);\n\nimpl Drop for D {\n    fn drop(&mut self) {\n        print!(\"{}\", self.0);\n    }\n}\n\nfn make(s: &'static str) -> D {\n    D(s)\n}\n\nfn tail() -> usize {\n    let _a = D(\"a\");\n    make(\"t\").0.len()\n}\n\nfn main() {\n    {\n        let x = D(\"x\");\n        let _ = make(\"u\");\n        let x = D(\"y\");\n        let mut z = D(\"z\");\n        z = D(\"w\");\n        let n = tail();\n        match make(\"m\").0 {\n            _ => print!(\"{}\", n),\n        }\n        let v = vec![D(\"1\"), D(\"2\")];\n        let _first = &v[0];\n        std::mem::drop(x);\n        print!(\"|\");\n    }\n    println!();\n}\n```",
+ "answer_type": "text",
+ "answer": "uzat1my|12wx",
+ "accepted_answers": [],
+ "explanation": "Step by step: `let _ = make(\"u\")` binds nothing, so the temporary is dropped at once: u. Shadowing with `let x = D(\"y\")` does not drop the first x. The assignment `z = D(\"w\")` drops the old value: z. In tail(), edition 2021 drops temporaries of a block's tail expression after the block's local variables, so _a is dropped before the temporary D(\"t\"): a then t. n = 1. A match scrutinee's temporary lives to the end of the match, so 1 is printed and then m. std::mem::drop(x) drops the shadowing x: y. Then '|' is printed. At the end of the inner block, locals drop in reverse declaration order. The Vec drops its elements front to back (1 then 2), then z, which now holds w, then the original x. The moved y is not dropped again. Output: uzat1my|12wx",
+ "verification_code": "events = []\nevents.append(\"u\")            # let _ = temp -> dropped immediately\nevents.append(\"z\")            # assignment drops old z\nevents += [\"a\", \"t\"]          # tail(): local _a dropped before tail-expression temporary (edition 2021)\nn = len(\"t\")\nevents.append(str(n)); events.append(\"m\")   # match arm prints n, then scrutinee temporary dropped\nevents.append(\"y\")            # mem::drop(x) on the shadowing binding\nevents.append(\"|\")\nevents += [\"1\", \"2\"]          # v dropped: elements front to back\nevents.append(\"w\")            # z (now \"w\")\nevents.append(\"x\")            # original x\nprint(\"\".join(events))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 15,
+ "expected_wrong_answer": "uzta1my|12wx"
+}

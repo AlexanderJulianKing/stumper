@@ -1,0 +1,13 @@
+{
+  "question": "In SLP1 (Sanskrit Library Phonetic Basic), what is the exact space-separated transliteration of this IAST sequence?\nśṛṅga ṣaṇḍha ghaṭṭa jñāna kṣauma dṛḍha bhaiṣajya ṛṝḷḹ aṃśuḥ chāyā pañcāṅga",
+  "answer_type": "text",
+  "answer": "SfNga zaRQa Gawwa jYAna kzOma dfQa BEzajya fFxX aMSuH CAyA paYcANga",
+  "accepted_answers": [],
+  "explanation": "SLP1 uses fFxX for the vocalic liquids, N and Y for velar and palatal nasals, wWqQR for retroflex stops/nasal, S z for ś ṣ, E O for ai au, and capitalizes the corresponding stop for aspiration. The program applies these correspondences and vowel length etc.",
+  "verification_code": "import re\ns='śṛṅga ṣaṇḍha ghaṭṭa jñāna kṣauma dṛḍha bhaiṣajya ṛṝḷḹ aṃśuḥ chāyā pañcāṅga'\nm=dict(zip('ai au ḍh gh bh ch ṛ ṝ ḷ ḹ ṅ ñ ṭ ṇ ś ṣ ā ṃ ḥ'.split(),'EOQGBCfFxXNYwRSzAMH'))\nprint(re.sub('|'.join(m),lambda x:m[x[0]],s))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 29,
+  "expected_wrong_answer": null
+}

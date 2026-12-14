@@ -1,0 +1,13 @@
+{
+  "question": "An exponential random variable X has mean one. Set Y = 20000.005 ln(1 + X²/259095904). What is the nearest integer to the moment generating function of Y evaluated at 1?",
+  "answer_type": "number",
+  "answer": "25",
+  "accepted_answers": [],
+  "explanation": "The expectation integrates exp(-x) (1+x²/c)^20000.005 over x≥0. Bound below by exponent 20000 and above by linear interpolation (99.5% exponent 20000, 0.5% exponent 20001) by convexity in the exponent. For integer m expand and use exponential moments (2j)! giving term ratios 2(m-j)(2j+1)/c starting at 1. High-range decimal arithmetic avoids underflow. Lower bound 24.99 and upper bound less than 25.49.",
+  "verification_code": "from decimal import Decimal as D\ndef v(n):\n a=s=D(1)\n for j in range(n):\n  a*=D(2*(n-j)*(2*j+1))/259095904\n  s+=a\n return s\nx=v(20000)\ny=x+(v(20001)-x)/200\nassert round(x)==round(y)\nprint(round(x))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 50,
+  "expected_wrong_answer": "1"
+}

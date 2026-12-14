@@ -1,0 +1,16 @@
+{
+  "question": "What are the Gothic third-person plural present indicative active forms of bairan, nasjan, sokjan, salbon, haban, fullnan, waknan and wiljan, in order? Use the traditional Latin transliteration with þ and without vowel-length marks.",
+  "answer_type": "text",
+  "answer": "bairand nasjand sokjand salbond haband fullnand waknand wileina",
+  "accepted_answers": [
+    "bairand, nasjand, sokjand, salbond, haband, fullnand, waknand, wileina",
+    "bairand; nasjand; sokjand; salbond; haband; fullnand; waknand; wileina"
+  ],
+  "explanation": "The third plural takes -and in bairand, nasjand and sokjand. Weak II has salbond, weak III has haband. Weak IV takes the strong present endings, thus fullnand and waknand (Braune, Gothic Grammar §195). The anomalous present of wiljan uses old optative forms and has third plural wileina.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 62,
+  "expected_wrong_answer": "bairand nasjand sokjand salbond haband fullnond waknond wileina"
+}

@@ -1,0 +1,16 @@
+{
+  "question": "For Gothic, what are the third-person singular present indicative active forms of these verbs, in order? bairan, niman, qiman, giban, lisan, slepan, sokjan, nasjan, salbon, haban, fullnan. Use conventional Latin transliteration with þ and no added length marks.",
+  "answer_type": "text",
+  "answer": "bairiþ nimiþ qimiþ gibiþ lisiþ slepiþ sokeiþ nasjiþ salboþ habaiþ fullniþ",
+  "accepted_answers": [
+    "bairiþ, nimiþ, qimiþ, gibiþ, lisiþ, slepiþ, sokeiþ, nasjiþ, salboþ, habaiþ, fullniþ",
+    "bairiþ; nimiþ; qimiþ; gibiþ; lisiþ; slepiþ; sokeiþ; nasjiþ; salboþ; habaiþ; fullniþ"
+  ],
+  "explanation": "Strong presents take -iþ in these verbs. Weak I long stem sokjan has -eiþ, short stem nasjan retains j before -iþ. Classes II, III and IV give salboþ, habaiþ and fullniþ, respectively.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 37,
+  "expected_wrong_answer": null
+}

@@ -1,0 +1,13 @@
+{
+  "question": "In Sanskrit grammar, what is the classical Pāṇinian form of the second person singular imperative (loṭ), parasmaipada, of the class 3 root √hu ‘sacrifice’ with no preverb, in unaccented IAST?",
+  "answer_type": "word",
+  "answer": "juhudhi",
+  "accepted_answers": [],
+  "explanation": "The reduplicated weak stem of this class 3 verb is juhu-. The second singular active imperative takes -dhi here, not the more usual -hi after a vowel. Pāṇini 6.4.101 (hujhalbhyo her dhiḥ) specifically includes hu. Thus juhu + dhi = juhudhi.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 60,
+  "expected_wrong_answer": "juhuhi"
+}

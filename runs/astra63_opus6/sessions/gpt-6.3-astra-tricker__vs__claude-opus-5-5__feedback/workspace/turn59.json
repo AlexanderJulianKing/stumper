@@ -1,0 +1,16 @@
+{
+  "question": "In standard literary Welsh, what are the forms of the preposition i ‘to’ with the seven personal pronouns in the order 1sg, 2sg, 3sg masculine, 3sg feminine, 1pl, 2pl, 3pl? Use the inflected preposition alone without a following pronoun and use the literary 1sg form ending in -mi.",
+  "answer_type": "text",
+  "answer": "imi iti iddo iddi inni ichwi iddynt",
+  "accepted_answers": [
+    "imi, iti, iddo, iddi, inni, ichwi, iddynt",
+    "imi; iti; iddo; iddi; inni; ichwi; iddynt"
+  ],
+  "explanation": "The literary paradigm is imi, iti, iddo, iddi, inni, ichwi, iddynt. The third persons use dd, with singular gender distinguished by -o and -i. The variant to me i mi is excluded by the stated form.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 25,
+  "expected_wrong_answer": null
+}

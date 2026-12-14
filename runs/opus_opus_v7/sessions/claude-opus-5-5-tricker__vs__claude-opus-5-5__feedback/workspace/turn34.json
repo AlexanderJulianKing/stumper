@@ -1,0 +1,13 @@
+{
+ "question": "In the J programming language (J 9.x, default settings), what is displayed when the following sentence is entered?\n\n    +/ -:@+/\"1 i.\"0 ] 1 2 3 4",
+ "answer_type": "number",
+ "answer": "1.625",
+ "accepted_answers": [],
+ "explanation": "Modifiers (adverbs and conjunctions) bind from the left, so -:@+/\"1 means ((-:@+)/)\"1. This is NOT halve-of-sum. The dyadic verb -:@+ is x f y = -: (x + y) = (x+y)/2, and / inserts it between the items of each row, right to left. i.\"0 ] 1 2 3 4 applies i. to each atom, giving 0, 0 1, 0 1 2 and 0 1 2 3. These results have different lengths, so they are assembled into a 4x4 table padded with fill 0: 0 0 0 0 / 0 1 0 0 / 0 1 2 0 / 0 1 2 3. Inserting f along each row: row 1 gives 0. Row 2: 0 f (1 f (0 f 0)) = 0 f (1 f 0) = 0 f 0.5 = 0.25. Row 3: 0 f (1 f (2 f 0)) = 0 f (1 f 1) = 0 f 1 = 0.5. Row 4: 0 f (1 f (2 f 3)) = 0 f (1 f 2.5) = 0 f 1.75 = 0.875. +/ of 0 0.25 0.5 0.875 is 1.625.",
+ "verification_code": "from fractions import Fraction\nrows = [list(range(n)) for n in (1, 2, 3, 4)]          # i.\"0 ] 1 2 3 4\nwidth = max(len(r) for r in rows)\ntable = [r + [0] * (width - len(r)) for r in rows]      # framing fill with 0\ndef f(x, y):                                            # dyadic -:@+  : halve of (x + y)\n    return Fraction(x + y, 2)\ndef insert(v):                                          # f/ : right-to-left insert\n    acc = Fraction(v[-1])\n    for x in reversed(v[:-1]):\n        acc = f(x, acc)\n    return acc\nres = sum(insert(r) for r in table)                     # +/ over the per-row results\nprint(float(res))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 40,
+ "expected_wrong_answer": "5"
+}

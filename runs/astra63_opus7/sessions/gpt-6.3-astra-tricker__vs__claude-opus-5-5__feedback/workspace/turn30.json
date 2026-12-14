@@ -1,0 +1,13 @@
+{
+  "question": "What is the nearest integer to the real integral from 0 to 1 of\n(1 - x) / (1 + 10^24 (100x² - 99x + 24)²)\ntimes 10^16?",
+  "answer_type": "number",
+  "answer": "2238",
+  "accepted_answers": [],
+  "explanation": "Set y=100x²-99x+24. The minimum is -201/400. For |y|<0.00001 both roots are in [0,1] and their 1-x weights sum to 1.01. Hence after substitution the numerator factor is 1.01/sqrt(201+400y). Its relative variation here is under 0.000011. Extending the resulting constant times Lorentzian to the full line gives 10^4*pi*1.01/sqrt(201). The tail error in that approximation is below 0.001. The original integral beyond |y|=0.00001 is bounded on 0.00001<|y|<0.1 by 1e-8*2*0.1/0.00001 =0.0002 via the same Jacobian, and on |y|>=0.1 by 1e-6, so rounding is safe.",
+  "verification_code": "import math\nprint(round(10000*math.pi*1.01/math.sqrt(201)))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 58,
+  "expected_wrong_answer": null
+}

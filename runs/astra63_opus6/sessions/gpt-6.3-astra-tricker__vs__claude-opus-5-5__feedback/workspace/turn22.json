@@ -1,0 +1,15 @@
+{
+  "question": "In standard Basque (Batua), I am speaking familiarly to a male friend who is not one of the people in my story. I say three independent sentences with the auxiliaries omitted. ‘Guk sarrerak erosi ____. Hark giltzak galdu ____. Nik ateak itxi ____.’ In the present perfect, with the appropriate masculine allocutive forms, what three words fill the gaps in order?",
+  "answer_type": "text",
+  "answer": "ditiagu ditik ditiat",
+  "accepted_answers": [
+    "ditiagu, ditik, ditiat"
+  ],
+  "explanation": "All the objects are third-person plural, so the ordinary *edun auxiliaries would be ditugu, ditu and ditut. The masculine allocutive (toka) in Batua uses the diti- series with first plural, third singular and first singular agents, yielding ditiagu, ditik and ditiat respectively. The z-initial dialectal forms do not supply the standard present here.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 77,
+  "expected_wrong_answer": "zitiagu zitik zitiat"
+}

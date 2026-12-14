@@ -1,0 +1,13 @@
+{
+  "question": "In standard Finnish, what are the comitative forms with the possessive suffix for ‘our’ of the nouns sydän, säe, hammas, ien and manner (continent), in that order, separated by spaces?",
+  "answer_type": "text",
+  "answer": "sydäminemme säkeinemme hampainemme ikeninemme mantereinemme",
+  "accepted_answers": [],
+  "explanation": "The strong plural stems are sydämi-, säkei-, hampai-, ikeni- and mantere+i- = manterei-. Append comitative -ne- and possessive -mme.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 61,
+  "expected_wrong_answer": null
+}

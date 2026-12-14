@@ -1,0 +1,13 @@
+{
+  "question": "In standard Euskara Batua use the non-allocutive nor-nori-nork past indicative auxiliary with a third-person plural absolutive object throughout. What is the space-separated sequence of forms for these ordered (ergative, dative) pairs?\n(zuek, niri), (haiek, zuei), (guk, zuri), (nik, zuei), (zuek, hari), (guk, haiei), (haiek, guri), (hark, zuei), (zuk, haiei)",
+  "answer_type": "text",
+  "answer": "zenizkidaten zizkizueten genizkizun nizkizuen zenizkioten genizkien zizkiguten zizkizuen zenizkien",
+  "accepted_answers": [],
+  "explanation": "Past prefixes zeni-, zi-, geni-, ni-, zeni-, geni-, zi-, zi-, zeni- are followed by plural-object -zki-. Dative elements here are da, zue, zu, zue, o, e, gu, zue, e. Add te for zuek or haiek as ergative, and final n everywhere. Concatenation gives exactly the list.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 43,
+  "expected_wrong_answer": null
+}

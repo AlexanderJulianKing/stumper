@@ -1,0 +1,13 @@
+{
+  "question": "In Classical Nahuatl use the stem tlazohtla ‘love’ with personal subject and specific personal object in the ordinary present indicative. What are the eight verb words, separated by spaces, in the following order? Use normalized spelling with z, qu, h for saltillo (including word-final), omitting vowel length and independent pronouns.\nYou (plural) love us. They love me. He loves you (plural). We love them. You (singular) love us. They love you (singular). I love you (singular). You (plural) love them.",
+  "answer_type": "text",
+  "answer": "antechtlazohtlah nechtlazohtlah amechtlazohtla tiquintlazohtlah titechtlazohtla mitztlazohtlah nimitztlazohtla anquintlazohtlah",
+  "accepted_answers": [],
+  "explanation": "Use the subject prefixes an-, zero, zero, ti-, ti-, zero, ni-, an- respectively. The definite object prefixes are tech-, nech-, amech-, quin-, tech-, mitz-, mitz-, quin- in that order. These go between the subject and tlazohtla. The plural subject takes final -h in the present (1, 2, 4, 6, 8).",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 57,
+  "expected_wrong_answer": null
+}

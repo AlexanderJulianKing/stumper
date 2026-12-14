@@ -1,0 +1,13 @@
+{
+  "question": "In standard modern Greek monotonic orthography, form a sequence of definite nominative plural noun phrases from the following singulars, retaining the same sense. What are the phrases, separated by commas? το γεγονός, το καθεστώς, το φως, το σύμπαν, το οξύ (chemical acid), το δόρυ, το ήπαρ, το ον, το προϊόν, το ενδιαφέρον",
+  "answer_type": "text",
+  "answer": "τα γεγονότα, τα καθεστώτα, τα φώτα, τα σύμπαντα, τα οξέα, τα δόρατα, τα ήπατα, τα όντα, τα προϊόντα, τα ενδιαφέροντα",
+  "accepted_answers": [],
+  "explanation": "All are neuters with plural article τα. The first two add -ότα and -ώτα to γεγον- and καθεστ-. Φως has φώτα. Σύμπαν, ον, προϊόν, ενδιαφέρον show -ντα with the indicated lexical stress. Οξύ takes the learned neuter plural οξέα. Δόρυ and ήπαρ show the oblique stems δόρατ- and ήπατ- before -α.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 24,
+  "expected_wrong_answer": null
+}

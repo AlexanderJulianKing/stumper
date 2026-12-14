@@ -1,0 +1,13 @@
+{
+  "question": "Using South Korea’s Revised Romanization of Korean under the 2000 rules (ordinary use, not the special academic transliteration), what is the sequence of forms for 묵호 (place name), 잡혀, 낳지, 집현전 (institution name), 굳히다, 학여울 (place name), 벚꽃 and 알약? Use initial capitals on the three names, no optional hyphens and spaces between items.",
+  "answer_type": "text",
+  "answer": "Mukho japyeo nachi Jiphyeonjeon guchida Hangnyeoul beotkkot allyak",
+  "accepted_answers": [],
+  "explanation": "Mukho and Jiphyeonjeon retain h in nouns. 잡혀 and 낳지 give aspirates p and ch. 굳히다 palatalizes to 구치다. 학여울 has n insertion and nasalization (항녀울). 벚꽃 has neutralized final t on each syllable with a written double k beginning the second. 알약 undergoes insertion then lateralization to 알략. These give the sequence shown.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 57,
+  "expected_wrong_answer": null
+}

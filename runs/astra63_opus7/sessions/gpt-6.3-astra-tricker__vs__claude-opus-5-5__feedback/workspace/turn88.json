@@ -1,0 +1,13 @@
+{
+  "question": "A group is being addressed throughout, so ‘you’ is always plural. Translate these four conditionals into standard Klingon as pairs of verb words. Use no explicit pronouns, the condition before the command, the verbs legh ‘see’, QaH ‘help’ and Qoy ‘hear’, and ordinary full prefix agreement. What are the four pairs in order, separated by commas?\n1. If we see them, help him!\n2. If they see him, help them!\n3. If you hear us, help me!\n4. If we see you, help us!",
+  "answer_type": "text",
+  "answer": "DIleghchugh yIQaH, luleghchugh tIQaH, cheQoychugh HIQaH, releghchugh ghoQaH",
+  "accepted_answers": [],
+  "explanation": "Suffix -chugh marks each if clause. With the stated objects the indicative prefixes are DI- (we to them), lu- (they to him), che- (you plural to us), re- (we to you plural). The imperative object prefixes are yI- (him), tI- (them), HI- (me), gho- (us). They all apply to the stated plural addressee. Concatenating with the given roots produces the listed pairs.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 69,
+  "expected_wrong_answer": null
+}

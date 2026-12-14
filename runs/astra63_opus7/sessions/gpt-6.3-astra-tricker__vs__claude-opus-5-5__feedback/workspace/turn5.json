@@ -1,0 +1,13 @@
+{
+  "question": "Which one-word finite auxiliary completes this sentence in standard Basque (Euskara Batua), in the ordinary non-allocutive past indicative? ‘Zuek guri liburu horiek ekarri ____.’ (‘You, plural, brought those books to us.’)",
+  "answer_type": "word",
+  "answer": "zenizkiguten",
+  "accepted_answers": [],
+  "explanation": "Use the past nor-nori-nork paradigm with plural absolute object haiek, dative guri and plural ergative zuek. The form for singular object is zeniguten. The plural object infix -zki- after zeni- gives zeni-zki-gu-te-n, zenizkiguten.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 55,
+  "expected_wrong_answer": "zenizkiguzuen"
+}

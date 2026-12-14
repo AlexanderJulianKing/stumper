@@ -1,0 +1,13 @@
+{
+ "question": "On what day of the week will 1 January 2100 fall (Gregorian calendar)?",
+ "answer_type": "word",
+ "answer": "Friday",
+ "accepted_answers": [],
+ "explanation": "1 January 2000 was a Saturday. The century 2000–2099 has 25 leap years (2000 was a leap year, 2100 is not, but 2100 has not started), so 36525 days elapse from 1 Jan 2000 to 1 Jan 2100. 36525 mod 7 = 6, and Saturday + 6 days = Friday.",
+ "verification_code": "import datetime\nprint(datetime.date(2100, 1, 1).strftime('%A'))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 2,
+ "expected_wrong_answer": "Saturday"
+}

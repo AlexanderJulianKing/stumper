@@ -1,0 +1,13 @@
+{
+  "question": "A standard Lojban learner is sorting the following attitudinals according to their positive-pole meanings in the CLL system. Which proposed matches are wrong? The answer is the string of all incorrect labels in alphabetical order.\nA .i'a — approval\nB .i'e — acceptance\nC .i'i — togetherness\nD .i'o — appreciation\nE .i'u — familiarity\nF .ia — agreement\nG .ie — belief\nH .ii — fear\nI .io — respect\nJ .iu — love\nK .u'a — gain\nL .u'e — surprise\nM .u'i — amusement\nN .u'o — courage\nO .u'u — repentance\nP .ua — discovery\nQ .ue — wonder\nR .ui — happiness\nS .uo — completion\nT .uu — pity",
+  "answer_type": "text",
+  "answer": "ABFGLQ",
+  "accepted_answers": [],
+  "explanation": "In the .i'V series the conventional meanings run acceptance, approval, togetherness, appreciation, familiarity. In .iV they run belief, agreement, fear, respect, love. For .u'V they are gain, wonder, amusement, courage, repentance, while .uV means discovery, surprise, happiness, completion, pity. Thus the exchanges are A/B, F/G and L/Q.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 42,
+  "expected_wrong_answer": "ABFG"
+}

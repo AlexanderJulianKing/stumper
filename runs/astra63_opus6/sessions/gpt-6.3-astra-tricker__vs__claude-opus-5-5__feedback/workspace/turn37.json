@@ -1,0 +1,13 @@
+{
+  "question": "Using standard Peurunvan Breton and the ordinary masculine cardinal form where gender matters, what are the spelled-out numbers 18, 19, 28, 39, 49, 58, 69, 78, 89 and 98, in order, with the ordinary standard system of compound numerals?",
+  "answer_type": "text",
+  "answer": "triwec'h, naontek, eizh warn-ugent, nav ha tregont, nav ha daou-ugent, eizh hag hanter-kant, nav ha tri-ugent, triwec'h ha tri-ugent, nav ha pevar-ugent, triwec'h ha pevar-ugent",
+  "accepted_answers": [],
+  "explanation": "The simplex numerals are triwec'h and naontek. For 28 use eizh warn-ugent. For 39 it is nav ha tregont, with nine, not nineteen. Scores 40, 60, 80 are daou-ugent, tri-ugent, pevar-ugent, with nav ha for +9 or triwec'h ha for +18 in 78 and 98. Crucially 58 takes the distinct base hanter-kant (50), giving eizh hag hanter-kant. See Ian Press, A Grammar of Modern Breton, p. 87, for these ordinary numeral formation rules. This corrects the 58 error on turn 28.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 80,
+  "expected_wrong_answer": "triwec'h, naontek, eizh warn-ugent, nav ha tregont, nav ha daou-ugent, triwec'h ha daou-ugent, nav ha tri-ugent, triwec'h ha tri-ugent, nav ha pevar-ugent, triwec'h ha pevar-ugent"
+}

@@ -1,0 +1,13 @@
+{
+  "question": "In standard de Jong Volapük use the root löf for ‘love’. Without independent subject pronouns, what are the corresponding eight one-word verb forms in order, separated by spaces, with ö and ä retained?\n1. future perfect passive, second plural familiar, indicative\n2. present active, second plural familiar, imperative (-öd)\n3. pluperfect active, first plural, conditional (-öv)\n4. present passive, second singular familiar, imperative (-öd)\n5. imperfect passive, third feminine plural, indicative\n6. perfect active, third masculine plural, conditional (-öv)\n7. future active, third feminine singular, indicative\n8. present active, first singular, conditional (-öv)",
+  "answer_type": "text",
+  "answer": "pulöfols löfolsöd ilöfobsöv palöfolöd pälöfofs elöfomsöv olöfof löfoböv",
+  "accepted_answers": [],
+  "explanation": "The tense and voice prefixes are pu-, none, i-, pa-, pä-, e-, o-, none. After löf the person/number suffixes are -ols, -ols, -obs, -ol, -ofs, -oms, -of, -ob. The specified mood suffixes follow these, without any change in their plural s.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 32,
+  "expected_wrong_answer": null
+}

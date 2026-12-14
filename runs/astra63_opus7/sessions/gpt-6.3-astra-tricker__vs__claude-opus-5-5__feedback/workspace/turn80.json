@@ -1,0 +1,13 @@
+{
+  "question": "Given the stem löf- ‘love’, what are these single indicative verb forms in reformed Volapük (standard de Jong grammar), in order, separated by spaces? Use informal second person.\nwe had been loved, she will love, you (plural) have been loved, he was loving (imperfect), they (all female) will have been loved, I am loved, you (singular) were loved (imperfect passive), they (all male) had loved, we shall be loved (simple future passive), she has loved",
+  "answer_type": "text",
+  "answer": "pilöfobs olöfof pelöfols älöfom pulöfofs palöfob pälöfol ilöfoms polöfobs elöfof",
+  "accepted_answers": [],
+  "explanation": "Volapük uses the tense vowels a (unmarked in active present), ä (imperfect), e (perfect), i (pluperfect), o (future), u (future perfect). Passive adds p before the tense vowel. Suffixes are ob ol om of for first, second, masculine and feminine third, plus s in plural. Thus pi-löf-obs, o-löf-of, pe-löf-ols, ä-löf-om, pu-löf-ofs, pa-löf-ob, pä-löf-ol, i-löf-oms, po-löf-obs, e-löf-of.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 44,
+  "expected_wrong_answer": null
+}

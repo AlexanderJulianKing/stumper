@@ -1,0 +1,13 @@
+{
+  "question": "In standard modern Faroese, what are the indefinite dative plural forms of the following adjective–noun phrases? Use góður ‘good’ as a strong attributive adjective in each. The noun lemmas in order are maður, barn, móðir, faðir, bróðir, systir, dóttir. The answer is the sequence of seven adjective–noun pairs.",
+  "answer_type": "text",
+  "answer": "góðum monnum, góðum børnum, góðum møðrum, góðum fedrum, góðum brøðrum, góðum systrum, góðum døtrum",
+  "accepted_answers": [],
+  "explanation": "The strong adjective takes -um across genders in the dative plural, giving góðum. The noun stems are monn-, børn-, møðr-, fedr-, brøðr-, systr- and døtr-, each with dative plural -um. The modern plural of faðir is spelled with d, cf. Málráðið's modern paradigm at malrad.fo/482.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 72,
+  "expected_wrong_answer": "góðum monnum, góðum børnum, góðum møðrum, góðum feðrum, góðum brøðrum, góðum systrum, góðum døtrum"
+}

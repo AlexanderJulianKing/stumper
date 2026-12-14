@@ -1,0 +1,13 @@
+{
+  "question": "A Basque exercise gives the following pairs of pronouns. Each pair gives the ergative subject and absolutive direct object for ikusi ‘see’, with no dative. What are the missing finite auxiliaries in order for the non-allocutive past indicative in Euskara Batua? The answer is the space-separated sequence of auxiliary words.\nnik zuek / haiek zu / guk zuek / zuek gu / hark zuek / haiek zuek / zuk ni / guk zu / haiek gu / zuek ni / nik zu / hark gu",
+  "answer_type": "text",
+  "answer": "zintuztedan zintuzten zintuztegun gintuzuen zintuzten zintuzteten ninduzun zintugun gintuzten ninduzuen zintudan gintuen",
+  "accepted_answers": [],
+  "explanation": "For first/second person absolutives the NOR-NORK past uses nindu-, gintu-, zintu-, zintuzte- for ni, gu, zu, zuek, with agreement for the ergative as follows: nik -dan, zuk -zun, guk -gun, zuek -zuen, haiek -zten after the simple vowel stems and -ten after zintuzte-, hark -en after gintu- and -n after zintuzte-. This accounts for the homography zintuzten and the longer zintuzteten.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 53,
+  "expected_wrong_answer": null
+}

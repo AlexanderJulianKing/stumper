@@ -1,0 +1,16 @@
+{
+  "question": "In Gothic, what are the third-person singular present subjunctive (optative) active forms of niman, nasjan, sokjan, haban and fullnan, respectively? Use conventional Latin transliteration without added vowel-length marks.",
+  "answer_type": "text",
+  "answer": "nimai nasjai sokjai habai fullnai",
+  "accepted_answers": [
+    "nimai, nasjai, sokjai, habai, fullnai",
+    "nimai; nasjai; sokjai; habai; fullnai"
+  ],
+  "explanation": "The strong present optative third singular has -ai, also after j in weak class I. Class III gives habai. Class IV uses the strong present paradigm, so fullnai. These are the present optative rows of the usual paradigms (Braune, §§186–195).",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 64,
+  "expected_wrong_answer": "nimai nasjai sokjai habai fullno"
+}

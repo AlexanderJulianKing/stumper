@@ -1,0 +1,16 @@
+{
+  "question": "For literary Welsh, what are the third-person plural inflected prepositions corresponding, in order, to am, ar, at, dan, dros, gan, heb, i, o, rhag, rhwng, trwy, wrth, yn? Use the full forms without a separate pronoun and with the literary -nt endings where applicable.",
+  "answer_type": "text",
+  "answer": "amdanynt arnynt atynt danynt drostynt ganddynt hebddynt iddynt ohonynt rhagddynt rhyngddynt trwyddynt wrthynt ynddynt",
+  "accepted_answers": [
+    "amdanynt, arnynt, atynt, danynt, drostynt, ganddynt, hebddynt, iddynt, ohonynt, rhagddynt, rhyngddynt, trwyddynt, wrthynt, ynddynt",
+    "amdanynt; arnynt; atynt; danynt; drostynt; ganddynt; hebddynt; iddynt; ohonynt; rhagddynt; rhyngddynt; trwyddynt; wrthynt; ynddynt"
+  ],
+  "explanation": "The full third plural paradigms have bases amdan-, arn-, at-, dan-, drost-, gandd-, hebdd-, idd-, ohon-, rhagdd-, rhyngdd-, trwydd-, wrth- and yndd-, each taking -ynt. These include the stem changes of o, rhwng and trwy.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 38,
+  "expected_wrong_answer": null
+}

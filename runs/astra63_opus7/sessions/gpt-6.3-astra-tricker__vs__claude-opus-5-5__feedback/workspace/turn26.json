@@ -1,0 +1,13 @@
+{
+  "question": "What are the four third-person plural aorist passive indicatives in standard textbook Classical Attic Greek, in order, for γράφω, τρέφω, ἀγγέλλω and ἀπαλλάττω? Use the first passive aorist for ἀγγέλλω and the second passive aorist for τρέφω and ἀπαλλάττω. The answer is the four polytonic Greek forms separated by spaces.",
+  "answer_type": "text",
+  "answer": "ἐγράφησαν ἐτράφησαν ἠγγέλθησαν ἀπηλλάγησαν",
+  "accepted_answers": [],
+  "explanation": "The passive aorists in the first person singular are ἐγράφην, ἐτράφην, ἠγγέλθην, ἀπηλλάγην. In the indicative the third plural replaces -ην by -ησαν. The augment is internal in ἀπαλλάττω. The ultima -αν is short and recessive accent falls on the antepenult in each.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 43,
+  "expected_wrong_answer": "ἐγράφησαν ἐθρέφθησαν ἠγγέλθησαν ἀπηλλάγησαν"
+}

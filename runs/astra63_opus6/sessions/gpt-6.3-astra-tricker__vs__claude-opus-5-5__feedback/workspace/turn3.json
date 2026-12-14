@@ -1,0 +1,15 @@
+{
+  "question": "In standard Batua conjugation, what are the three missing auxiliary forms, in order, in these independent past indicative Basque sentences? Each auxiliary is to agree with all the overt arguments, without allocutive marking. (1) Guk zuei giltzak eman ____. (2) Zuek guri giltzak eman ____. (3) Haiek zuri giltzak eman ____. The answer is a three-word sequence.",
+  "answer_type": "text",
+  "answer": "genizkizuen zenizkiguten zizkizuten",
+  "accepted_answers": [
+    "genizkizuen, zenizkiguten, zizkizuten"
+  ],
+  "explanation": "Giltzak is plural absolutive in each case, hence -zki-. In the past NOR–NORI–NORK paradigm (1) first plural agent and second plural dative give ge-ni-zki-zue-n. (2) Second plural agent and first plural dative give ze-ni-zki-gu-te-n. (3) Third plural agent and second singular formal dative give zi-zki-zu-te-n. Thus the three forms differ in person and in the source of plurality.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 55,
+  "expected_wrong_answer": "genizkizuen zenizkiguzuen zizkizuten"
+}

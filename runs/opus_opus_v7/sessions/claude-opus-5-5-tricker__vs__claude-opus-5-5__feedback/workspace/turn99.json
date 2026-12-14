@@ -1,0 +1,13 @@
+{
+ "question": "How many squares of all sizes (with sides along the grid lines) are there in a 10 × 10 grid of unit squares?",
+ "answer_type": "number",
+ "answer": "385",
+ "accepted_answers": [],
+ "explanation": "There are (11−k)^2 squares of side k for k = 1..10, and the sum of the squares 1^2 + … + 10^2 = 385.",
+ "verification_code": "print(sum(k * k for k in range(1, 11)))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 1,
+ "expected_wrong_answer": null
+}

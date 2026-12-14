@@ -1,0 +1,13 @@
+{
+  "question": "Let U be uniform on (0,1). Set X = (1-U)^(1/997). What is the nearest integer to the expected value of\n10^6 X^(-996) cos(41 X) ?",
+  "answer_type": "number",
+  "answer": "-3857239",
+  "accepted_answers": [],
+  "explanation": "X has density 997x^996 on (0,1), so those powers cancel exactly in the expectation. Integrate cos(41x) from 0 to 1 to get sin(41)/41, and multiply by 997 million before rounding.",
+  "verification_code": "import math\nprint(round(997000000*math.sin(41)/41))",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 15,
+  "expected_wrong_answer": null
+}

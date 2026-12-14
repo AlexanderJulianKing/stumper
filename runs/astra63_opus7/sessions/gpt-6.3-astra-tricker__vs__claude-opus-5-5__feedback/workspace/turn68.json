@@ -1,0 +1,13 @@
+{
+  "question": "In the original 12-tone row convention of the US theory textbook tradition where the subscript on P and I is the pitch class of the first note and the subscript does not change on retrograding, a row has P3 = (3, 7, 1, 8, 2, 6, 0, 9, 5, 11, 4, 10). What are the subscripts, as a space-separated sequence, for the RI forms beginning respectively with the fourth, seventh, tenth and last pitch classes of P3?",
+  "answer_type": "text",
+  "answer": "3 7 6 5",
+  "accepted_answers": [],
+  "explanation": "P ends seven semitones above its start. I_n ends at n-7, so RI_n begins at n-7. The requested initial values are 8,0,11,10. Add seven mod twelve to get 3,7,6,5.",
+  "verification_code": "print(*[(n+7)%12 for n in (8,0,11,10)])",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 16,
+  "expected_wrong_answer": "1 5 4 3"
+}

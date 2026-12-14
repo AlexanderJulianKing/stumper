@@ -1,0 +1,13 @@
+{
+ "question": "A fair coin is tossed repeatedly. What is the expected number of tosses until the pattern HTHT first appears?",
+ "answer_type": "number",
+ "answer": "20",
+ "accepted_answers": [],
+ "explanation": "By Conway's leading-number (autocorrelation) formula, the expected waiting time is the sum of 2^k over the k for which the length-k prefix equals the length-k suffix. For HTHT these are k = 2 (HT) and k = 4 (the whole pattern), giving 2^2 + 2^4 = 20.",
+ "verification_code": "s = 'HTHT'\nprint(sum(2 ** k for k in range(1, len(s) + 1) if s[:k] == s[-k:]))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 2,
+ "expected_wrong_answer": "16"
+}

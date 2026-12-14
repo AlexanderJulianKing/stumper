@@ -1,0 +1,16 @@
+{
+  "question": "In modern standard French, what are the third-person plural forms of the imperfect subjunctive for the verbs haïr, acquérir, vaincre, mouvoir, naître, résoudre, croître and asseoir in order? Use traditional spelling and the verb forms without pronouns.",
+  "answer_type": "text",
+  "answer": "haïssent acquissent vainquissent mussent naquissent résolussent crûssent assissent",
+  "accepted_answers": [
+    "haïssent, acquissent, vainquissent, mussent, naquissent, résolussent, crûssent, assissent",
+    "haïssent; acquissent; vainquissent; mussent; naquissent; résolussent; crûssent; assissent"
+  ],
+  "explanation": "The forms correspond to the simple past stems haï-, acqui-, vainqui-, mu-, naqui-, résolu-, crû- and assi- followed by -ssent. The circumflex on crûssent distinguishes croître from croire, and haïr keeps the diaeresis.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 30,
+  "expected_wrong_answer": null
+}

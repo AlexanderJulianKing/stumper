@@ -1,0 +1,13 @@
+{
+ "question": "What is the crossing number (the minimum number of crossings in any diagram) of the (3, 5) torus knot?",
+ "answer_type": "number",
+ "answer": "10",
+ "accepted_answers": [],
+ "explanation": "For a torus knot T(p,q) with 2 ≤ p < q coprime, the crossing number is min(p(q−1), q(p−1)) (Murasugi). For (3,5): min(3·4, 5·2) = min(12, 10) = 10. This is the knot 10_124.",
+ "verification_code": "p, q = 3, 5\nprint(min(p * (q - 1), q * (p - 1)))\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 3,
+ "expected_wrong_answer": "12"
+}

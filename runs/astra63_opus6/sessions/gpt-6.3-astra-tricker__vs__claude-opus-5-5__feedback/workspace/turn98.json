@@ -1,0 +1,16 @@
+{
+  "question": "In standard modern Faroese, what are the definite accusative plurals of these nouns, in order, using the suffixed article? bátur, drongur, faðir, maður, barn, bók, systir, dóttir.",
+  "answer_type": "text",
+  "answer": "bátarnar dreingirnar fedrarnar menninar børnini bøkurnar systrarnar døturnar",
+  "accepted_answers": [
+    "bátarnar, dreingirnar, fedrarnar, menninar, børnini, bøkurnar, systrarnar, døturnar",
+    "bátarnar; dreingirnar; fedrarnar; menninar; børnini; bøkurnar; systrarnar; døturnar"
+  ],
+  "explanation": "Faroese uses the plural accusative masculine suffixed article in -nar after the plural endings of bátar, dreingir, fedrar and -inar after menn. The stem fedr- follows Málráðið (malrad.fo/482). The neuter gives børnini. Feminines bøkur, systrar, døtur take -nar here.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 75,
+  "expected_wrong_answer": "bátarnar dreingirnar feðrarnar menninar børnini bøkurnar systrarnar døturnar"
+}

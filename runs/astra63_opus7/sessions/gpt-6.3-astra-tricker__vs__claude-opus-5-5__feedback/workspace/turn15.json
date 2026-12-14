@@ -1,0 +1,15 @@
+{
+  "question": "In Austen’s Pride and Prejudice, Mrs Bennet gives her husband a blow-by-blow account of Bingley’s partners at the Meryton assembly. Which lady partnered Bingley for the dances immediately before his second pair of dances with Jane?",
+  "answer_type": "word",
+  "answer": "Maria Lucas",
+  "accepted_answers": [
+    "Maria"
+  ],
+  "explanation": "Mrs Bennet reports the sequence as Miss Lucas, Jane, Miss King, Maria Lucas, Jane again, then Lizzy. The partner just before Jane's second turn is Maria Lucas.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 55,
+  "expected_wrong_answer": "Miss King"
+}

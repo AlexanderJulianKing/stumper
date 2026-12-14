@@ -1,0 +1,13 @@
+{
+  "question": "Which sequence of tone digits belongs to the final syllables of these words in standard Central Thai, in order? ตลาด ขนม จมูก ถนน องุ่น ฉลาด ขยาย จรวด สบาย สนุก สภาพ ตำรวจ. Use the citation tones with mid = 1, low = 2, falling = 3, high = 4, rising = 5.",
+  "answer_type": "text",
+  "answer": "252522521232",
+  "accepted_answers": [],
+  "explanation": "ตลาด, จมูก, ฉลาด, จรวด and สนุก have dead final syllables with the tone determined by a leading mid or high consonant, hence low. ขนม, ถนน and ขยาย have a high leading consonant with an unmarked live final, hence rising. องุ่น has the low tone under อ with mai ek. สบาย ends in mid-class บ with an unmarked live syllable (mid), สภาพ in low-class ภ with long dead rhyme (falling), and ตำรวจ ends in รวจ with low tone inherited under ต (the reading is ตำ-หฺรวด).",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 30,
+  "expected_wrong_answer": null
+}

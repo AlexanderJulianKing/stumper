@@ -1,0 +1,13 @@
+{
+ "question": "Duplicate bridge scoring. South declares 4♠ redoubled, vulnerable, and takes 12 tricks. What is North–South's score?",
+ "answer_type": "number",
+ "answer": "1880",
+ "accepted_answers": [],
+ "explanation": "Contract tricks: 4 × 30 = 120, ×4 for redoubled = 480, which counts toward game, so add the vulnerable game bonus of 500. There is a 100-point bonus for making a redoubled contract. Two overtricks, redoubled and vulnerable, are worth 400 each: 800. Total: 480 + 500 + 100 + 800 = 1880.",
+ "verification_code": "print(4*30*4 + 500 + 100 + 2*400)\n",
+ "program": null,
+ "runtime": null,
+ "output_marker": null,
+ "miss_chance": 3,
+ "expected_wrong_answer": "1680"
+}

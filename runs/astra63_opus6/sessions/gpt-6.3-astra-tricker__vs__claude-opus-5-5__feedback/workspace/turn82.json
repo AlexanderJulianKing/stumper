@@ -1,0 +1,16 @@
+{
+  "question": "In normalized Old Norse (Old Icelandic), what are the genitive plurals of these nouns in order, without the article? maðr, fótr, bók, mús, kýr, faðir, móðir, bróðir, dóttir, systir, sonr. Use the ordinary strong kinship plurals where relevant. Use the spelling distinguishing œ from æ.",
+  "answer_type": "text",
+  "answer": "manna fóta bóka músa kúa feðra mœðra brœðra dœtra systra sona",
+  "accepted_answers": [
+    "manna, fóta, bóka, músa, kúa, feðra, mœðra, brœðra, dœtra, systra, sona",
+    "manna; fóta; bóka; músa; kúa; feðra; mœðra; brœðra; dœtra; systra; sona"
+  ],
+  "explanation": "The root nouns here give manna, fóta, bóka, músa and kúa. Kinship nouns take their plural stems feðr-, mœðr-, brœðr-, dœtr-, systr- plus a. Sonr has the unmutated plural genitive sona.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 39,
+  "expected_wrong_answer": null
+}

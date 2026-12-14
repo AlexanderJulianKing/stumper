@@ -1,0 +1,13 @@
+{
+  "question": "For the musical pitch-class set {0,1,3,4,5,7,8,10} in twelve-tone equal temperament, which pitch-class integer stands fourth in its normal order under John Rahn’s convention from Basic Atonal Theory? I mean normal order at actual pitch, without inversion or transposition.",
+  "answer_type": "number",
+  "answer": "4",
+  "accepted_answers": [],
+  "explanation": "Minimize total span over ascending cyclic rotations. Four tie at 10, starting with 0,3,7,10. Rahn compares span through the penultimate pitch next. Only the rotation starting at 0 has span 8 through that pitch, the others have 9. Hence 0,1,3,4,5,7,8,10 is already normal and 4 is fourth. The Forte left-to-right tie break would choose 3,4,5,7,8,10,0,1 instead.",
+  "verification_code": "s=[0,1,3,4,5,7,8,10]\nr=[s[i:]+[x+12 for x in s[:i]] for i in range(len(s))]\nprint(min(r,key=lambda a:[x-a[0] for x in a[::-1]])[3]%12)",
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 51,
+  "expected_wrong_answer": "7"
+}

@@ -1,0 +1,13 @@
+{
+  "question": "In standard Breton (Peurunvan), what are the words for the following exact multiples of ten in order, in the traditional numeral system? 30, 40, 50, 60, 70, 80, 90, 100. Use the usual compounds with scores for 70 and 90 and the half-hundred term for 50.",
+  "answer_type": "text",
+  "answer": "tregont, daou-ugent, hanter-kant, tri-ugent, dek ha tri-ugent, pevar-ugent, dek ha pevar-ugent, kant",
+  "accepted_answers": [],
+  "explanation": "Tregont is thirty, hanter-kant half of a hundred and kant one hundred. The multipliers for scores 2, 3 and 4 give daou-ugent, tri-ugent and pevar-ugent. The odd higher tens prefix dek ha to 60 and 80.",
+  "verification_code": null,
+  "program": null,
+  "runtime": null,
+  "output_marker": null,
+  "miss_chance": 24,
+  "expected_wrong_answer": null
+}

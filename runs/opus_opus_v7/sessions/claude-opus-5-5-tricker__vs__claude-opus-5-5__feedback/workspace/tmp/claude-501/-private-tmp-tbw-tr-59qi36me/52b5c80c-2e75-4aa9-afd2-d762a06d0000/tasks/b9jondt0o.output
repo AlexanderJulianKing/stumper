@@ -1,0 +1,30 @@
+mates <=3 first moves: [('a8=Q+', 3), ('Qe6', 3), ('Qe7', 2), ('Qg5', 3), ('Qh6+', 3)]
+--- Qe7 line
+  ... Kg8 ['a8=Q#', 'a8=R#']
+  ... c6 ['a8=Q#', 'a8=R#']
+  ... c5 ['a8=Q#', 'a8=R#']
+  ... a4 ['a8=Q#', 'a8=R#']
+--- a8=Q+ line
+a8=Q+
+  ... Kh7
+      Qe6
+         ...c6
+            Qag8#
+         ...c5
+            Qag8#
+         ...a4
+            Qag8#
+         ...Kg7
+            Qag8#
+  ... Kg7
+      Qe6
+         ...c6
+            Qag8#
+         ...c5
+            Qag8#
+         ...a4
+            Qag8#
+         ...Kh7
+            Qag8#
+
+[exited with code 0]
